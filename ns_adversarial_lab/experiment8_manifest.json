@@ -1,0 +1,19 @@
+{
+  "script": {
+    "path": "C:\\Users\\Vivian\\Desktop\\DreamLLM\\bsa-r\\ns_adversarial_lab\\experiment8_dss_limit_cycle_lab.py",
+    "sha256": "6b0bdee13c8b9556be706391bf2341abdd9a1b37f141ab8a0f91aaf827ddb994"
+  },
+  "report_json": {
+    "path": "C:\\Users\\Vivian\\Desktop\\DreamLLM\\bsa-r\\ns_adversarial_lab\\experiment8_report.json",
+    "sha256": "77826d46412fb60b4ed178a1bdd58fc8e1d13144dce707adbd914665c647a99e"
+  },
+  "png_lab": {
+    "path": "C:\\Users\\Vivian\\Desktop\\DreamLLM\\bsa-r\\ns_adversarial_lab\\experiment8_dss_limit_cycle.png",
+    "sha256": "ec6895b799e7eb9aa12f5962b2a22e36da7bf8046b05d33aedcc068ac940d183"
+  },
+  "png_artifact": {
+    "path": "C:\\Users\\Vivian\\.gemini\\antigravity\\brain\\e8ead93c-8128-4b1a-ae70-fa039e6dbda0\\experiment8_dss_limit_cycle.png",
+    "sha256": "ec6895b799e7eb9aa12f5962b2a22e36da7bf8046b05d33aedcc068ac940d183"
+  },
+  "elapsed_sec": 113.2
+}

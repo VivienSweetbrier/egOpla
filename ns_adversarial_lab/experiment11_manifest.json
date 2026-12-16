@@ -1,0 +1,27 @@
+{
+  "experiment": 11,
+  "attestation": "probabilistic_structural",
+  "all_ok": true,
+  "winner_scenario": "axisym_m0_swirl",
+  "max_leray_hopf_rel_err": 1.3613481867675417e-05,
+  "global_max_eta_over_lam_across_all_runs": 0.9500315282944798,
+  "step39_loophole_breached_anywhere": false,
+  "files": {
+    "script": {
+      "path": "C:\\Users\\Vivian\\Desktop\\DreamLLM\\bsa-r\\ns_adversarial_lab\\experiment11_eta_lambda_handoff_lab.py",
+      "sha256": "1096c740b8c5640d03bfcc77efd88272bf4d76c1b1d04ef33034c8b77f3418d8"
+    },
+    "report": {
+      "path": "C:\\Users\\Vivian\\Desktop\\DreamLLM\\bsa-r\\ns_adversarial_lab\\experiment11_report.json",
+      "sha256": "9eecf7fc767abaf8d4e5fa406378aa9d708200f89d168e6b5dc97f4f9383bbd2"
+    },
+    "png": {
+      "path": "C:\\Users\\Vivian\\Desktop\\DreamLLM\\bsa-r\\ns_adversarial_lab\\experiment11_eta_lambda_handoff.png",
+      "sha256": "e804717c6c8f45f6c28646bc3f92ef2b1cc5b2bd4f314d7693326c6c208c5482"
+    },
+    "artifact_png": {
+      "path": "C:\\Users\\Vivian\\.gemini\\antigravity\\brain\\e8ead93c-8128-4b1a-ae70-fa039e6dbda0\\experiment11_eta_lambda_handoff.png",
+      "sha256": "e804717c6c8f45f6c28646bc3f92ef2b1cc5b2bd4f314d7693326c6c208c5482"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "experiment": 17,
+  "attestation": "probabilistic_structural",
+  "all_ok": true,
+  "max_leray_hopf_rel_err": 0.0003288680558004772,
+  "max_rstar_sym_err": 1.429217451502405e-14,
+  "bsar_rats_sha256": "fce290751ac684e06a84d00b6a40251164eed85f1bec1a2d7cecb128e82d14b3",
+  "bsar_orig_sheet_row_count": 27,
+  "bsar_amplify_row_count": 9,
+  "bsar_contract_row_count": 18,
+  "files": {
+    "script": {
+      "path": "C:\\Users\\Vivian\\Desktop\\DreamLLM\\bsa-r\\ns_adversarial_lab\\experiment17_alpoge_buckmaster_19arm_origin_sheet_lab.py",
+      "sha256": "2da7d2ef4951158ec2f9eb0c17a4922a71c072dce85cf99ea8100183b54b973d"
+    },
+    "report": {
+      "path": "C:\\Users\\Vivian\\Desktop\\DreamLLM\\bsa-r\\ns_adversarial_lab\\experiment17_report.json",
+      "sha256": "69ec5c811da6ac1916ac3c5fad99c365f3650e8ad7d95372d5646d9a26895530"
+    },
+    "png": {
+      "path": "C:\\Users\\Vivian\\Desktop\\DreamLLM\\bsa-r\\ns_adversarial_lab\\experiment17_alpoge_buckmaster_19arm_origin_sheet.png",
+      "sha256": "d32044a55aba6c56b5fab109a8e28ae3fb949af1c66e2349a6b5ec73dbd3c101"
+    },
+    "artifact_png": {
+      "path": "C:\\Users\\Vivian\\.gemini\\antigravity\\brain\\e8ead93c-8128-4b1a-ae70-fa039e6dbda0\\experiment17_alpoge_buckmaster_19arm_origin_sheet.png",
+      "sha256": "d32044a55aba6c56b5fab109a8e28ae3fb949af1c66e2349a6b5ec73dbd3c101"
+    }
+  }
+}

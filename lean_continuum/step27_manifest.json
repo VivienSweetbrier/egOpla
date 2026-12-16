@@ -1,0 +1,141 @@
+{
+  "step": 27,
+  "package": "NavierStokesContinuum",
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "mathlib_rev": "v4.35.0",
+  "external_forcing_f_identically_zero": true,
+  "build_rc": 0,
+  "audit_rc": 0,
+  "warning_count": 0,
+  "sorry_hits": 0,
+  "audited_theorem_count": 23,
+  "bad_axioms": {},
+  "theorems": {
+    "NavierStokesContinuum.step27_torus3Haar_univ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NavierStokesContinuum.step27_normSq3R_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NavierStokesContinuum.step27_frobSq3R_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NavierStokesContinuum.step27_normSq3R_pos_of_ne_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NavierStokesContinuum.step27_fourierChar3_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NavierStokesContinuum.step27_fourierChar3_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NavierStokesContinuum.step27_fourierChar3_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NavierStokesContinuum.step27_fourierChar3_star": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NavierStokesContinuum.step27_fourierChar3_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NavierStokesContinuum.step27_trace_cube_eq_three_det": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NavierStokesContinuum.step27_evan_miller_eigenvalue_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NavierStokesContinuum.step27_riesz_symbol_sym_trace_free": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NavierStokesContinuum.step27_riesz_symbol_frob_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NavierStokesContinuum.step27_riesz_symbol_det": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NavierStokesContinuum.step27_riesz_symbol_two_to_one_asymmetry": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NavierStokesContinuum.step27_axial_saddle_plancherel_decomposition": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NavierStokesContinuum.step27_axial_saddle_plancherel_excess": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NavierStokesContinuum.step27_real_fourier_triad_betchov_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NavierStokesContinuum.step27_integral_fourierChar3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NavierStokesContinuum.step27_fourierChar3_orthonormal_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NavierStokesContinuum.step27_parseval_finite_trig_poly": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NavierStokesContinuum.step27_global_L2_riesz_plancherel_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NavierStokesContinuum.step27_global_L2_pressure_hessian_orthogonality": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lakefile.toml": "bfab99a76ecc5a82c9396438d6ab0163ec96f1369c1de28882d7076faf47c2ee",
+    "lake-manifest.json": "60e201ce336b515c052cf51a9236aed9d25f1af2b66d20714f5c14ca5c81e9eb",
+    "NavierStokesContinuum.lean": "92c07840709c73f502239ec59cce37a70d068f9130ce7eeb246a46d661c8db9a",
+    "NavierStokesContinuum/Torus3D.lean": "c7d808ed6d7d86615128ed75a07124f70b95da7086969846556bee20da8bb375",
+    "NavierStokesContinuum/RealTensorIdentities.lean": "9b8e87408f2ce51653b596b21f9a4abcd704778d87c10c4a974ecff3952c91d4",
+    "NavierStokesContinuum/FourierTorusL2.lean": "46a5a33c843ce89e5f70edf43ea812180c5552284bd388ebb2793e476a1be224",
+    "NavierStokesContinuum/AxiomAudit.lean": "a9b91bca4b26445e0dce2160a4343d03c884662a96505672caa471bc54ce5787"
+  },
+  "all_ok": true
+}

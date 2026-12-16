@@ -1,0 +1,32 @@
+module
+
+public import NavierStokesContinuum
+
+/-!
+# Step 28 Axiom Audit (`NavierStokesContinuum.AxiomAudit28`)
+Verifies zero `sorryAx` and zero custom axioms across all 21 `step28_*` theorems.
+-/
+
+#print axioms NavierStokesContinuum.step28_fourier3Subalgebra_coe
+#print axioms NavierStokesContinuum.step28_fourier3Subalgebra_separatesPoints
+#print axioms NavierStokesContinuum.step28_span_fourierChar3C_closure_eq_top
+#print axioms NavierStokesContinuum.step28_span_fourierChar3Lp_closure_eq_top
+#print axioms NavierStokesContinuum.step28_orthonormal_fourierChar3Lp
+#print axioms NavierStokesContinuum.step28_fourierBasis3_hasSum_repr
+#print axioms NavierStokesContinuum.step28_fourierBasis3_summable_norm_sq
+#print axioms NavierStokesContinuum.step28_fourierBasis3_parseval_sq
+#print axioms NavierStokesContinuum.step28_fourierBasis3_inner_eq_tsum
+#print axioms NavierStokesContinuum.step28_fourierMultiplierL2_repr
+#print axioms NavierStokesContinuum.step28_fourierMultiplierL2_norm_sq_le
+
+#print axioms NavierStokesContinuum.step28_infinite_L2_riesz_plancherel_isometry
+#print axioms NavierStokesContinuum.step28_sobolev_Hs_riesz_plancherel_identity
+#print axioms NavierStokesContinuum.step28_leraySymbol3R_sym_idempotent_divfree
+#print axioms NavierStokesContinuum.step28_leraySymbol3R_complex_contraction
+#print axioms NavierStokesContinuum.step28_lerayOp3L2_idempotent
+#print axioms NavierStokesContinuum.step28_lerayOp3L2_div_free
+#print axioms NavierStokesContinuum.step28_lerayOp3L2_L2_contraction
+#print axioms NavierStokesContinuum.step28_biot_savart_mode_inversion
+#print axioms NavierStokesContinuum.step28_mode_enstrophy_eq_two_strain_eq_grad
+#print axioms NavierStokesContinuum.step28_infinite_enstrophy_eq_two_strain_eq_H1
+#print axioms NavierStokesContinuum.step28_infinite_L2_pressure_hessian_orthogonality

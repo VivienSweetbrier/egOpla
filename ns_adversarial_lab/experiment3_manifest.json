@@ -1,0 +1,9 @@
+{
+  "experiment": 3,
+  "attestation": "probabilistic_structural",
+  "sha256": {
+    "experiment3_gclm_bifurcation_lab.py": "9a1b117694aaa004575ed60724e6bb405d6e38dfdf51a4b820a15befaceb1f20",
+    "experiment3_gclm_bifurcation.png": "7ababf197a7b8431a64485c9ea2e1a45300cf6584c8c1816c0fb53bd9423b983",
+    "experiment3_report.json": "f655afb499d46dbd492e89680bc05c74bdb4e058c2822d3dcab11b60e5588865"
+  }
+}

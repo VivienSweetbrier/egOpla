@@ -1,0 +1,5078 @@
+{
+  "experiment": "Experiment #15: Kirchhoff K4 Unbalanced Tetrahedron vs Wheatstone Control",
+  "attestation": "probabilistic_structural",
+  "total_wall_sec": 406.63,
+  "preflight": {
+    "sigma": 0.036,
+    "balanced_g02_rel": 2.8071378483416187e-05,
+    "preflight_bsar_rats_sha256": "0170175dcd05fff275fa60149318821a0adeccf8eeaf3f9f7bb4c1aa82df132c",
+    "t0_summaries": {
+      "k4_unbalanced_124": {
+        "rung_by_thresh": {
+          "0.15": 2,
+          "0.25": 1,
+          "0.40": 0
+        },
+        "has_k4_by_thresh": {
+          "0.15": true,
+          "0.25": false,
+          "0.40": false
+        },
+        "fluxes": {
+          "g01": -1.166970978868022,
+          "g02": 0.3884834534923475,
+          "g03": 0.7740308544357746,
+          "g12": 0.37723182185630055,
+          "g13": -1.554007039082869,
+          "g23": 0.7771738022968796
+        },
+        "min_over_max": 0.24274782054972677,
+        "kirchhoff_rel_div": 0.007373536065186726
+      },
+      "k4_balanced_224": {
+        "rung_by_thresh": {
+          "0.15": 1,
+          "0.25": 1,
+          "0.40": 0
+        },
+        "has_k4_by_thresh": {
+          "0.15": false,
+          "0.25": false,
+          "0.40": false
+        },
+        "fluxes": {
+          "g01": -0.8258006860069095,
+          "g02": -4.6300026205011015e-05,
+          "g03": 0.8215067159274857,
+          "g12": 0.8124820391339946,
+          "g13": -1.6493677441727281,
+          "g23": 0.8248964284713848
+        },
+        "min_over_max": 2.8071378483416187e-05,
+        "kirchhoff_rel_div": 0.0075548278469851
+      },
+      "k4_compact_2m11": {
+        "rung_by_thresh": {
+          "0.15": 2,
+          "0.25": 1,
+          "0.40": 0
+        },
+        "has_k4_by_thresh": {
+          "0.15": true,
+          "0.25": false,
+          "0.40": false
+        },
+        "fluxes": {
+          "g01": 0.5188988497792064,
+          "g02": -1.555694504737871,
+          "g03": 1.0327677635389363,
+          "g12": 1.0328985332488825,
+          "g13": -0.5181919859548545,
+          "g23": -0.518958878073575
+        },
+        "min_over_max": 0.3330936661257719,
+        "kirchhoff_rel_div": 0.002817455789773927
+      }
+    }
+  },
+  "max_leray_hopf_rel_err": 1.530744262444907e-06,
+  "bsar_rats_sha256": "7f568f051e113297a7130a53c0de22b5e0c66fea2fb53b43ade90e663b3033bc",
+  "bsar_k4_row_count": 16,
+  "bsar_k4_row_count_015": 13,
+  "sweep_N48_nu002": {
+    "k4_unbalanced_124": {
+      "scenario": "k4_unbalanced_124",
+      "loop_fluxes": [
+        1.0,
+        2.0,
+        4.0
+      ],
+      "N": 48,
+      "nu": 0.002,
+      "T": 0.18,
+      "steps": 105,
+      "wall_sec": 70.61,
+      "leray_hopf_rel_err": 1.530744262444907e-06,
+      "max_tail_enstrophy_frac": 0.08450475694880906,
+      "k4_step_counts": {
+        "0.15": 6,
+        "0.25": 0,
+        "0.40": 0
+      },
+      "k4_first_collapse_t": 0.09,
+      "k4_recurring_pair_count": 15,
+      "k4_recurring_gamma_drop_count": 13,
+      "wqo_015": {
+        "pair_count": 17,
+        "gamma_drop_count": 15
+      },
+      "wqo_040": {
+        "pair_count": 6,
+        "gamma_drop_count": 6
+      },
+      "max_core_halo_ratio": 21.094217189869255,
+      "holonomy": {
+        "consec_steps": [
+          {
+            "k0": 0,
+            "k1": 1,
+            "pas": 0.924945165435368
+          },
+          {
+            "k0": 1,
+            "k1": 2,
+            "pas": 0.9351864961125452
+          },
+          {
+            "k0": 2,
+            "k1": 3,
+            "pas": 0.9115439898564222
+          },
+          {
+            "k0": 3,
+            "k1": 4,
+            "pas": 0.8805222566270551
+          },
+          {
+            "k0": 4,
+            "k1": 5,
+            "pas": 0.8952940220691245
+          },
+          {
+            "k0": 5,
+            "k1": 6,
+            "pas": 0.8893104971535066
+          },
+          {
+            "k0": 6,
+            "k1": 7,
+            "pas": 0.9293179816856139
+          },
+          {
+            "k0": 7,
+            "k1": 8,
+            "pas": 0.9415299861432748
+          }
+        ],
+        "consec_triples": [
+          {
+            "triple": [
+              0,
+              1,
+              2
+            ],
+            "holonomy_res": 0.13908946965410274,
+            "holonomy_deg": 13.835901216192433,
+            "pas_ac": 0.7564198032172541
+          },
+          {
+            "triple": [
+              1,
+              2,
+              3
+            ],
+            "holonomy_res": 0.04678459341369955,
+            "holonomy_deg": 4.643583014831154,
+            "pas_ac": 0.746317190896809
+          },
+          {
+            "triple": [
+              2,
+              3,
+              4
+            ],
+            "holonomy_res": 0.07660100444418957,
+            "holonomy_deg": 7.605239754108267,
+            "pas_ac": 0.6887636586864687
+          },
+          {
+            "triple": [
+              3,
+              4,
+              5
+            ],
+            "holonomy_res": 0.08329945527247162,
+            "holonomy_deg": 8.270641334010367,
+            "pas_ac": 0.6699256179839143
+          },
+          {
+            "triple": [
+              4,
+              5,
+              6
+            ],
+            "holonomy_res": 0.07811098968966153,
+            "holonomy_deg": 7.755416617135653,
+            "pas_ac": 0.6799499768510675
+          },
+          {
+            "triple": [
+              5,
+              6,
+              7
+            ],
+            "holonomy_res": 0.051760818151085825,
+            "holonomy_deg": 5.137805076863418,
+            "pas_ac": 0.7165128823666768
+          },
+          {
+            "triple": [
+              6,
+              7,
+              8
+            ],
+            "holonomy_res": 0.054088601725353354,
+            "holonomy_deg": 5.369208720126465,
+            "pas_ac": 0.7814358951769024
+          }
+        ],
+        "mean_all_triples_res": 0.6505504260329092,
+        "mean_all_triples_deg": 71.39398403290909,
+        "max_all_triples_res": 1.17183322255336,
+        "max_all_triples_deg": 142.7829286921195
+      },
+      "checkpoints": [
+        {
+          "step_idx": 0,
+          "t": 0.0,
+          "E": 0.327916155584541,
+          "Omega": 349.99999999999994,
+          "omega_inf": 379.9457652151516,
+          "core_halo_ratio": 20.30895541415357,
+          "phi_coh": 0.29818273613409657,
+          "hilbert_dim": {
+            "D_E": 74.10583221683925,
+            "D_Omega": 517.5230916067175,
+            "K_95": 11.0
+          },
+          "branches": {
+            "n_sparse_voxels": 1167,
+            "sparse_nnz_frac": 0.004451751708984375,
+            "hilbert_bijective_ok": true,
+            "mean_hilbert_gap": 196.66380789022298,
+            "n_branches": 2,
+            "gamma_max": 0.9895184374177612,
+            "gamma_sum": 1.1804710905891174,
+            "branch_gammas_top5": [
+              0.9895184374177612,
+              0.1909526531713561
+            ],
+            "branch_voxels_top5": [
+              1111,
+              56
+            ]
+          },
+          "edge_fluxes": {
+            "fluxes": {
+              "g01": -1.166970978868022,
+              "g02": 0.3884834534923475,
+              "g03": 0.7740308544357746,
+              "g12": 0.37723182185630055,
+              "g13": -1.554007039082869,
+              "g23": 0.7771738022968796
+            },
+            "divs": {
+              "div0": -0.004456670939899987,
+              "div1": -0.00980423835854638,
+              "div2": 0.011458526948231573,
+              "div3": 0.0028023823502149048
+            },
+            "sum_sq": 5.273105266692824,
+            "max_abs": 1.554007039082869,
+            "min_abs": 0.37723182185630055,
+            "min_over_max": 0.24274782054972677,
+            "kirchhoff_rel_div": 0.007373536065186726
+          },
+          "reeb": {
+            "0.15": {
+              "n_raw_nodes": 22,
+              "n_edges": 23,
+              "betti_1": 3,
+              "profile": {
+                "v0": 1,
+                "v1": 1,
+                "v2": 16,
+                "v3": 5,
+                "total_vertices": 23,
+                "twice_edges": 48
+              },
+              "k4_info": {
+                "has_k4_minor": true,
+                "v_core": 4,
+                "e_core": 6,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 2,
+              "whittling_label": "PLANAR_WITH_K4"
+            },
+            "0.25": {
+              "n_raw_nodes": 18,
+              "n_edges": 17,
+              "betti_1": 1,
+              "profile": {
+                "v0": 1,
+                "v1": 2,
+                "v2": 14,
+                "v3": 2,
+                "total_vertices": 19,
+                "twice_edges": 36
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 1,
+              "whittling_label": "SERIES_PARALLEL_K4_FREE"
+            },
+            "0.40": {
+              "n_raw_nodes": 19,
+              "n_edges": 16,
+              "betti_1": 0,
+              "profile": {
+                "v0": 1,
+                "v1": 4,
+                "v2": 14,
+                "v3": 0,
+                "total_vertices": 19,
+                "twice_edges": 32
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 0,
+              "whittling_label": "TREE_FOREST"
+            }
+          }
+        },
+        {
+          "step_idx": 1,
+          "t": 0.0225,
+          "E": 0.3131875840470734,
+          "Omega": 306.9325874188602,
+          "omega_inf": 325.3796117313425,
+          "core_halo_ratio": 18.572434541318554,
+          "phi_coh": 0.22736755753140067,
+          "hilbert_dim": {
+            "D_E": 67.97753046415076,
+            "D_Omega": 486.870342714815,
+            "K_95": 11.575836902790225
+          },
+          "branches": {
+            "n_sparse_voxels": 1484,
+            "sparse_nnz_frac": 0.0056610107421875,
+            "hilbert_bijective_ok": true,
+            "mean_hilbert_gap": 155.90087660148347,
+            "n_branches": 1,
+            "gamma_max": 0.9985277544720866,
+            "gamma_sum": 0.9985277544720866,
+            "branch_gammas_top5": [
+              0.9985277544720866
+            ],
+            "branch_voxels_top5": [
+              1484
+            ]
+          },
+          "edge_fluxes": {
+            "fluxes": {
+              "g01": -1.1442826577317813,
+              "g02": 0.3852060559387083,
+              "g03": 0.7629530819331354,
+              "g12": 0.3165345768103079,
+              "g13": -1.5307051006461203,
+              "g23": 0.7331601831788092
+            },
+            "divs": {
+              "div0": 0.003876480140062366,
+              "div1": -0.0698878661040312,
+              "div2": 0.03141955042979294,
+              "div3": 0.034591835534175774
+            },
+            "sum_sq": 5.020640009208148,
+            "max_abs": 1.5307051006461203,
+            "min_abs": 0.3165345768103079,
+            "min_over_max": 0.20679004510842527,
+            "kirchhoff_rel_div": 0.04565730268654039
+          },
+          "reeb": {
+            "0.15": {
+              "n_raw_nodes": 23,
+              "n_edges": 24,
+              "betti_1": 3,
+              "profile": {
+                "v0": 1,
+                "v1": 1,
+                "v2": 16,
+                "v3": 5,
+                "total_vertices": 23,
+                "twice_edges": 48
+              },
+              "k4_info": {
+                "has_k4_minor": true,
+                "v_core": 4,
+                "e_core": 6,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 2,
+              "whittling_label": "PLANAR_WITH_K4"
+            },
+            "0.25": {
+              "n_raw_nodes": 24,
+              "n_edges": 21,
+              "betti_1": 0,
+              "profile": {
+                "v0": 1,
+                "v1": 6,
+                "v2": 15,
+                "v3": 2,
+                "total_vertices": 24,
+                "twice_edges": 42
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 0,
+              "whittling_label": "TREE_FOREST"
+            },
+            "0.40": {
+              "n_raw_nodes": 19,
+              "n_edges": 17,
+              "betti_1": 0,
+              "profile": {
+                "v0": 1,
+                "v1": 3,
+                "v2": 14,
+                "v3": 1,
+                "total_vertices": 19,
+                "twice_edges": 34
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 0,
+              "whittling_label": "TREE_FOREST"
+            }
+          }
+        },
+        {
+          "step_idx": 2,
+          "t": 0.045,
+          "E": 0.30014027478763533,
+          "Omega": 274.6218980971305,
+          "omega_inf": 319.0551785377084,
+          "core_halo_ratio": 19.25299135070676,
+          "phi_coh": 0.2122236582144921,
+          "hilbert_dim": {
+            "D_E": 61.43854714178616,
+            "D_Omega": 484.9464598427296,
+            "K_95": 13.341664064126334
+          },
+          "branches": {
+            "n_sparse_voxels": 1343,
+            "sparse_nnz_frac": 0.005123138427734375,
+            "hilbert_bijective_ok": true,
+            "mean_hilbert_gap": 172.30849478390462,
+            "n_branches": 1,
+            "gamma_max": 0.8934737741292619,
+            "gamma_sum": 0.8934737741292619,
+            "branch_gammas_top5": [
+              0.8934737741292619
+            ],
+            "branch_voxels_top5": [
+              1342
+            ]
+          },
+          "edge_fluxes": {
+            "fluxes": {
+              "g01": -1.0356616707575712,
+              "g02": 0.3555212459433543,
+              "g03": 0.7254759248959937,
+              "g12": 0.09335781246651868,
+              "g13": -1.4422225876431027,
+              "g23": 0.43866695717961307
+            },
+            "divs": {
+              "div0": 0.04533550008177678,
+              "div1": -0.3132031044190129,
+              "div2": -0.010212101230259951,
+              "div3": 0.278079705567496
+            },
+            "sum_sq": 4.006456142974898,
+            "max_abs": 1.4422225876431027,
+            "min_abs": 0.09335781246651868,
+            "min_over_max": 0.06473190287435807,
+            "kirchhoff_rel_div": 0.21716696652966247
+          },
+          "reeb": {
+            "0.15": {
+              "n_raw_nodes": 24,
+              "n_edges": 25,
+              "betti_1": 3,
+              "profile": {
+                "v0": 1,
+                "v1": 1,
+                "v2": 18,
+                "v3": 5,
+                "total_vertices": 25,
+                "twice_edges": 52
+              },
+              "k4_info": {
+                "has_k4_minor": true,
+                "v_core": 4,
+                "e_core": 6,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 2,
+              "whittling_label": "PLANAR_WITH_K4"
+            },
+            "0.25": {
+              "n_raw_nodes": 26,
+              "n_edges": 25,
+              "betti_1": 1,
+              "profile": {
+                "v0": 1,
+                "v1": 3,
+                "v2": 19,
+                "v3": 3,
+                "total_vertices": 26,
+                "twice_edges": 50
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 1,
+              "whittling_label": "SERIES_PARALLEL_K4_FREE"
+            },
+            "0.40": {
+              "n_raw_nodes": 20,
+              "n_edges": 19,
+              "betti_1": 1,
+              "profile": {
+                "v0": 1,
+                "v1": 2,
+                "v2": 15,
+                "v3": 2,
+                "total_vertices": 20,
+                "twice_edges": 38
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 1,
+              "whittling_label": "SERIES_PARALLEL_K4_FREE"
+            }
+          }
+        },
+        {
+          "step_idx": 3,
+          "t": 0.0675,
+          "E": 0.28829294148375817,
+          "Omega": 253.59932926472413,
+          "omega_inf": 325.440754715386,
+          "core_halo_ratio": 20.436093834118232,
+          "phi_coh": 0.2116912345295137,
+          "hilbert_dim": {
+            "D_E": 55.86030613697426,
+            "D_Omega": 485.2889489605931,
+            "K_95": 14.035668847618199
+          },
+          "branches": {
+            "n_sparse_voxels": 1006,
+            "sparse_nnz_frac": 0.00383758544921875,
+            "hilbert_bijective_ok": true,
+            "mean_hilbert_gap": 229.9313432835821,
+            "n_branches": 1,
+            "gamma_max": 0.9837836091964753,
+            "gamma_sum": 0.9837836091964753,
+            "branch_gammas_top5": [
+              0.9837836091964753
+            ],
+            "branch_voxels_top5": [
+              999
+            ]
+          },
+          "edge_fluxes": {
+            "fluxes": {
+              "g01": -0.8156230143521994,
+              "g02": 0.251367994707049,
+              "g03": 0.6452117341867118,
+              "g12": -0.2087073115889325,
+              "g13": -1.2248841527505512,
+              "g23": 0.09649844859719492
+            },
+            "divs": {
+              "div0": 0.0809567145415615,
+              "div1": -0.6179684499872843,
+              "div2": 0.0538377654790784,
+              "div3": 0.4831739699666444
+            },
+            "sum_sq": 2.697936832388016,
+            "max_abs": 1.2248841527505512,
+            "min_abs": 0.09649844859719492,
+            "min_over_max": 0.07878169407327365,
+            "kirchhoff_rel_div": 0.5045117520702663
+          },
+          "reeb": {
+            "0.15": {
+              "n_raw_nodes": 25,
+              "n_edges": 26,
+              "betti_1": 3,
+              "profile": {
+                "v0": 1,
+                "v1": 1,
+                "v2": 19,
+                "v3": 5,
+                "total_vertices": 26,
+                "twice_edges": 54
+              },
+              "k4_info": {
+                "has_k4_minor": true,
+                "v_core": 4,
+                "e_core": 6,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 2,
+              "whittling_label": "PLANAR_WITH_K4"
+            },
+            "0.25": {
+              "n_raw_nodes": 24,
+              "n_edges": 22,
+              "betti_1": 1,
+              "profile": {
+                "v0": 1,
+                "v1": 4,
+                "v2": 17,
+                "v3": 2,
+                "total_vertices": 24,
+                "twice_edges": 44
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 1,
+              "whittling_label": "SERIES_PARALLEL_K4_FREE"
+            },
+            "0.40": {
+              "n_raw_nodes": 19,
+              "n_edges": 17,
+              "betti_1": 0,
+              "profile": {
+                "v0": 1,
+                "v1": 4,
+                "v2": 13,
+                "v3": 2,
+                "total_vertices": 20,
+                "twice_edges": 36
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 0,
+              "whittling_label": "TREE_FOREST"
+            }
+          }
+        },
+        {
+          "step_idx": 4,
+          "t": 0.09,
+          "E": 0.27722786261306875,
+          "Omega": 238.6048210023231,
+          "omega_inf": 325.8389671425589,
+          "core_halo_ratio": 21.094217189869255,
+          "phi_coh": 0.21542007204606464,
+          "hilbert_dim": {
+            "D_E": 51.75068057068486,
+            "D_Omega": 481.3006834160999,
+            "K_95": 14.352700094407323
+          },
+          "branches": {
+            "n_sparse_voxels": 791,
+            "sparse_nnz_frac": 0.003017425537109375,
+            "hilbert_bijective_ok": true,
+            "mean_hilbert_gap": 292.34303797468357,
+            "n_branches": 3,
+            "gamma_max": 0.6644564363738955,
+            "gamma_sum": 1.6858490918248936,
+            "branch_gammas_top5": [
+              0.6644564363738955,
+              0.5483468818523582,
+              0.47304577359863986
+            ],
+            "branch_voxels_top5": [
+              487,
+              113,
+              191
+            ]
+          },
+          "edge_fluxes": {
+            "fluxes": {
+              "g01": -0.5591025727216317,
+              "g02": 0.16493313345802144,
+              "g03": 0.5332064490431428,
+              "g12": -0.40857622732027193,
+              "g13": -0.8424782831079031,
+              "g23": -0.0516201137054969
+            },
+            "divs": {
+              "div0": 0.1390370097795326,
+              "div1": -0.6919519377065433,
+              "div2": 0.1920229801567536,
+              "div3": 0.3608919477702571
+            },
+            "sum_sq": 1.5034765698161017,
+            "max_abs": 0.8424782831079031,
+            "min_abs": 0.0516201137054969,
+            "min_over_max": 0.06127174402059393,
+            "kirchhoff_rel_div": 0.8213291091064473
+          },
+          "reeb": {
+            "0.15": {
+              "n_raw_nodes": 27,
+              "n_edges": 27,
+              "betti_1": 2,
+              "profile": {
+                "v0": 1,
+                "v1": 3,
+                "v2": 18,
+                "v3": 5,
+                "total_vertices": 27,
+                "twice_edges": 54
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 1,
+              "whittling_label": "SERIES_PARALLEL_K4_FREE"
+            },
+            "0.25": {
+              "n_raw_nodes": 24,
+              "n_edges": 21,
+              "betti_1": 1,
+              "profile": {
+                "v0": 2,
+                "v1": 4,
+                "v2": 16,
+                "v3": 2,
+                "total_vertices": 24,
+                "twice_edges": 42
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 1,
+              "whittling_label": "SERIES_PARALLEL_K4_FREE"
+            },
+            "0.40": {
+              "n_raw_nodes": 20,
+              "n_edges": 15,
+              "betti_1": 0,
+              "profile": {
+                "v0": 1,
+                "v1": 9,
+                "v2": 9,
+                "v3": 1,
+                "total_vertices": 20,
+                "twice_edges": 30
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 0,
+              "whittling_label": "TREE_FOREST"
+            }
+          }
+        },
+        {
+          "step_idx": 5,
+          "t": 0.11249999999999999,
+          "E": 0.26679183190995304,
+          "Omega": 225.64682740908205,
+          "omega_inf": 275.2350408677623,
+          "core_halo_ratio": 18.32268470412944,
+          "phi_coh": 0.18853752414420302,
+          "hilbert_dim": {
+            "D_E": 49.02082591365592,
+            "D_Omega": 477.07481139978375,
+            "K_95": 14.317821063276353
+          },
+          "branches": {
+            "n_sparse_voxels": 1184,
+            "sparse_nnz_frac": 0.0045166015625,
+            "hilbert_bijective_ok": true,
+            "mean_hilbert_gap": 204.0042265426881,
+            "n_branches": 2,
+            "gamma_max": 0.7225539708867036,
+            "gamma_sum": 1.3992795673373482,
+            "branch_gammas_top5": [
+              0.7225539708867036,
+              0.6767255964506447
+            ],
+            "branch_voxels_top5": [
+              474,
+              706
+            ]
+          },
+          "edge_fluxes": {
+            "fluxes": {
+              "g01": -0.3392959649307098,
+              "g02": 0.14714759680685657,
+              "g03": 0.4056010283726909,
+              "g12": -0.5443109163884688,
+              "g13": -0.6553521116631706,
+              "g23": -0.03189694267807738
+            },
+            "divs": {
+              "div0": 0.2134526602488377,
+              "div1": -0.8603670631209297,
+              "div2": 0.3652663769035349,
+              "div3": 0.2816480259685571
+            },
+            "sum_sq": 1.0280645401945192,
+            "max_abs": 0.6553521116631706,
+            "min_abs": 0.03189694267807738,
+            "min_over_max": 0.048671457847489705,
+            "kirchhoff_rel_div": 1.3128317553406008
+          },
+          "reeb": {
+            "0.15": {
+              "n_raw_nodes": 27,
+              "n_edges": 28,
+              "betti_1": 3,
+              "profile": {
+                "v0": 1,
+                "v1": 2,
+                "v2": 18,
+                "v3": 6,
+                "total_vertices": 27,
+                "twice_edges": 56
+              },
+              "k4_info": {
+                "has_k4_minor": true,
+                "v_core": 4,
+                "e_core": 6,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 2,
+              "whittling_label": "PLANAR_WITH_K4"
+            },
+            "0.25": {
+              "n_raw_nodes": 34,
+              "n_edges": 30,
+              "betti_1": 1,
+              "profile": {
+                "v0": 2,
+                "v1": 7,
+                "v2": 23,
+                "v3": 3,
+                "total_vertices": 35,
+                "twice_edges": 62
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 1,
+              "whittling_label": "SERIES_PARALLEL_K4_FREE"
+            },
+            "0.40": {
+              "n_raw_nodes": 20,
+              "n_edges": 16,
+              "betti_1": 0,
+              "profile": {
+                "v0": 1,
+                "v1": 8,
+                "v2": 10,
+                "v3": 2,
+                "total_vertices": 21,
+                "twice_edges": 34
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 0,
+              "whittling_label": "TREE_FOREST"
+            }
+          }
+        },
+        {
+          "step_idx": 6,
+          "t": 0.135,
+          "E": 0.2568682549302933,
+          "Omega": 215.9070649440531,
+          "omega_inf": 251.13324881687637,
+          "core_halo_ratio": 17.091130418134007,
+          "phi_coh": 0.1746667647053994,
+          "hilbert_dim": {
+            "D_E": 47.2698631360435,
+            "D_Omega": 489.8734831296655,
+            "K_95": 14.212670403551895
+          },
+          "branches": {
+            "n_sparse_voxels": 1430,
+            "sparse_nnz_frac": 0.00545501708984375,
+            "hilbert_bijective_ok": true,
+            "mean_hilbert_gap": 168.81455563331,
+            "n_branches": 2,
+            "gamma_max": 0.6840796198996928,
+            "gamma_sum": 0.7373259799837744,
+            "branch_gammas_top5": [
+              0.6840796198996928,
+              0.05324636008408161
+            ],
+            "branch_voxels_top5": [
+              1411,
+              12
+            ]
+          },
+          "edge_fluxes": {
+            "fluxes": {
+              "g01": -0.15715189847852745,
+              "g02": 0.17350107930677913,
+              "g03": 0.27668309750183684,
+              "g12": -0.5498876027891394,
+              "g13": -0.5507529791282589,
+              "g23": 0.00819919435678241
+            },
+            "divs": {
+              "div0": 0.2930322783300885,
+              "div1": -0.9434886834388709,
+              "div2": 0.38458571783914264,
+              "div3": 0.2658706872696397
+            },
+            "sum_sq": 0.7371253266671727,
+            "max_abs": 0.5507529791282589,
+            "min_abs": 0.00819919435678241,
+            "min_over_max": 0.014887244676842663,
+            "kirchhoff_rel_div": 1.7130886607862579
+          },
+          "reeb": {
+            "0.15": {
+              "n_raw_nodes": 27,
+              "n_edges": 28,
+              "betti_1": 3,
+              "profile": {
+                "v0": 1,
+                "v1": 2,
+                "v2": 18,
+                "v3": 6,
+                "total_vertices": 27,
+                "twice_edges": 56
+              },
+              "k4_info": {
+                "has_k4_minor": true,
+                "v_core": 4,
+                "e_core": 6,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 2,
+              "whittling_label": "PLANAR_WITH_K4"
+            },
+            "0.25": {
+              "n_raw_nodes": 37,
+              "n_edges": 32,
+              "betti_1": 1,
+              "profile": {
+                "v0": 3,
+                "v1": 8,
+                "v2": 23,
+                "v3": 4,
+                "total_vertices": 38,
+                "twice_edges": 66
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 1,
+              "whittling_label": "SERIES_PARALLEL_K4_FREE"
+            },
+            "0.40": {
+              "n_raw_nodes": 24,
+              "n_edges": 20,
+              "betti_1": 0,
+              "profile": {
+                "v0": 2,
+                "v1": 5,
+                "v2": 16,
+                "v3": 1,
+                "total_vertices": 24,
+                "twice_edges": 40
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 0,
+              "whittling_label": "TREE_FOREST"
+            }
+          }
+        },
+        {
+          "step_idx": 7,
+          "t": 0.1575,
+          "E": 0.24733452000707307,
+          "Omega": 207.87606105242838,
+          "omega_inf": 227.50681566518134,
+          "core_halo_ratio": 15.779461289491708,
+          "phi_coh": 0.15806140578679792,
+          "hilbert_dim": {
+            "D_E": 46.0627805352355,
+            "D_Omega": 513.0943211244033,
+            "K_95": 14.560219778561036
+          },
+          "branches": {
+            "n_sparse_voxels": 1770,
+            "sparse_nnz_frac": 0.00675201416015625,
+            "hilbert_bijective_ok": true,
+            "mean_hilbert_gap": 136.3063877897117,
+            "n_branches": 3,
+            "gamma_max": 0.7004113388051352,
+            "gamma_sum": 1.3277558773581002,
+            "branch_gammas_top5": [
+              0.7004113388051352,
+              0.5171728889062416,
+              0.11017164964672338
+            ],
+            "branch_voxels_top5": [
+              1534,
+              194,
+              28
+            ]
+          },
+          "edge_fluxes": {
+            "fluxes": {
+              "g01": -0.055266126883773505,
+              "g02": 0.1989853538859195,
+              "g03": 0.1658781061150954,
+              "g12": -0.3914845060029292,
+              "g13": -0.2898013549094661,
+              "g23": 0.013633989700604482
+            },
+            "divs": {
+              "div0": 0.3095973331172414,
+              "div1": -0.6260197340286218,
+              "div2": 0.2061331418176142,
+              "div3": 0.11028925909376625
+            },
+            "sum_sq": 0.3075958913530449,
+            "max_abs": 0.3914845060029292,
+            "min_abs": 0.013633989700604482,
+            "min_over_max": 0.03482638390930973,
+            "kirchhoff_rel_div": 1.599091980472754
+          },
+          "reeb": {
+            "0.15": {
+              "n_raw_nodes": 25,
+              "n_edges": 24,
+              "betti_1": 2,
+              "profile": {
+                "v0": 2,
+                "v1": 2,
+                "v2": 18,
+                "v3": 4,
+                "total_vertices": 26,
+                "twice_edges": 50
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 1,
+              "whittling_label": "SERIES_PARALLEL_K4_FREE"
+            },
+            "0.25": {
+              "n_raw_nodes": 36,
+              "n_edges": 33,
+              "betti_1": 2,
+              "profile": {
+                "v0": 2,
+                "v1": 7,
+                "v2": 24,
+                "v3": 5,
+                "total_vertices": 38,
+                "twice_edges": 70
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 1,
+              "whittling_label": "SERIES_PARALLEL_K4_FREE"
+            },
+            "0.40": {
+              "n_raw_nodes": 26,
+              "n_edges": 20,
+              "betti_1": 0,
+              "profile": {
+                "v0": 2,
+                "v1": 8,
+                "v2": 16,
+                "v3": 0,
+                "total_vertices": 26,
+                "twice_edges": 40
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 0,
+              "whittling_label": "TREE_FOREST"
+            }
+          }
+        },
+        {
+          "step_idx": 8,
+          "t": 0.18,
+          "E": 0.23816818563256065,
+          "Omega": 199.3328325445757,
+          "omega_inf": 215.95603670328953,
+          "core_halo_ratio": 15.295931480155918,
+          "phi_coh": 0.15294806506853462,
+          "hilbert_dim": {
+            "D_E": 45.20711478229301,
+            "D_Omega": 528.1491074979315,
+            "K_95": 14.89966442575134
+          },
+          "branches": {
+            "n_sparse_voxels": 1873,
+            "sparse_nnz_frac": 0.007144927978515625,
+            "hilbert_bijective_ok": true,
+            "mean_hilbert_gap": 129.33600427350427,
+            "n_branches": 4,
+            "gamma_max": 0.6831491167048899,
+            "gamma_sum": 1.354582608133688,
+            "branch_gammas_top5": [
+              0.6831491167048899,
+              0.5132506178430761,
+              0.0828663719790695,
+              0.07531650160665253
+            ],
+            "branch_voxels_top5": [
+              1581,
+              237,
+              26,
+              11
+            ]
+          },
+          "edge_fluxes": {
+            "fluxes": {
+              "g01": -0.018421413881628577,
+              "g02": 0.20792786837446975,
+              "g03": 0.0848375288822662,
+              "g12": -0.17020207297897896,
+              "g13": -0.11052497331140626,
+              "g23": 0.00789817119459695
+            },
+            "divs": {
+              "div0": 0.27434398337510735,
+              "div1": -0.26230563240875665,
+              "div2": -0.029827624200893833,
+              "div3": 0.01778927323454311
+            },
+            "sum_sq": 0.09201764972304634,
+            "max_abs": 0.20792786837446975,
+            "min_abs": 0.00789817119459695,
+            "min_over_max": 0.03798514964031979,
+            "kirchhoff_rel_div": 1.3194190154492655
+          },
+          "reeb": {
+            "0.15": {
+              "n_raw_nodes": 25,
+              "n_edges": 24,
+              "betti_1": 2,
+              "profile": {
+                "v0": 2,
+                "v1": 2,
+                "v2": 18,
+                "v3": 4,
+                "total_vertices": 26,
+                "twice_edges": 50
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 1,
+              "whittling_label": "SERIES_PARALLEL_K4_FREE"
+            },
+            "0.25": {
+              "n_raw_nodes": 35,
+              "n_edges": 33,
+              "betti_1": 2,
+              "profile": {
+                "v0": 2,
+                "v1": 5,
+                "v2": 25,
+                "v3": 5,
+                "total_vertices": 37,
+                "twice_edges": 70
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 1,
+              "whittling_label": "SERIES_PARALLEL_K4_FREE"
+            },
+            "0.40": {
+              "n_raw_nodes": 27,
+              "n_edges": 23,
+              "betti_1": 1,
+              "profile": {
+                "v0": 2,
+                "v1": 5,
+                "v2": 19,
+                "v3": 1,
+                "total_vertices": 27,
+                "twice_edges": 46
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 1,
+              "whittling_label": "SERIES_PARALLEL_K4_FREE"
+            }
+          }
+        }
+      ]
+    },
+    "k4_balanced_224": {
+      "scenario": "k4_balanced_224",
+      "loop_fluxes": [
+        2.0,
+        2.0,
+        4.0
+      ],
+      "N": 48,
+      "nu": 0.002,
+      "T": 0.18,
+      "steps": 105,
+      "wall_sec": 59.77,
+      "leray_hopf_rel_err": 1.3496607157406174e-07,
+      "max_tail_enstrophy_frac": 0.11456136681016493,
+      "k4_step_counts": {
+        "0.15": 0,
+        "0.25": 1,
+        "0.40": 0
+      },
+      "k4_first_collapse_t": 0.0225,
+      "k4_recurring_pair_count": 0,
+      "k4_recurring_gamma_drop_count": 0,
+      "wqo_015": {
+        "pair_count": 9,
+        "gamma_drop_count": 7
+      },
+      "wqo_040": {
+        "pair_count": 11,
+        "gamma_drop_count": 10
+      },
+      "max_core_halo_ratio": 21.55582717109034,
+      "holonomy": {
+        "consec_steps": [
+          {
+            "k0": 0,
+            "k1": 1,
+            "pas": 0.91878322873338
+          },
+          {
+            "k0": 1,
+            "k1": 2,
+            "pas": 0.9365419982536931
+          },
+          {
+            "k0": 2,
+            "k1": 3,
+            "pas": 0.8698046057119574
+          },
+          {
+            "k0": 3,
+            "k1": 4,
+            "pas": 0.8080962506063762
+          },
+          {
+            "k0": 4,
+            "k1": 5,
+            "pas": 0.8679234542419011
+          },
+          {
+            "k0": 5,
+            "k1": 6,
+            "pas": 0.8877409430343105
+          },
+          {
+            "k0": 6,
+            "k1": 7,
+            "pas": 0.9079062898898017
+          },
+          {
+            "k0": 7,
+            "k1": 8,
+            "pas": 0.8991865886541427
+          }
+        ],
+        "consec_triples": [
+          {
+            "triple": [
+              0,
+              1,
+              2
+            ],
+            "holonomy_res": 0.07285722260364293,
+            "holonomy_deg": 7.234668107092768,
+            "pas_ac": 0.7518690826728053
+          },
+          {
+            "triple": [
+              1,
+              2,
+              3
+            ],
+            "holonomy_res": 0.07097412278722236,
+            "holonomy_deg": 7.046578430129232,
+            "pas_ac": 0.7048309126291499
+          },
+          {
+            "triple": [
+              2,
+              3,
+              4
+            ],
+            "holonomy_res": 0.13528186008919157,
+            "holonomy_deg": 13.443448400552557,
+            "pas_ac": 0.544981102971148
+          },
+          {
+            "triple": [
+              3,
+              4,
+              5
+            ],
+            "holonomy_res": 0.13226281541791704,
+            "holonomy_deg": 13.14506859023464,
+            "pas_ac": 0.5483708827797577
+          },
+          {
+            "triple": [
+              4,
+              5,
+              6
+            ],
+            "holonomy_res": 0.10099590919908331,
+            "holonomy_deg": 10.032300147297367,
+            "pas_ac": 0.6181894923020913
+          },
+          {
+            "triple": [
+              5,
+              6,
+              7
+            ],
+            "holonomy_res": 0.0643142187059705,
+            "holonomy_deg": 6.384728197750774,
+            "pas_ac": 0.6659845179252291
+          },
+          {
+            "triple": [
+              6,
+              7,
+              8
+            ],
+            "holonomy_res": 0.04758053475576243,
+            "holonomy_deg": 4.722803737179535,
+            "pas_ac": 0.7042377377891382
+          }
+        ],
+        "mean_all_triples_res": 0.7539005058836438,
+        "mean_all_triples_deg": 90.83668096203071,
+        "max_all_triples_res": 1.4804203088505952,
+        "max_all_triples_deg": 195.49956657236942
+      },
+      "checkpoints": [
+        {
+          "step_idx": 0,
+          "t": 0.0,
+          "E": 0.29848469823484663,
+          "Omega": 350.0,
+          "omega_inf": 403.272599813663,
+          "core_halo_ratio": 21.55582717109034,
+          "phi_coh": 0.3223056254782519,
+          "hilbert_dim": {
+            "D_E": 88.73599967739018,
+            "D_Omega": 470.03387969905333,
+            "K_95": 11.045361017187261
+          },
+          "branches": {
+            "n_sparse_voxels": 990,
+            "sparse_nnz_frac": 0.00377655029296875,
+            "hilbert_bijective_ok": true,
+            "mean_hilbert_gap": 231.84934277047523,
+            "n_branches": 4,
+            "gamma_max": 1.050241228022938,
+            "gamma_sum": 1.6820411997693667,
+            "branch_gammas_top5": [
+              1.050241228022938,
+              0.2171931729903792,
+              0.21536259154397835,
+              0.19924420721207114
+            ],
+            "branch_voxels_top5": [
+              586,
+              162,
+              135,
+              107
+            ]
+          },
+          "edge_fluxes": {
+            "fluxes": {
+              "g01": -0.8258006860069095,
+              "g02": -4.6300026205011015e-05,
+              "g03": 0.8215067159274857,
+              "g12": 0.8124820391339946,
+              "g13": -1.6493677441727281,
+              "g23": 0.8248964284713848
+            },
+            "divs": {
+              "div0": -0.004340270105628763,
+              "div1": -0.011085019031824128,
+              "div2": 0.012460689363595123,
+              "div3": 0.002964599773857657
+            },
+            "sum_sq": 5.417815196604751,
+            "max_abs": 1.6493677441727281,
+            "min_abs": 4.6300026205011015e-05,
+            "min_over_max": 2.8071378483416187e-05,
+            "kirchhoff_rel_div": 0.0075548278469851
+          },
+          "reeb": {
+            "0.15": {
+              "n_raw_nodes": 19,
+              "n_edges": 19,
+              "betti_1": 2,
+              "profile": {
+                "v0": 1,
+                "v1": 1,
+                "v2": 15,
+                "v3": 3,
+                "total_vertices": 20,
+                "twice_edges": 40
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 1,
+              "whittling_label": "SERIES_PARALLEL_K4_FREE"
+            },
+            "0.25": {
+              "n_raw_nodes": 21,
+              "n_edges": 20,
+              "betti_1": 1,
+              "profile": {
+                "v0": 1,
+                "v1": 2,
+                "v2": 17,
+                "v3": 2,
+                "total_vertices": 22,
+                "twice_edges": 42
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 1,
+              "whittling_label": "SERIES_PARALLEL_K4_FREE"
+            },
+            "0.40": {
+              "n_raw_nodes": 24,
+              "n_edges": 19,
+              "betti_1": 0,
+              "profile": {
+                "v0": 1,
+                "v1": 8,
+                "v2": 15,
+                "v3": 0,
+                "total_vertices": 24,
+                "twice_edges": 38
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 0,
+              "whittling_label": "TREE_FOREST"
+            }
+          }
+        },
+        {
+          "step_idx": 1,
+          "t": 0.0225,
+          "E": 0.28379904415506096,
+          "Omega": 305.149301505584,
+          "omega_inf": 340.60921634751895,
+          "core_halo_ratio": 19.498455202198333,
+          "phi_coh": 0.23996113703131136,
+          "hilbert_dim": {
+            "D_E": 81.6551667189386,
+            "D_Omega": 450.2346946946606,
+            "K_95": 11.874342087037917
+          },
+          "branches": {
+            "n_sparse_voxels": 1364,
+            "sparse_nnz_frac": 0.0052032470703125,
+            "hilbert_bijective_ok": true,
+            "mean_hilbert_gap": 169.61115187087307,
+            "n_branches": 1,
+            "gamma_max": 1.0578976142805587,
+            "gamma_sum": 1.0578976142805587,
+            "branch_gammas_top5": [
+              1.0578976142805587
+            ],
+            "branch_voxels_top5": [
+              1361
+            ]
+          },
+          "edge_fluxes": {
+            "fluxes": {
+              "g01": -0.8162510366010157,
+              "g02": 0.0030532617393011375,
+              "g03": 0.8099325453282039,
+              "g12": 0.7346439290340759,
+              "g13": -1.6198042112972637,
+              "g23": 0.7738192187986438
+            },
+            "divs": {
+              "div0": -0.003265229533510716,
+              "div1": -0.06890924566217205,
+              "div2": 0.03612202802526676,
+              "div3": 0.036052447170416
+            },
+            "sum_sq": 5.084529373926423,
+            "max_abs": 1.6198042112972637,
+            "min_abs": 0.0030532617393011375,
+            "min_over_max": 0.0018849572794083864,
+            "kirchhoff_rel_div": 0.04254171286972036
+          },
+          "reeb": {
+            "0.15": {
+              "n_raw_nodes": 18,
+              "n_edges": 17,
+              "betti_1": 1,
+              "profile": {
+                "v0": 1,
+                "v1": 3,
+                "v2": 11,
+                "v3": 3,
+                "total_vertices": 18,
+                "twice_edges": 34
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 1,
+              "whittling_label": "SERIES_PARALLEL_K4_FREE"
+            },
+            "0.25": {
+              "n_raw_nodes": 21,
+              "n_edges": 20,
+              "betti_1": 1,
+              "profile": {
+                "v0": 1,
+                "v1": 3,
+                "v2": 14,
+                "v3": 3,
+                "total_vertices": 21,
+                "twice_edges": 40
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 1,
+              "whittling_label": "SERIES_PARALLEL_K4_FREE"
+            },
+            "0.40": {
+              "n_raw_nodes": 20,
+              "n_edges": 19,
+              "betti_1": 1,
+              "profile": {
+                "v0": 1,
+                "v1": 2,
+                "v2": 15,
+                "v3": 2,
+                "total_vertices": 20,
+                "twice_edges": 38
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 1,
+              "whittling_label": "SERIES_PARALLEL_K4_FREE"
+            }
+          }
+        },
+        {
+          "step_idx": 2,
+          "t": 0.045,
+          "E": 0.27081697775306607,
+          "Omega": 274.1605103793777,
+          "omega_inf": 294.7905935271808,
+          "core_halo_ratio": 17.8037370561511,
+          "phi_coh": 0.18967083332390886,
+          "hilbert_dim": {
+            "D_E": 74.72045233219723,
+            "D_Omega": 485.62115830775105,
+            "K_95": 14.177446878757825
+          },
+          "branches": {
+            "n_sparse_voxels": 1765,
+            "sparse_nnz_frac": 0.006732940673828125,
+            "hilbert_bijective_ok": true,
+            "mean_hilbert_gap": 131.04818594104307,
+            "n_branches": 1,
+            "gamma_max": 1.0963269224458236,
+            "gamma_sum": 1.0963269224458236,
+            "branch_gammas_top5": [
+              1.0963269224458236
+            ],
+            "branch_voxels_top5": [
+              1765
+            ]
+          },
+          "edge_fluxes": {
+            "fluxes": {
+              "g01": -0.7780473871470658,
+              "g02": 0.011228392361825842,
+              "g03": 0.7731458953125608,
+              "g12": 0.4160625840803765,
+              "g13": -1.4978225095767537,
+              "g23": 0.420639148801041
+            },
+            "divs": {
+              "div0": 0.006326900527320878,
+              "div1": -0.30371253834931133,
+              "div2": -0.006651827641161345,
+              "div3": 0.30403746546315186
+            },
+            "sum_sq": 3.7967560264505775,
+            "max_abs": 1.4978225095767537,
+            "min_abs": 0.011228392361825842,
+            "min_over_max": 0.0074964772461582905,
+            "kirchhoff_rel_div": 0.20298631080732327
+          },
+          "reeb": {
+            "0.15": {
+              "n_raw_nodes": 20,
+              "n_edges": 19,
+              "betti_1": 1,
+              "profile": {
+                "v0": 1,
+                "v1": 4,
+                "v2": 13,
+                "v3": 4,
+                "total_vertices": 22,
+                "twice_edges": 42
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 1,
+              "whittling_label": "SERIES_PARALLEL_K4_FREE"
+            },
+            "0.25": {
+              "n_raw_nodes": 20,
+              "n_edges": 19,
+              "betti_1": 1,
+              "profile": {
+                "v0": 1,
+                "v1": 3,
+                "v2": 13,
+                "v3": 3,
+                "total_vertices": 20,
+                "twice_edges": 38
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 1,
+              "whittling_label": "SERIES_PARALLEL_K4_FREE"
+            },
+            "0.40": {
+              "n_raw_nodes": 20,
+              "n_edges": 19,
+              "betti_1": 1,
+              "profile": {
+                "v0": 1,
+                "v1": 3,
+                "v2": 13,
+                "v3": 3,
+                "total_vertices": 20,
+                "twice_edges": 38
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 1,
+              "whittling_label": "SERIES_PARALLEL_K4_FREE"
+            }
+          }
+        },
+        {
+          "step_idx": 3,
+          "t": 0.0675,
+          "E": 0.25889378008118064,
+          "Omega": 257.9136741707254,
+          "omega_inf": 341.5464767359653,
+          "core_halo_ratio": 21.267313131697623,
+          "phi_coh": 0.2092696657045912,
+          "hilbert_dim": {
+            "D_E": 68.99095891421432,
+            "D_Omega": 547.0336095441501,
+            "K_95": 14.866068747318506
+          },
+          "branches": {
+            "n_sparse_voxels": 797,
+            "sparse_nnz_frac": 0.003040313720703125,
+            "hilbert_bijective_ok": true,
+            "mean_hilbert_gap": 290.25,
+            "n_branches": 6,
+            "gamma_max": 0.8308835633188223,
+            "gamma_sum": 2.0813682144030734,
+            "branch_gammas_top5": [
+              0.8308835633188223,
+              0.7823563151972991,
+              0.14577039540433281,
+              0.13505230438883822,
+              0.11892988328788912
+            ],
+            "branch_voxels_top5": [
+              422,
+              272,
+              32,
+              24,
+              17
+            ]
+          },
+          "edge_fluxes": {
+            "fluxes": {
+              "g01": -0.7022405172289029,
+              "g02": 0.020446068028625634,
+              "g03": 0.6931349322540952,
+              "g12": 0.06594643738667137,
+              "g13": -1.1565609551996754,
+              "g23": 0.025145162281488304
+            },
+            "divs": {
+              "div0": 0.011340483053817851,
+              "div1": -0.3883740005841011,
+              "div2": -0.061247343133808696,
+              "div3": 0.4382808606640919
+            },
+            "sum_sq": 2.3166102749291797,
+            "max_abs": 1.1565609551996754,
+            "min_abs": 0.020446068028625634,
+            "min_over_max": 0.01767833155416846,
+            "kirchhoff_rel_div": 0.3789518042206643
+          },
+          "reeb": {
+            "0.15": {
+              "n_raw_nodes": 21,
+              "n_edges": 21,
+              "betti_1": 2,
+              "profile": {
+                "v0": 1,
+                "v1": 2,
+                "v2": 14,
+                "v3": 4,
+                "total_vertices": 21,
+                "twice_edges": 42
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 1,
+              "whittling_label": "SERIES_PARALLEL_K4_FREE"
+            },
+            "0.25": {
+              "n_raw_nodes": 21,
+              "n_edges": 21,
+              "betti_1": 2,
+              "profile": {
+                "v0": 1,
+                "v1": 1,
+                "v2": 16,
+                "v3": 3,
+                "total_vertices": 21,
+                "twice_edges": 42
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 1,
+              "whittling_label": "SERIES_PARALLEL_K4_FREE"
+            },
+            "0.40": {
+              "n_raw_nodes": 22,
+              "n_edges": 16,
+              "betti_1": 0,
+              "profile": {
+                "v0": 3,
+                "v1": 8,
+                "v2": 9,
+                "v3": 2,
+                "total_vertices": 22,
+                "twice_edges": 32
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 0,
+              "whittling_label": "TREE_FOREST"
+            }
+          }
+        },
+        {
+          "step_idx": 4,
+          "t": 0.09,
+          "E": 0.2474901378135651,
+          "Omega": 249.60448352463365,
+          "omega_inf": 322.2709148310494,
+          "core_halo_ratio": 20.39834443945037,
+          "phi_coh": 0.19474057487158614,
+          "hilbert_dim": {
+            "D_E": 64.79886717655168,
+            "D_Omega": 612.9002235824989,
+            "K_95": 15.165750888103101
+          },
+          "branches": {
+            "n_sparse_voxels": 894,
+            "sparse_nnz_frac": 0.00341033935546875,
+            "hilbert_bijective_ok": true,
+            "mean_hilbert_gap": 258.3157894736842,
+            "n_branches": 4,
+            "gamma_max": 0.8448659341715186,
+            "gamma_sum": 1.9279346433138662,
+            "branch_gammas_top5": [
+              0.8448659341715186,
+              0.6934975638758638,
+              0.2463061379138351,
+              0.14326500735264877
+            ],
+            "branch_voxels_top5": [
+              475,
+              273,
+              99,
+              40
+            ]
+          },
+          "edge_fluxes": {
+            "fluxes": {
+              "g01": -0.5937504235465562,
+              "g02": 0.03327735739006781,
+              "g03": 0.5761254111383496,
+              "g12": -0.14106564022883863,
+              "g13": -0.7359910781815415,
+              "g23": -0.16342550351818366
+            },
+            "divs": {
+              "div0": 0.015652344981861188,
+              "div1": -0.28330629486382397,
+              "div2": -0.05563722067941285,
+              "div3": 0.3232911705613756
+            },
+            "sum_sq": 1.2738577145520855,
+            "max_abs": 0.7359910781815415,
+            "min_abs": 0.03327735739006781,
+            "min_over_max": 0.04521434889168525,
+            "kirchhoff_rel_div": 0.4392596325490127
+          },
+          "reeb": {
+            "0.15": {
+              "n_raw_nodes": 23,
+              "n_edges": 23,
+              "betti_1": 2,
+              "profile": {
+                "v0": 1,
+                "v1": 3,
+                "v2": 15,
+                "v3": 5,
+                "total_vertices": 24,
+                "twice_edges": 48
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 1,
+              "whittling_label": "SERIES_PARALLEL_K4_FREE"
+            },
+            "0.25": {
+              "n_raw_nodes": 21,
+              "n_edges": 21,
+              "betti_1": 2,
+              "profile": {
+                "v0": 1,
+                "v1": 1,
+                "v2": 16,
+                "v3": 3,
+                "total_vertices": 21,
+                "twice_edges": 42
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 1,
+              "whittling_label": "SERIES_PARALLEL_K4_FREE"
+            },
+            "0.40": {
+              "n_raw_nodes": 20,
+              "n_edges": 16,
+              "betti_1": 0,
+              "profile": {
+                "v0": 1,
+                "v1": 8,
+                "v2": 9,
+                "v3": 2,
+                "total_vertices": 20,
+                "twice_edges": 32
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 0,
+              "whittling_label": "TREE_FOREST"
+            }
+          }
+        },
+        {
+          "step_idx": 5,
+          "t": 0.11249999999999999,
+          "E": 0.23638013368652938,
+          "Omega": 244.51348665613762,
+          "omega_inf": 320.8794129445875,
+          "core_halo_ratio": 20.52061843840809,
+          "phi_coh": 0.19199836641539916,
+          "hilbert_dim": {
+            "D_E": 61.68585546076166,
+            "D_Omega": 679.6156734935207,
+            "K_95": 15.329709716755891
+          },
+          "branches": {
+            "n_sparse_voxels": 882,
+            "sparse_nnz_frac": 0.00336456298828125,
+            "hilbert_bijective_ok": true,
+            "mean_hilbert_gap": 261.75936435868334,
+            "n_branches": 4,
+            "gamma_max": 0.7364686761908719,
+            "gamma_sum": 1.7021577624469137,
+            "branch_gammas_top5": [
+              0.7364686761908719,
+              0.6061988359945737,
+              0.25342132907801734,
+              0.10606892118345074
+            ],
+            "branch_voxels_top5": [
+              451,
+              298,
+              104,
+              18
+            ]
+          },
+          "edge_fluxes": {
+            "fluxes": {
+              "g01": -0.46809068289172284,
+              "g02": 0.050872242682300214,
+              "g03": 0.44401752834243263,
+              "g12": -0.13977508780011125,
+              "g13": -0.44539047807743226,
+              "g23": -0.10705149583916783
+            },
+            "divs": {
+              "div0": 0.02679908813301002,
+              "div1": -0.1170748829858207,
+              "div2": -0.018148650721356796,
+              "div3": 0.10842444557416746
+            },
+            "sum_sq": 0.6482182138538651,
+            "max_abs": 0.46809068289172284,
+            "min_abs": 0.050872242682300214,
+            "min_over_max": 0.10868031460918398,
+            "kirchhoff_rel_div": 0.2501115430509478
+          },
+          "reeb": {
+            "0.15": {
+              "n_raw_nodes": 21,
+              "n_edges": 21,
+              "betti_1": 2,
+              "profile": {
+                "v0": 1,
+                "v1": 3,
+                "v2": 14,
+                "v3": 5,
+                "total_vertices": 23,
+                "twice_edges": 46
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 1,
+              "whittling_label": "SERIES_PARALLEL_K4_FREE"
+            },
+            "0.25": {
+              "n_raw_nodes": 25,
+              "n_edges": 25,
+              "betti_1": 2,
+              "profile": {
+                "v0": 1,
+                "v1": 2,
+                "v2": 18,
+                "v3": 4,
+                "total_vertices": 25,
+                "twice_edges": 50
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 1,
+              "whittling_label": "SERIES_PARALLEL_K4_FREE"
+            },
+            "0.40": {
+              "n_raw_nodes": 18,
+              "n_edges": 14,
+              "betti_1": 0,
+              "profile": {
+                "v0": 1,
+                "v1": 7,
+                "v2": 9,
+                "v3": 1,
+                "total_vertices": 18,
+                "twice_edges": 28
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 0,
+              "whittling_label": "TREE_FOREST"
+            }
+          }
+        },
+        {
+          "step_idx": 6,
+          "t": 0.135,
+          "E": 0.225502153703052,
+          "Omega": 238.38855676560334,
+          "omega_inf": 269.9687925725731,
+          "core_halo_ratio": 17.485210377128084,
+          "phi_coh": 0.16131593567270075,
+          "hilbert_dim": {
+            "D_E": 59.17723902121067,
+            "D_Omega": 739.4039545592267,
+            "K_95": 15.7797338380595
+          },
+          "branches": {
+            "n_sparse_voxels": 1447,
+            "sparse_nnz_frac": 0.005519866943359375,
+            "hilbert_bijective_ok": true,
+            "mean_hilbert_gap": 159.56085753803598,
+            "n_branches": 3,
+            "gamma_max": 0.7415571763511072,
+            "gamma_sum": 1.5090491410152809,
+            "branch_gammas_top5": [
+              0.7415571763511072,
+              0.6115447535512792,
+              0.1559472111128945
+            ],
+            "branch_voxels_top5": [
+              1012,
+              363,
+              70
+            ]
+          },
+          "edge_fluxes": {
+            "fluxes": {
+              "g01": -0.3434948402754398,
+              "g02": 0.06883119778247156,
+              "g03": 0.32411967294215316,
+              "g12": -0.167026995179863,
+              "g13": -0.2737893136152356,
+              "g23": -0.03307866046231458
+            },
+            "divs": {
+              "div0": 0.049456030449184896,
+              "div1": -0.09732146851965881,
+              "div2": 0.06511713693507687,
+              "div3": -0.01725169886460296
+            },
+            "sum_sq": 0.33173280461884486,
+            "max_abs": 0.3434948402754398,
+            "min_abs": 0.03307866046231458,
+            "min_over_max": 0.09630031250480979,
+            "kirchhoff_rel_div": 0.2833273083275987
+          },
+          "reeb": {
+            "0.15": {
+              "n_raw_nodes": 24,
+              "n_edges": 23,
+              "betti_1": 2,
+              "profile": {
+                "v0": 2,
+                "v1": 2,
+                "v2": 16,
+                "v3": 4,
+                "total_vertices": 24,
+                "twice_edges": 46
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 1,
+              "whittling_label": "SERIES_PARALLEL_K4_FREE"
+            },
+            "0.25": {
+              "n_raw_nodes": 26,
+              "n_edges": 26,
+              "betti_1": 2,
+              "profile": {
+                "v0": 1,
+                "v1": 4,
+                "v2": 18,
+                "v3": 6,
+                "total_vertices": 29,
+                "twice_edges": 58
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 1,
+              "whittling_label": "SERIES_PARALLEL_K4_FREE"
+            },
+            "0.40": {
+              "n_raw_nodes": 28,
+              "n_edges": 24,
+              "betti_1": 0,
+              "profile": {
+                "v0": 1,
+                "v1": 9,
+                "v2": 16,
+                "v3": 3,
+                "total_vertices": 29,
+                "twice_edges": 50
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 0,
+              "whittling_label": "TREE_FOREST"
+            }
+          }
+        },
+        {
+          "step_idx": 7,
+          "t": 0.1575,
+          "E": 0.21496235107267472,
+          "Omega": 229.68786117702032,
+          "omega_inf": 240.45033458907344,
+          "core_halo_ratio": 15.865595000392107,
+          "phi_coh": 0.1472780517380875,
+          "hilbert_dim": {
+            "D_E": 57.08093939544782,
+            "D_Omega": 772.4890402815698,
+            "K_95": 16.09347693943108
+          },
+          "branches": {
+            "n_sparse_voxels": 1866,
+            "sparse_nnz_frac": 0.00711822509765625,
+            "hilbert_bijective_ok": true,
+            "mean_hilbert_gap": 123.50455764075068,
+            "n_branches": 3,
+            "gamma_max": 0.6130451813918381,
+            "gamma_sum": 1.3595246293226646,
+            "branch_gammas_top5": [
+              0.6130451813918381,
+              0.5714764936478416,
+              0.1750029542829849
+            ],
+            "branch_voxels_top5": [
+              1182,
+              570,
+              114
+            ]
+          },
+          "edge_fluxes": {
+            "fluxes": {
+              "g01": -0.23041437007923252,
+              "g02": 0.07182177032630664,
+              "g03": 0.2280576827544761,
+              "g12": -0.29388523218978596,
+              "g13": -0.3181632928153072,
+              "g23": -0.012403700579694931
+            },
+            "divs": {
+              "div0": 0.06946508300155022,
+              "div1": -0.3816341549258606,
+              "div2": 0.20965976128378438,
+              "div3": 0.10250931064052603
+            },
+            "sum_sq": 0.2980097176775496,
+            "max_abs": 0.3181632928153072,
+            "min_abs": 0.012403700579694931,
+            "min_over_max": 0.038985328791197926,
+            "kirchhoff_rel_div": 1.1994914672554575
+          },
+          "reeb": {
+            "0.15": {
+              "n_raw_nodes": 21,
+              "n_edges": 20,
+              "betti_1": 2,
+              "profile": {
+                "v0": 2,
+                "v1": 1,
+                "v2": 15,
+                "v3": 3,
+                "total_vertices": 21,
+                "twice_edges": 40
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 1,
+              "whittling_label": "SERIES_PARALLEL_K4_FREE"
+            },
+            "0.25": {
+              "n_raw_nodes": 27,
+              "n_edges": 28,
+              "betti_1": 3,
+              "profile": {
+                "v0": 1,
+                "v1": 5,
+                "v2": 17,
+                "v3": 9,
+                "total_vertices": 32,
+                "twice_edges": 66
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 1,
+              "whittling_label": "SERIES_PARALLEL_K4_FREE"
+            },
+            "0.40": {
+              "n_raw_nodes": 30,
+              "n_edges": 26,
+              "betti_1": 0,
+              "profile": {
+                "v0": 1,
+                "v1": 11,
+                "v2": 14,
+                "v3": 5,
+                "total_vertices": 31,
+                "twice_edges": 54
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 0,
+              "whittling_label": "TREE_FOREST"
+            }
+          }
+        },
+        {
+          "step_idx": 8,
+          "t": 0.18,
+          "E": 0.2048623444915849,
+          "Omega": 218.92666955258787,
+          "omega_inf": 214.8423906407533,
+          "core_halo_ratio": 14.520134562685291,
+          "phi_coh": 0.13658059597662353,
+          "hilbert_dim": {
+            "D_E": 55.23563952430497,
+            "D_Omega": 775.344791293482,
+            "K_95": 16.0312195418814
+          },
+          "branches": {
+            "n_sparse_voxels": 2358,
+            "sparse_nnz_frac": 0.00899505615234375,
+            "hilbert_bijective_ok": true,
+            "mean_hilbert_gap": 102.26050063640221,
+            "n_branches": 2,
+            "gamma_max": 0.6703780479496324,
+            "gamma_sum": 1.2503327411464609,
+            "branch_gammas_top5": [
+              0.6703780479496324,
+              0.5799546931968286
+            ],
+            "branch_voxels_top5": [
+              1661,
+              686
+            ]
+          },
+          "edge_fluxes": {
+            "fluxes": {
+              "g01": -0.13755916491205086,
+              "g02": 0.07041615414308869,
+              "g03": 0.15177984042647533,
+              "g12": -0.45276424083891464,
+              "g13": -0.25966691857070456,
+              "g23": -0.009165122597394684
+            },
+            "divs": {
+              "div0": 0.08463682965751315,
+              "div1": -0.5748719944975683,
+              "div2": 0.3731829640984313,
+              "div3": 0.11705220074162392
+            },
+            "sum_sq": 0.31942444443015927,
+            "max_abs": 0.45276424083891464,
+            "min_abs": 0.009165122597394684,
+            "min_over_max": 0.020242593762291993,
+            "kirchhoff_rel_div": 1.2696938994837657
+          },
+          "reeb": {
+            "0.15": {
+              "n_raw_nodes": 19,
+              "n_edges": 18,
+              "betti_1": 1,
+              "profile": {
+                "v0": 1,
+                "v1": 1,
+                "v2": 16,
+                "v3": 1,
+                "total_vertices": 19,
+                "twice_edges": 36
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 1,
+              "whittling_label": "SERIES_PARALLEL_K4_FREE"
+            },
+            "0.25": {
+              "n_raw_nodes": 27,
+              "n_edges": 29,
+              "betti_1": 4,
+              "profile": {
+                "v0": 1,
+                "v1": 4,
+                "v2": 17,
+                "v3": 10,
+                "total_vertices": 32,
+                "twice_edges": 68
+              },
+              "k4_info": {
+                "has_k4_minor": true,
+                "v_core": 4,
+                "e_core": 6,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 2,
+              "whittling_label": "PLANAR_WITH_K4"
+            },
+            "0.40": {
+              "n_raw_nodes": 30,
+              "n_edges": 27,
+              "betti_1": 1,
+              "profile": {
+                "v0": 1,
+                "v1": 7,
+                "v2": 19,
+                "v3": 3,
+                "total_vertices": 30,
+                "twice_edges": 54
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 1,
+              "whittling_label": "SERIES_PARALLEL_K4_FREE"
+            }
+          }
+        }
+      ]
+    },
+    "k4_compact_2m11": {
+      "scenario": "k4_compact_2m11",
+      "loop_fluxes": [
+        2.0,
+        -1.0,
+        1.0
+      ],
+      "N": 48,
+      "nu": 0.002,
+      "T": 0.18,
+      "steps": 109,
+      "wall_sec": 69.15,
+      "leray_hopf_rel_err": 3.6858734364321865e-07,
+      "max_tail_enstrophy_frac": 0.11458196585896646,
+      "k4_step_counts": {
+        "0.15": 2,
+        "0.25": 2,
+        "0.40": 0
+      },
+      "k4_first_collapse_t": 0.045,
+      "k4_recurring_pair_count": 1,
+      "k4_recurring_gamma_drop_count": 1,
+      "wqo_015": {
+        "pair_count": 8,
+        "gamma_drop_count": 8
+      },
+      "wqo_040": {
+        "pair_count": 2,
+        "gamma_drop_count": 2
+      },
+      "max_core_halo_ratio": 20.184500372270225,
+      "holonomy": {
+        "consec_steps": [
+          {
+            "k0": 0,
+            "k1": 1,
+            "pas": 0.9086880344950374
+          },
+          {
+            "k0": 1,
+            "k1": 2,
+            "pas": 0.9037852086736469
+          },
+          {
+            "k0": 2,
+            "k1": 3,
+            "pas": 0.8657959484966098
+          },
+          {
+            "k0": 3,
+            "k1": 4,
+            "pas": 0.8774247675031718
+          },
+          {
+            "k0": 4,
+            "k1": 5,
+            "pas": 0.8932201265455644
+          },
+          {
+            "k0": 5,
+            "k1": 6,
+            "pas": 0.9072196041363214
+          },
+          {
+            "k0": 6,
+            "k1": 7,
+            "pas": 0.9206550738305415
+          },
+          {
+            "k0": 7,
+            "k1": 8,
+            "pas": 0.926017240065499
+          }
+        ],
+        "consec_triples": [
+          {
+            "triple": [
+              0,
+              1,
+              2
+            ],
+            "holonomy_res": 0.13355656248421938,
+            "holonomy_deg": 13.277602373342862,
+            "pas_ac": 0.6894441882395823
+          },
+          {
+            "triple": [
+              1,
+              2,
+              3
+            ],
+            "holonomy_res": 0.17075563706377717,
+            "holonomy_deg": 16.9982919450305,
+            "pas_ac": 0.633299332780392
+          },
+          {
+            "triple": [
+              2,
+              3,
+              4
+            ],
+            "holonomy_res": 0.11170501748952676,
+            "holonomy_deg": 11.09621574282781,
+            "pas_ac": 0.5992561918025554
+          },
+          {
+            "triple": [
+              3,
+              4,
+              5
+            ],
+            "holonomy_res": 0.08196113716608042,
+            "holonomy_deg": 8.139343472891557,
+            "pas_ac": 0.6408228504289512
+          },
+          {
+            "triple": [
+              4,
+              5,
+              6
+            ],
+            "holonomy_res": 0.06429999471817975,
+            "holonomy_deg": 6.383928041929591,
+            "pas_ac": 0.6869277761585997
+          },
+          {
+            "triple": [
+              5,
+              6,
+              7
+            ],
+            "holonomy_res": 0.07450558721219483,
+            "holonomy_deg": 7.397308007904436,
+            "pas_ac": 0.7401610849906619
+          },
+          {
+            "triple": [
+              6,
+              7,
+              8
+            ],
+            "holonomy_res": 0.058360395339788804,
+            "holonomy_deg": 5.793173194594621,
+            "pas_ac": 0.7612644410933598
+          }
+        ],
+        "mean_all_triples_res": 0.7007261243288421,
+        "mean_all_triples_deg": 80.74658313244926,
+        "max_all_triples_res": 1.190521010474644,
+        "max_all_triples_deg": 175.06470917574435
+      },
+      "checkpoints": [
+        {
+          "step_idx": 0,
+          "t": 0.0,
+          "E": 0.2802230199723753,
+          "Omega": 350.0,
+          "omega_inf": 377.6174245812313,
+          "core_halo_ratio": 20.184500372270225,
+          "phi_coh": 0.3040495854137756,
+          "hilbert_dim": {
+            "D_E": 93.19628802503154,
+            "D_Omega": 462.1691121838558,
+            "K_95": 11.045361017187261
+          },
+          "branches": {
+            "n_sparse_voxels": 1148,
+            "sparse_nnz_frac": 0.0043792724609375,
+            "hilbert_bijective_ok": true,
+            "mean_hilbert_gap": 197.70444638186575,
+            "n_branches": 2,
+            "gamma_max": 1.0027763706218509,
+            "gamma_sum": 1.4742662640667605,
+            "branch_gammas_top5": [
+              1.0027763706218509,
+              0.47148989344490977
+            ],
+            "branch_voxels_top5": [
+              842,
+              306
+            ]
+          },
+          "edge_fluxes": {
+            "fluxes": {
+              "g01": 0.5188988497792064,
+              "g02": -1.555694504737871,
+              "g03": 1.0327677635389363,
+              "g12": 1.0328985332488825,
+              "g13": -0.5181919859548545,
+              "g23": -0.518958878073575
+            },
+            "divs": {
+              "div0": -0.004027891419728258,
+              "div1": -0.004192302485178434,
+              "div2": 0.003837093415413495,
+              "div3": 0.004383100489493197
+            },
+            "sum_sq": 5.3607712932059215,
+            "max_abs": 1.555694504737871,
+            "min_abs": 0.5181919859548545,
+            "min_over_max": 0.3330936661257719,
+            "kirchhoff_rel_div": 0.002817455789773927
+          },
+          "reeb": {
+            "0.15": {
+              "n_raw_nodes": 21,
+              "n_edges": 22,
+              "betti_1": 3,
+              "profile": {
+                "v0": 1,
+                "v1": 1,
+                "v2": 15,
+                "v3": 5,
+                "total_vertices": 22,
+                "twice_edges": 46
+              },
+              "k4_info": {
+                "has_k4_minor": true,
+                "v_core": 4,
+                "e_core": 6,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 2,
+              "whittling_label": "PLANAR_WITH_K4"
+            },
+            "0.25": {
+              "n_raw_nodes": 25,
+              "n_edges": 24,
+              "betti_1": 1,
+              "profile": {
+                "v0": 1,
+                "v1": 3,
+                "v2": 19,
+                "v3": 3,
+                "total_vertices": 26,
+                "twice_edges": 50
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 1,
+              "whittling_label": "SERIES_PARALLEL_K4_FREE"
+            },
+            "0.40": {
+              "n_raw_nodes": 18,
+              "n_edges": 15,
+              "betti_1": 0,
+              "profile": {
+                "v0": 1,
+                "v1": 4,
+                "v2": 13,
+                "v3": 0,
+                "total_vertices": 18,
+                "twice_edges": 30
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 0,
+              "whittling_label": "TREE_FOREST"
+            }
+          }
+        },
+        {
+          "step_idx": 1,
+          "t": 0.0225,
+          "E": 0.26546072478682964,
+          "Omega": 309.03982637287436,
+          "omega_inf": 331.0725132766,
+          "core_halo_ratio": 18.832843616113063,
+          "phi_coh": 0.23358262987203443,
+          "hilbert_dim": {
+            "D_E": 87.21048434585956,
+            "D_Omega": 427.4079510713781,
+            "K_95": 11.916375287812984
+          },
+          "branches": {
+            "n_sparse_voxels": 1372,
+            "sparse_nnz_frac": 0.0052337646484375,
+            "hilbert_bijective_ok": true,
+            "mean_hilbert_gap": 169.27425237053245,
+            "n_branches": 1,
+            "gamma_max": 0.9944767414661867,
+            "gamma_sum": 0.9944767414661867,
+            "branch_gammas_top5": [
+              0.9944767414661867
+            ],
+            "branch_voxels_top5": [
+              1372
+            ]
+          },
+          "edge_fluxes": {
+            "fluxes": {
+              "g01": 0.5141898653569734,
+              "g02": -1.523133497719802,
+              "g03": 0.9745434193502296,
+              "g12": 1.0060901653860044,
+              "g13": -0.50677572766081,
+              "g23": -0.5090930222933053
+            },
+            "divs": {
+              "div0": -0.0344002130125991,
+              "div1": -0.01487542763177907,
+              "div2": 0.007950310040492403,
+              "div3": 0.04132533060388577
+            },
+            "sum_sq": 5.062276510091132,
+            "max_abs": 1.523133497719802,
+            "min_abs": 0.50677572766081,
+            "min_over_max": 0.3327191795200326,
+            "kirchhoff_rel_div": 0.027131785011459342
+          },
+          "reeb": {
+            "0.15": {
+              "n_raw_nodes": 19,
+              "n_edges": 20,
+              "betti_1": 3,
+              "profile": {
+                "v0": 1,
+                "v1": 2,
+                "v2": 11,
+                "v3": 6,
+                "total_vertices": 20,
+                "twice_edges": 42
+              },
+              "k4_info": {
+                "has_k4_minor": true,
+                "v_core": 4,
+                "e_core": 6,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 2,
+              "whittling_label": "PLANAR_WITH_K4"
+            },
+            "0.25": {
+              "n_raw_nodes": 22,
+              "n_edges": 23,
+              "betti_1": 3,
+              "profile": {
+                "v0": 1,
+                "v1": 2,
+                "v2": 14,
+                "v3": 6,
+                "total_vertices": 23,
+                "twice_edges": 48
+              },
+              "k4_info": {
+                "has_k4_minor": true,
+                "v_core": 4,
+                "e_core": 6,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 2,
+              "whittling_label": "PLANAR_WITH_K4"
+            },
+            "0.40": {
+              "n_raw_nodes": 17,
+              "n_edges": 15,
+              "betti_1": 0,
+              "profile": {
+                "v0": 1,
+                "v1": 3,
+                "v2": 12,
+                "v3": 1,
+                "total_vertices": 17,
+                "twice_edges": 30
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 0,
+              "whittling_label": "TREE_FOREST"
+            }
+          }
+        },
+        {
+          "step_idx": 2,
+          "t": 0.045,
+          "E": 0.25221479500232563,
+          "Omega": 281.4864889946706,
+          "omega_inf": 307.40309117177213,
+          "core_halo_ratio": 18.322277366793763,
+          "phi_coh": 0.19777333928808724,
+          "hilbert_dim": {
+            "D_E": 83.11632161545378,
+            "D_Omega": 439.6167979020014,
+            "K_95": 13.92838827718412
+          },
+          "branches": {
+            "n_sparse_voxels": 1479,
+            "sparse_nnz_frac": 0.005641937255859375,
+            "hilbert_bijective_ok": true,
+            "mean_hilbert_gap": 156.7002706359946,
+            "n_branches": 1,
+            "gamma_max": 0.9234304649139069,
+            "gamma_sum": 0.9234304649139069,
+            "branch_gammas_top5": [
+              0.9234304649139069
+            ],
+            "branch_voxels_top5": [
+              1474
+            ]
+          },
+          "edge_fluxes": {
+            "fluxes": {
+              "g01": 0.49345684207277646,
+              "g02": -1.3911714294584518,
+              "g03": 0.7250793680468121,
+              "g12": 0.8780840291136357,
+              "g13": -0.4464249496930348,
+              "g23": -0.46917401936769915
+            },
+            "divs": {
+              "div0": -0.17263521933886328,
+              "div1": -0.06179776265217557,
+              "div2": 0.043913380977117,
+              "div3": 0.1905196010139219
+            },
+            "sum_sq": 3.8950487494395807,
+            "max_abs": 1.3911714294584518,
+            "min_abs": 0.4464249496930348,
+            "min_over_max": 0.3208985896632573,
+            "kirchhoff_rel_div": 0.1369490466664388
+          },
+          "reeb": {
+            "0.15": {
+              "n_raw_nodes": 19,
+              "n_edges": 20,
+              "betti_1": 3,
+              "profile": {
+                "v0": 1,
+                "v1": 3,
+                "v2": 11,
+                "v3": 7,
+                "total_vertices": 22,
+                "twice_edges": 46
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 1,
+              "whittling_label": "SERIES_PARALLEL_K4_FREE"
+            },
+            "0.25": {
+              "n_raw_nodes": 20,
+              "n_edges": 21,
+              "betti_1": 3,
+              "profile": {
+                "v0": 1,
+                "v1": 3,
+                "v2": 11,
+                "v3": 7,
+                "total_vertices": 22,
+                "twice_edges": 46
+              },
+              "k4_info": {
+                "has_k4_minor": true,
+                "v_core": 4,
+                "e_core": 6,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 2,
+              "whittling_label": "PLANAR_WITH_K4"
+            },
+            "0.40": {
+              "n_raw_nodes": 18,
+              "n_edges": 16,
+              "betti_1": 0,
+              "profile": {
+                "v0": 1,
+                "v1": 2,
+                "v2": 15,
+                "v3": 0,
+                "total_vertices": 18,
+                "twice_edges": 32
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 0,
+              "whittling_label": "TREE_FOREST"
+            }
+          }
+        },
+        {
+          "step_idx": 3,
+          "t": 0.0675,
+          "E": 0.23995524570621843,
+          "Omega": 265.39565464370594,
+          "omega_inf": 302.8445155374463,
+          "core_halo_ratio": 18.58971831854582,
+          "phi_coh": 0.18961319736528628,
+          "hilbert_dim": {
+            "D_E": 80.04146809416802,
+            "D_Omega": 482.33175010662586,
+            "K_95": 14.560219778561036
+          },
+          "branches": {
+            "n_sparse_voxels": 1263,
+            "sparse_nnz_frac": 0.004817962646484375,
+            "hilbert_bijective_ok": true,
+            "mean_hilbert_gap": 183.11727416798732,
+            "n_branches": 5,
+            "gamma_max": 0.7972705027841832,
+            "gamma_sum": 1.5927126431159164,
+            "branch_gammas_top5": [
+              0.7972705027841832,
+              0.3698142413655949,
+              0.1669908831373853,
+              0.16631844906548904,
+              0.09231856676326403
+            ],
+            "branch_voxels_top5": [
+              1104,
+              70,
+              27,
+              33,
+              22
+            ]
+          },
+          "edge_fluxes": {
+            "fluxes": {
+              "g01": 0.4584302588542234,
+              "g02": -1.0150588051898344,
+              "g03": 0.3551395390579876,
+              "g12": 0.6516629853284073,
+              "g13": -0.31242467943834273,
+              "g23": -0.33684571303942995
+            },
+            "divs": {
+              "div0": -0.20148900727762337,
+              "div1": -0.11919195296415885,
+              "div2": 0.026550106821997155,
+              "div3": 0.29413085341978507
+            },
+            "sum_sq": 2.0023656335912094,
+            "max_abs": 1.0150588051898344,
+            "min_abs": 0.31242467943834273,
+            "min_over_max": 0.3077897337976529,
+            "kirchhoff_rel_div": 0.2897673040378949
+          },
+          "reeb": {
+            "0.15": {
+              "n_raw_nodes": 20,
+              "n_edges": 21,
+              "betti_1": 3,
+              "profile": {
+                "v0": 1,
+                "v1": 4,
+                "v2": 11,
+                "v3": 8,
+                "total_vertices": 24,
+                "twice_edges": 50
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 1,
+              "whittling_label": "SERIES_PARALLEL_K4_FREE"
+            },
+            "0.25": {
+              "n_raw_nodes": 23,
+              "n_edges": 23,
+              "betti_1": 2,
+              "profile": {
+                "v0": 1,
+                "v1": 5,
+                "v2": 12,
+                "v3": 7,
+                "total_vertices": 25,
+                "twice_edges": 50
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 1,
+              "whittling_label": "SERIES_PARALLEL_K4_FREE"
+            },
+            "0.40": {
+              "n_raw_nodes": 22,
+              "n_edges": 16,
+              "betti_1": 0,
+              "profile": {
+                "v0": 2,
+                "v1": 8,
+                "v2": 12,
+                "v3": 0,
+                "total_vertices": 22,
+                "twice_edges": 32
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 0,
+              "whittling_label": "TREE_FOREST"
+            }
+          }
+        },
+        {
+          "step_idx": 4,
+          "t": 0.09,
+          "E": 0.22818051274631904,
+          "Omega": 258.88213339222887,
+          "omega_inf": 321.02231692952626,
+          "core_halo_ratio": 19.951896600537797,
+          "phi_coh": 0.19441114322613579,
+          "hilbert_dim": {
+            "D_E": 77.47652429924555,
+            "D_Omega": 570.8286715660878,
+            "K_95": 15.066519173319364
+          },
+          "branches": {
+            "n_sparse_voxels": 813,
+            "sparse_nnz_frac": 0.003101348876953125,
+            "hilbert_bijective_ok": true,
+            "mean_hilbert_gap": 283.9950738916256,
+            "n_branches": 6,
+            "gamma_max": 0.6291059891361961,
+            "gamma_sum": 1.8251691817682483,
+            "branch_gammas_top5": [
+              0.6291059891361961,
+              0.5662573089206553,
+              0.23547808620556196,
+              0.14441937787560824,
+              0.1330693363001201
+            ],
+            "branch_voxels_top5": [
+              385,
+              292,
+              64,
+              24,
+              23
+            ]
+          },
+          "edge_fluxes": {
+            "fluxes": {
+              "g01": 0.4150235974149578,
+              "g02": -0.6758477302746588,
+              "g03": 0.1192007999233604,
+              "g12": 0.41063536442225756,
+              "g13": -0.14565383410778535,
+              "g23": -0.22718889869873823
+            },
+            "divs": {
+              "div0": -0.1416233329363406,
+              "div1": -0.1500420671004856,
+              "div2": 0.03802346715366303,
+              "div3": 0.25364193288316317
+            },
+            "sum_sq": 0.884674809227474,
+            "max_abs": 0.6758477302746588,
+            "min_abs": 0.1192007999233604,
+            "min_over_max": 0.17637227230890928,
+            "kirchhoff_rel_div": 0.37529449537410625
+          },
+          "reeb": {
+            "0.15": {
+              "n_raw_nodes": 20,
+              "n_edges": 21,
+              "betti_1": 3,
+              "profile": {
+                "v0": 1,
+                "v1": 4,
+                "v2": 11,
+                "v3": 8,
+                "total_vertices": 24,
+                "twice_edges": 50
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 1,
+              "whittling_label": "SERIES_PARALLEL_K4_FREE"
+            },
+            "0.25": {
+              "n_raw_nodes": 26,
+              "n_edges": 25,
+              "betti_1": 1,
+              "profile": {
+                "v0": 1,
+                "v1": 4,
+                "v2": 17,
+                "v3": 4,
+                "total_vertices": 26,
+                "twice_edges": 50
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 1,
+              "whittling_label": "SERIES_PARALLEL_K4_FREE"
+            },
+            "0.40": {
+              "n_raw_nodes": 18,
+              "n_edges": 11,
+              "betti_1": 0,
+              "profile": {
+                "v0": 4,
+                "v1": 7,
+                "v2": 6,
+                "v3": 1,
+                "total_vertices": 18,
+                "twice_edges": 22
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 0,
+              "whittling_label": "TREE_FOREST"
+            }
+          }
+        },
+        {
+          "step_idx": 5,
+          "t": 0.11249999999999999,
+          "E": 0.21666607909400382,
+          "Omega": 251.7352782347969,
+          "omega_inf": 295.8934962362379,
+          "core_halo_ratio": 18.64933620960633,
+          "phi_coh": 0.17309152992342958,
+          "hilbert_dim": {
+            "D_E": 74.8974498202592,
+            "D_Omega": 663.3335032322138,
+            "K_95": 15.620499351813308
+          },
+          "branches": {
+            "n_sparse_voxels": 973,
+            "sparse_nnz_frac": 0.003711700439453125,
+            "hilbert_bijective_ok": true,
+            "mean_hilbert_gap": 223.2119341563786,
+            "n_branches": 9,
+            "gamma_max": 0.6510741955467872,
+            "gamma_sum": 2.427758859921217,
+            "branch_gammas_top5": [
+              0.6510741955467872,
+              0.4987524717490202,
+              0.37476947086890494,
+              0.22127726492944935,
+              0.18252938089520443
+            ],
+            "branch_voxels_top5": [
+              438,
+              222,
+              111,
+              48,
+              31
+            ]
+          },
+          "edge_fluxes": {
+            "fluxes": {
+              "g01": 0.36704823297574435,
+              "g02": -0.5427348220283047,
+              "g03": 0.03079835694653389,
+              "g12": 0.2447135048652256,
+              "g13": -0.03283919492665858,
+              "g23": -0.13922523826361222
+            },
+            "divs": {
+              "div0": -0.14488823210602647,
+              "div1": -0.1551739230371773,
+              "div2": 0.1587960788994669,
+              "div3": 0.1412660762437369
+            },
+            "sum_sq": 0.5105808103197315,
+            "max_abs": 0.5427348220283047,
+            "min_abs": 0.03079835694653389,
+            "min_over_max": 0.05674660201723281,
+            "kirchhoff_rel_div": 0.29258502026093575
+          },
+          "reeb": {
+            "0.15": {
+              "n_raw_nodes": 23,
+              "n_edges": 23,
+              "betti_1": 3,
+              "profile": {
+                "v0": 2,
+                "v1": 3,
+                "v2": 13,
+                "v3": 7,
+                "total_vertices": 25,
+                "twice_edges": 50
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 1,
+              "whittling_label": "SERIES_PARALLEL_K4_FREE"
+            },
+            "0.25": {
+              "n_raw_nodes": 26,
+              "n_edges": 26,
+              "betti_1": 2,
+              "profile": {
+                "v0": 1,
+                "v1": 6,
+                "v2": 14,
+                "v3": 8,
+                "total_vertices": 29,
+                "twice_edges": 58
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 1,
+              "whittling_label": "SERIES_PARALLEL_K4_FREE"
+            },
+            "0.40": {
+              "n_raw_nodes": 21,
+              "n_edges": 11,
+              "betti_1": 0,
+              "profile": {
+                "v0": 6,
+                "v1": 8,
+                "v2": 7,
+                "v3": 0,
+                "total_vertices": 21,
+                "twice_edges": 22
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 0,
+              "whittling_label": "TREE_FOREST"
+            }
+          }
+        },
+        {
+          "step_idx": 6,
+          "t": 0.135,
+          "E": 0.20560966564212577,
+          "Omega": 239.44981089072013,
+          "omega_inf": 283.5321863016157,
+          "core_halo_ratio": 18.322938230377133,
+          "phi_coh": 0.17016548009716084,
+          "hilbert_dim": {
+            "D_E": 72.22522299600891,
+            "D_Omega": 716.2002840786113,
+            "K_95": 15.524174696260024
+          },
+          "branches": {
+            "n_sparse_voxels": 1041,
+            "sparse_nnz_frac": 0.003971099853515625,
+            "hilbert_bijective_ok": true,
+            "mean_hilbert_gap": 208.54326923076923,
+            "n_branches": 8,
+            "gamma_max": 0.5792988265587252,
+            "gamma_sum": 2.0737319196553887,
+            "branch_gammas_top5": [
+              0.5792988265587252,
+              0.45671551961554074,
+              0.3434559442339897,
+              0.20387854613490403,
+              0.18217523663335036
+            ],
+            "branch_voxels_top5": [
+              479,
+              214,
+              152,
+              55,
+              59
+            ]
+          },
+          "edge_fluxes": {
+            "fluxes": {
+              "g01": 0.3145413397805498,
+              "g02": -0.40793376051608715,
+              "g03": 0.012935520749432522,
+              "g12": 0.13246353537885325,
+              "g13": 0.024300548453634056,
+              "g23": -0.14767924752168435
+            },
+            "divs": {
+              "div0": -0.08045689998610481,
+              "div1": -0.15777725594806252,
+              "div2": 0.12779097761554956,
+              "div3": 0.11044317831861777
+            },
+            "sum_sq": 0.30545980010558166,
+            "max_abs": 0.40793376051608715,
+            "min_abs": 0.012935520749432522,
+            "min_over_max": 0.03170985586745131,
+            "kirchhoff_rel_div": 0.38677175369955796
+          },
+          "reeb": {
+            "0.15": {
+              "n_raw_nodes": 22,
+              "n_edges": 22,
+              "betti_1": 3,
+              "profile": {
+                "v0": 2,
+                "v1": 6,
+                "v2": 7,
+                "v3": 10,
+                "total_vertices": 25,
+                "twice_edges": 50
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 1,
+              "whittling_label": "SERIES_PARALLEL_K4_FREE"
+            },
+            "0.25": {
+              "n_raw_nodes": 28,
+              "n_edges": 28,
+              "betti_1": 2,
+              "profile": {
+                "v0": 1,
+                "v1": 5,
+                "v2": 17,
+                "v3": 7,
+                "total_vertices": 30,
+                "twice_edges": 60
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 1,
+              "whittling_label": "SERIES_PARALLEL_K4_FREE"
+            },
+            "0.40": {
+              "n_raw_nodes": 23,
+              "n_edges": 14,
+              "betti_1": 0,
+              "profile": {
+                "v0": 3,
+                "v1": 12,
+                "v2": 8,
+                "v3": 0,
+                "total_vertices": 23,
+                "twice_edges": 28
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 0,
+              "whittling_label": "TREE_FOREST"
+            }
+          }
+        },
+        {
+          "step_idx": 7,
+          "t": 0.1575,
+          "E": 0.19510528991895537,
+          "Omega": 227.59461319872707,
+          "omega_inf": 290.9847513587316,
+          "core_halo_ratio": 19.288090789340014,
+          "phi_coh": 0.18144908144837502,
+          "hilbert_dim": {
+            "D_E": 69.54387542733694,
+            "D_Omega": 761.2127723624639,
+            "K_95": 15.297058540778355
+          },
+          "branches": {
+            "n_sparse_voxels": 848,
+            "sparse_nnz_frac": 0.00323486328125,
+            "hilbert_bijective_ok": true,
+            "mean_hilbert_gap": 226.456906729634,
+            "n_branches": 8,
+            "gamma_max": 0.541332721871992,
+            "gamma_sum": 1.9264691705198833,
+            "branch_gammas_top5": [
+              0.541332721871992,
+              0.41387758803441294,
+              0.36473150868638254,
+              0.16968762107713242,
+              0.1507827880906182
+            ],
+            "branch_voxels_top5": [
+              388,
+              170,
+              120,
+              45,
+              44
+            ]
+          },
+          "edge_fluxes": {
+            "fluxes": {
+              "g01": 0.26115072982589377,
+              "g02": -0.2275508455891033,
+              "g03": -0.008462113466427815,
+              "g12": 0.06878938183907836,
+              "g13": 0.03439881856005843,
+              "g23": -0.024373078624649713
+            },
+            "divs": {
+              "div0": 0.02513777077036266,
+              "div1": -0.15796252942675698,
+              "div2": 0.1343883851253752,
+              "div3": -0.0015636264689809012
+            },
+            "sum_sq": 0.1265600031150053,
+            "max_abs": 0.26115072982589377,
+            "min_abs": 0.008462113466427815,
+            "min_over_max": 0.032403177552172306,
+            "kirchhoff_rel_div": 0.6048711008085974
+          },
+          "reeb": {
+            "0.15": {
+              "n_raw_nodes": 24,
+              "n_edges": 26,
+              "betti_1": 4,
+              "profile": {
+                "v0": 1,
+                "v1": 5,
+                "v2": 10,
+                "v3": 11,
+                "total_vertices": 27,
+                "twice_edges": 58
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 1,
+              "whittling_label": "SERIES_PARALLEL_K4_FREE"
+            },
+            "0.25": {
+              "n_raw_nodes": 30,
+              "n_edges": 26,
+              "betti_1": 0,
+              "profile": {
+                "v0": 2,
+                "v1": 9,
+                "v2": 15,
+                "v3": 5,
+                "total_vertices": 31,
+                "twice_edges": 54
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 0,
+              "whittling_label": "TREE_FOREST"
+            },
+            "0.40": {
+              "n_raw_nodes": 21,
+              "n_edges": 11,
+              "betti_1": 0,
+              "profile": {
+                "v0": 5,
+                "v1": 10,
+                "v2": 6,
+                "v3": 0,
+                "total_vertices": 21,
+                "twice_edges": 22
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 0,
+              "whittling_label": "TREE_FOREST"
+            }
+          }
+        },
+        {
+          "step_idx": 8,
+          "t": 0.18,
+          "E": 0.18510890741228692,
+          "Omega": 216.90404402064797,
+          "omega_inf": 251.60027895719293,
+          "core_halo_ratio": 17.08351737414597,
+          "phi_coh": 0.16119916735190323,
+          "hilbert_dim": {
+            "D_E": 66.66907904595347,
+            "D_Omega": 802.634337900878,
+            "K_95": 15.132745950421556
+          },
+          "branches": {
+            "n_sparse_voxels": 1266,
+            "sparse_nnz_frac": 0.00482940673828125,
+            "hilbert_bijective_ok": true,
+            "mean_hilbert_gap": 151.62687747035574,
+            "n_branches": 11,
+            "gamma_max": 0.5701169554723607,
+            "gamma_sum": 2.45851654788914,
+            "branch_gammas_top5": [
+              0.5701169554723607,
+              0.4197993032595189,
+              0.39207934454893023,
+              0.23185437049281393,
+              0.18816482853658603
+            ],
+            "branch_voxels_top5": [
+              509,
+              214,
+              180,
+              89,
+              69
+            ]
+          },
+          "edge_fluxes": {
+            "fluxes": {
+              "g01": 0.21044251695525576,
+              "g02": -0.12280806028375917,
+              "g03": -0.023402200027803802,
+              "g12": 0.03499635767444956,
+              "g13": 0.039446387855130285,
+              "g23": 0.0822375980414926
+            },
+            "divs": {
+              "div0": 0.0642322566436928,
+              "div1": -0.13599977142567593,
+              "div2": 0.1700493006508022,
+              "div3": -0.09828178586881908
+            },
+            "sum_sq": 0.06945932067619336,
+            "max_abs": 0.21044251695525576,
+            "min_abs": 0.023402200027803802,
+            "min_over_max": 0.11120471455290365,
+            "kirchhoff_rel_div": 0.8080558202359747
+          },
+          "reeb": {
+            "0.15": {
+              "n_raw_nodes": 20,
+              "n_edges": 22,
+              "betti_1": 4,
+              "profile": {
+                "v0": 1,
+                "v1": 3,
+                "v2": 10,
+                "v3": 9,
+                "total_vertices": 23,
+                "twice_edges": 50
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 1,
+              "whittling_label": "SERIES_PARALLEL_K4_FREE"
+            },
+            "0.25": {
+              "n_raw_nodes": 34,
+              "n_edges": 34,
+              "betti_1": 2,
+              "profile": {
+                "v0": 1,
+                "v1": 10,
+                "v2": 15,
+                "v3": 12,
+                "total_vertices": 38,
+                "twice_edges": 76
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 1,
+              "whittling_label": "SERIES_PARALLEL_K4_FREE"
+            },
+            "0.40": {
+              "n_raw_nodes": 32,
+              "n_edges": 20,
+              "betti_1": 0,
+              "profile": {
+                "v0": 4,
+                "v1": 17,
+                "v2": 10,
+                "v3": 1,
+                "total_vertices": 32,
+                "twice_edges": 40
+              },
+              "k4_info": {
+                "has_k4_minor": false,
+                "v_core": 0,
+                "e_core": 0,
+                "nonplanar": false,
+                "planarity_method": "euler_vcore"
+              },
+              "whittling_rung": 0,
+              "whittling_label": "TREE_FOREST"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "verify_N64_nu002": {
+    "scenario": "k4_unbalanced_124",
+    "loop_fluxes": [
+      1.0,
+      2.0,
+      4.0
+    ],
+    "N": 64,
+    "nu": 0.002,
+    "T": 0.18,
+    "steps": 138,
+    "wall_sec": 189.37,
+    "leray_hopf_rel_err": 1.0024641600574264e-06,
+    "max_tail_enstrophy_frac": 0.030052445475046766,
+    "k4_step_counts": {
+      "0.15": 5,
+      "0.25": 0,
+      "0.40": 0
+    },
+    "k4_first_collapse_t": 0.0225,
+    "k4_recurring_pair_count": 10,
+    "k4_recurring_gamma_drop_count": 9,
+    "wqo_015": {
+      "pair_count": 11,
+      "gamma_drop_count": 9
+    },
+    "wqo_040": {
+      "pair_count": 6,
+      "gamma_drop_count": 4
+    },
+    "max_core_halo_ratio": 23.695351489764274,
+    "holonomy": {
+      "consec_steps": [
+        {
+          "k0": 0,
+          "k1": 1,
+          "pas": 0.9249403302952107
+        },
+        {
+          "k0": 1,
+          "k1": 2,
+          "pas": 0.9350482838811871
+        },
+        {
+          "k0": 2,
+          "k1": 3,
+          "pas": 0.9124769925125021
+        },
+        {
+          "k0": 3,
+          "k1": 4,
+          "pas": 0.8791858085172622
+        },
+        {
+          "k0": 4,
+          "k1": 5,
+          "pas": 0.8947176820976449
+        },
+        {
+          "k0": 5,
+          "k1": 6,
+          "pas": 0.8925190324339419
+        },
+        {
+          "k0": 6,
+          "k1": 7,
+          "pas": 0.9325662864054378
+        },
+        {
+          "k0": 7,
+          "k1": 8,
+          "pas": 0.942805793245559
+        }
+      ],
+      "consec_triples": [
+        {
+          "triple": [
+            0,
+            1,
+            2
+          ],
+          "holonomy_res": 0.13899237111856577,
+          "holonomy_deg": 13.82618302238059,
+          "pas_ac": 0.7560337127866216
+        },
+        {
+          "triple": [
+            1,
+            2,
+            3
+          ],
+          "holonomy_res": 0.04546094515999157,
+          "holonomy_deg": 4.512164048364049,
+          "pas_ac": 0.7473268678806316
+        },
+        {
+          "triple": [
+            2,
+            3,
+            4
+          ],
+          "holonomy_res": 0.07567928321306862,
+          "holonomy_deg": 7.513654467176075,
+          "pas_ac": 0.6886312143888911
+        },
+        {
+          "triple": [
+            3,
+            4,
+            5
+          ],
+          "holonomy_res": 0.08762143934242178,
+          "holonomy_deg": 8.700261655721336,
+          "pas_ac": 0.6672618029164799
+        },
+        {
+          "triple": [
+            4,
+            5,
+            6
+          ],
+          "holonomy_res": 0.07385736194605116,
+          "holonomy_deg": 7.332812864432243,
+          "pas_ac": 0.6823907638435811
+        },
+        {
+          "triple": [
+            5,
+            6,
+            7
+          ],
+          "holonomy_res": 0.04121853753971229,
+          "holonomy_deg": 4.090946062253194,
+          "pas_ac": 0.7220596994423076
+        },
+        {
+          "triple": [
+            6,
+            7,
+            8
+          ],
+          "holonomy_res": 0.05025398314486487,
+          "holonomy_deg": 4.988482301293943,
+          "pas_ac": 0.7891163331824935
+        }
+      ],
+      "mean_all_triples_res": 0.6365762917289748,
+      "mean_all_triples_deg": 69.54799376124053,
+      "max_all_triples_res": 1.1524880609795067,
+      "max_all_triples_deg": 141.78009244850975
+    },
+    "checkpoints": [
+      {
+        "step_idx": 0,
+        "t": 0.0,
+        "E": 0.3278197454641884,
+        "Omega": 350.00000000000006,
+        "omega_inf": 382.9674648155877,
+        "core_halo_ratio": 20.470472051733328,
+        "phi_coh": 0.29485037025465044,
+        "hilbert_dim": {
+          "D_E": 74.10778375943309,
+          "D_Omega": 517.8411159957809,
+          "K_95": 11.0
+        },
+        "branches": {
+          "n_sparse_voxels": 1152,
+          "sparse_nnz_frac": 0.00439453125,
+          "hilbert_bijective_ok": true,
+          "mean_hilbert_gap": 199.2267593397046,
+          "n_branches": 2,
+          "gamma_max": 0.9881520955862073,
+          "gamma_sum": 1.1738992310587177,
+          "branch_gammas_top5": [
+            0.9881520955862073,
+            0.18574713547251037
+          ],
+          "branch_voxels_top5": [
+            1097,
+            55
+          ]
+        },
+        "edge_fluxes": {
+          "fluxes": {
+            "g01": -1.168614504596426,
+            "g02": 0.38847090821455327,
+            "g03": 0.7748489747177918,
+            "g12": 0.37783928409941575,
+            "g13": -1.5533264897978676,
+            "g23": 0.7763620261796964
+          },
+          "divs": {
+            "div0": -0.005294621664081012,
+            "div1": -0.006872701102025758,
+            "div2": 0.010051833865727389,
+            "div3": 0.002115488900379381
+          },
+          "sum_sq": 5.275284144713771,
+          "max_abs": 1.5533264897978676,
+          "min_abs": 0.37783928409941575,
+          "min_over_max": 0.24324524598082628,
+          "kirchhoff_rel_div": 0.006471166191877292
+        },
+        "reeb": {
+          "0.15": {
+            "n_raw_nodes": 22,
+            "n_edges": 23,
+            "betti_1": 3,
+            "profile": {
+              "v0": 1,
+              "v1": 1,
+              "v2": 16,
+              "v3": 5,
+              "total_vertices": 23,
+              "twice_edges": 48
+            },
+            "k4_info": {
+              "has_k4_minor": true,
+              "v_core": 4,
+              "e_core": 6,
+              "nonplanar": false,
+              "planarity_method": "euler_vcore"
+            },
+            "whittling_rung": 2,
+            "whittling_label": "PLANAR_WITH_K4"
+          },
+          "0.25": {
+            "n_raw_nodes": 18,
+            "n_edges": 17,
+            "betti_1": 1,
+            "profile": {
+              "v0": 1,
+              "v1": 2,
+              "v2": 14,
+              "v3": 2,
+              "total_vertices": 19,
+              "twice_edges": 36
+            },
+            "k4_info": {
+              "has_k4_minor": false,
+              "v_core": 0,
+              "e_core": 0,
+              "nonplanar": false,
+              "planarity_method": "euler_vcore"
+            },
+            "whittling_rung": 1,
+            "whittling_label": "SERIES_PARALLEL_K4_FREE"
+          },
+          "0.40": {
+            "n_raw_nodes": 19,
+            "n_edges": 16,
+            "betti_1": 0,
+            "profile": {
+              "v0": 1,
+              "v1": 4,
+              "v2": 14,
+              "v3": 0,
+              "total_vertices": 19,
+              "twice_edges": 32
+            },
+            "k4_info": {
+              "has_k4_minor": false,
+              "v_core": 0,
+              "e_core": 0,
+              "nonplanar": false,
+              "planarity_method": "euler_vcore"
+            },
+            "whittling_rung": 0,
+            "whittling_label": "TREE_FOREST"
+          }
+        }
+      },
+      {
+        "step_idx": 1,
+        "t": 0.0225,
+        "E": 0.31308101818730605,
+        "Omega": 307.4750574082215,
+        "omega_inf": 338.7240194649845,
+        "core_halo_ratio": 19.317060883487645,
+        "phi_coh": 0.20315364131936572,
+        "hilbert_dim": {
+          "D_E": 67.97338272178409,
+          "D_Omega": 488.9055828897844,
+          "K_95": 11.74734012447073
+        },
+        "branches": {
+          "n_sparse_voxels": 1345,
+          "sparse_nnz_frac": 0.005130767822265625,
+          "hilbert_bijective_ok": true,
+          "mean_hilbert_gap": 172.02380952380952,
+          "n_branches": 1,
+          "gamma_max": 0.9734895637441899,
+          "gamma_sum": 0.9734895637441899,
+          "branch_gammas_top5": [
+            0.9734895637441899
+          ],
+          "branch_voxels_top5": [
+            1345
+          ]
+        },
+        "edge_fluxes": {
+          "fluxes": {
+            "g01": -1.1434983365666178,
+            "g02": 0.38461598714117573,
+            "g03": 0.7640834452345935,
+            "g12": 0.3157524346353358,
+            "g13": -1.530641259203262,
+            "g23": 0.7317693332117985
+          },
+          "divs": {
+            "div0": 0.0052010958091514015,
+            "div1": -0.07139048800130854,
+            "div2": 0.03140091143528689,
+            "div3": 0.03478848075687013
+          },
+          "sum_sq": 5.017390035959499,
+          "max_abs": 1.530641259203262,
+          "min_abs": 0.3157524346353358,
+          "min_over_max": 0.20628768023651278,
+          "kirchhoff_rel_div": 0.04664090136866499
+        },
+        "reeb": {
+          "0.15": {
+            "n_raw_nodes": 22,
+            "n_edges": 22,
+            "betti_1": 2,
+            "profile": {
+              "v0": 1,
+              "v1": 3,
+              "v2": 13,
+              "v3": 5,
+              "total_vertices": 22,
+              "twice_edges": 44
+            },
+            "k4_info": {
+              "has_k4_minor": false,
+              "v_core": 0,
+              "e_core": 0,
+              "nonplanar": false,
+              "planarity_method": "euler_vcore"
+            },
+            "whittling_rung": 1,
+            "whittling_label": "SERIES_PARALLEL_K4_FREE"
+          },
+          "0.25": {
+            "n_raw_nodes": 22,
+            "n_edges": 19,
+            "betti_1": 0,
+            "profile": {
+              "v0": 2,
+              "v1": 4,
+              "v2": 14,
+              "v3": 2,
+              "total_vertices": 22,
+              "twice_edges": 38
+            },
+            "k4_info": {
+              "has_k4_minor": false,
+              "v_core": 0,
+              "e_core": 0,
+              "nonplanar": false,
+              "planarity_method": "euler_vcore"
+            },
+            "whittling_rung": 0,
+            "whittling_label": "TREE_FOREST"
+          },
+          "0.40": {
+            "n_raw_nodes": 19,
+            "n_edges": 17,
+            "betti_1": 0,
+            "profile": {
+              "v0": 1,
+              "v1": 3,
+              "v2": 14,
+              "v3": 1,
+              "total_vertices": 19,
+              "twice_edges": 34
+            },
+            "k4_info": {
+              "has_k4_minor": false,
+              "v_core": 0,
+              "e_core": 0,
+              "nonplanar": false,
+              "planarity_method": "euler_vcore"
+            },
+            "whittling_rung": 0,
+            "whittling_label": "TREE_FOREST"
+          }
+        }
+      },
+      {
+        "step_idx": 2,
+        "t": 0.045,
+        "E": 0.3000117604832707,
+        "Omega": 275.0823155234353,
+        "omega_inf": 367.6657676968691,
+        "core_halo_ratio": 22.16776251389092,
+        "phi_coh": 0.20539644221070585,
+        "hilbert_dim": {
+          "D_E": 61.42682937160897,
+          "D_Omega": 486.80330227259327,
+          "K_95": 13.45362404707371
+        },
+        "branches": {
+          "n_sparse_voxels": 915,
+          "sparse_nnz_frac": 0.003490447998046875,
+          "hilbert_bijective_ok": true,
+          "mean_hilbert_gap": 252.9223194748359,
+          "n_branches": 1,
+          "gamma_max": 0.7986865961963724,
+          "gamma_sum": 0.7986865961963724,
+          "branch_gammas_top5": [
+            0.7986865961963724
+          ],
+          "branch_voxels_top5": [
+            906
+          ]
+        },
+        "edge_fluxes": {
+          "fluxes": {
+            "g01": -1.0331888294807623,
+            "g02": 0.35598561183222394,
+            "g03": 0.7209565870464888,
+            "g12": 0.0946709445498544,
+            "g13": -1.4419217180273896,
+            "g23": 0.4329832003319301
+          },
+          "divs": {
+            "div0": 0.04375336939795049,
+            "div1": -0.3140619439967729,
+            "div2": -0.017673356050148248,
+            "div3": 0.28798193064897065
+          },
+          "sum_sq": 3.989558594031813,
+          "max_abs": 1.4419217180273896,
+          "min_abs": 0.0946709445498544,
+          "min_over_max": 0.06565609170473435,
+          "kirchhoff_rel_div": 0.21780790182314685
+        },
+        "reeb": {
+          "0.15": {
+            "n_raw_nodes": 25,
+            "n_edges": 26,
+            "betti_1": 3,
+            "profile": {
+              "v0": 1,
+              "v1": 1,
+              "v2": 18,
+              "v3": 5,
+              "total_vertices": 25,
+              "twice_edges": 52
+            },
+            "k4_info": {
+              "has_k4_minor": true,
+              "v_core": 4,
+              "e_core": 6,
+              "nonplanar": false,
+              "planarity_method": "euler_vcore"
+            },
+            "whittling_rung": 2,
+            "whittling_label": "PLANAR_WITH_K4"
+          },
+          "0.25": {
+            "n_raw_nodes": 21,
+            "n_edges": 20,
+            "betti_1": 1,
+            "profile": {
+              "v0": 1,
+              "v1": 2,
+              "v2": 16,
+              "v3": 2,
+              "total_vertices": 21,
+              "twice_edges": 40
+            },
+            "k4_info": {
+              "has_k4_minor": false,
+              "v_core": 0,
+              "e_core": 0,
+              "nonplanar": false,
+              "planarity_method": "euler_vcore"
+            },
+            "whittling_rung": 1,
+            "whittling_label": "SERIES_PARALLEL_K4_FREE"
+          },
+          "0.40": {
+            "n_raw_nodes": 16,
+            "n_edges": 14,
+            "betti_1": 0,
+            "profile": {
+              "v0": 1,
+              "v1": 3,
+              "v2": 11,
+              "v3": 1,
+              "total_vertices": 16,
+              "twice_edges": 28
+            },
+            "k4_info": {
+              "has_k4_minor": false,
+              "v_core": 0,
+              "e_core": 0,
+              "nonplanar": false,
+              "planarity_method": "euler_vcore"
+            },
+            "whittling_rung": 0,
+            "whittling_label": "TREE_FOREST"
+          }
+        }
+      },
+      {
+        "step_idx": 3,
+        "t": 0.0675,
+        "E": 0.2881432844709891,
+        "Omega": 254.04651525993276,
+        "omega_inf": 377.67633787805056,
+        "core_halo_ratio": 23.695351489764274,
+        "phi_coh": 0.20203141241655753,
+        "hilbert_dim": {
+          "D_E": 55.85211222051091,
+          "D_Omega": 487.58458766313447,
+          "K_95": 14.352700094407323
+        },
+        "branches": {
+          "n_sparse_voxels": 562,
+          "sparse_nnz_frac": 0.00214385986328125,
+          "hilbert_bijective_ok": true,
+          "mean_hilbert_gap": 411.81283422459893,
+          "n_branches": 2,
+          "gamma_max": 0.610721989041809,
+          "gamma_sum": 1.07813187116834,
+          "branch_gammas_top5": [
+            0.610721989041809,
+            0.467409882126531
+          ],
+          "branch_voxels_top5": [
+            350,
+            208
+          ]
+        },
+        "edge_fluxes": {
+          "fluxes": {
+            "g01": -0.814709619244317,
+            "g02": 0.2556143133814598,
+            "g03": 0.6408309469843022,
+            "g12": -0.20726209720456043,
+            "g13": -1.2251328603292344,
+            "g23": 0.11780037017817284
+          },
+          "divs": {
+            "div0": 0.08173564112144505,
+            "div1": -0.6176853382894779,
+            "div2": 0.06944815400127348,
+            "div3": 0.46650154316675935
+          },
+          "sum_sq": 2.697539773117731,
+          "max_abs": 1.2251328603292344,
+          "min_abs": 0.11780037017817284,
+          "min_over_max": 0.09615313897181398,
+          "kirchhoff_rel_div": 0.5041782473481978
+        },
+        "reeb": {
+          "0.15": {
+            "n_raw_nodes": 28,
+            "n_edges": 28,
+            "betti_1": 2,
+            "profile": {
+              "v0": 1,
+              "v1": 2,
+              "v2": 21,
+              "v3": 4,
+              "total_vertices": 28,
+              "twice_edges": 56
+            },
+            "k4_info": {
+              "has_k4_minor": false,
+              "v_core": 0,
+              "e_core": 0,
+              "nonplanar": false,
+              "planarity_method": "euler_vcore"
+            },
+            "whittling_rung": 1,
+            "whittling_label": "SERIES_PARALLEL_K4_FREE"
+          },
+          "0.25": {
+            "n_raw_nodes": 20,
+            "n_edges": 19,
+            "betti_1": 1,
+            "profile": {
+              "v0": 1,
+              "v1": 2,
+              "v2": 15,
+              "v3": 2,
+              "total_vertices": 20,
+              "twice_edges": 38
+            },
+            "k4_info": {
+              "has_k4_minor": false,
+              "v_core": 0,
+              "e_core": 0,
+              "nonplanar": false,
+              "planarity_method": "euler_vcore"
+            },
+            "whittling_rung": 1,
+            "whittling_label": "SERIES_PARALLEL_K4_FREE"
+          },
+          "0.40": {
+            "n_raw_nodes": 18,
+            "n_edges": 14,
+            "betti_1": 0,
+            "profile": {
+              "v0": 1,
+              "v1": 7,
+              "v2": 9,
+              "v3": 1,
+              "total_vertices": 18,
+              "twice_edges": 28
+            },
+            "k4_info": {
+              "has_k4_minor": false,
+              "v_core": 0,
+              "e_core": 0,
+              "nonplanar": false,
+              "planarity_method": "euler_vcore"
+            },
+            "whittling_rung": 0,
+            "whittling_label": "TREE_FOREST"
+          }
+        }
+      },
+      {
+        "step_idx": 4,
+        "t": 0.09,
+        "E": 0.27707204005761293,
+        "Omega": 238.31157745149767,
+        "omega_inf": 314.763032810527,
+        "core_halo_ratio": 20.389714768846105,
+        "phi_coh": 0.17166643839920745,
+        "hilbert_dim": {
+          "D_E": 51.737176501540866,
+          "D_Omega": 481.06167588428184,
+          "K_95": 14.628738838327793
+        },
+        "branches": {
+          "n_sparse_voxels": 884,
+          "sparse_nnz_frac": 0.0033721923828125,
+          "hilbert_bijective_ok": true,
+          "mean_hilbert_gap": 261.5526613816535,
+          "n_branches": 2,
+          "gamma_max": 0.6795344742053709,
+          "gamma_sum": 1.2000895359695387,
+          "branch_gammas_top5": [
+            0.6795344742053709,
+            0.5205550617641677
+          ],
+          "branch_voxels_top5": [
+            530,
+            352
+          ]
+        },
+        "edge_fluxes": {
+          "fluxes": {
+            "g01": -0.5560124145666042,
+            "g02": 0.16415016760531143,
+            "g03": 0.5323451461260951,
+            "g12": -0.39455901753500533,
+            "g13": -0.8435178836324858,
+            "g23": -0.06396250248015382
+          },
+          "divs": {
+            "div0": 0.14048289916480228,
+            "div1": -0.6820644866008869,
+            "div2": 0.16644634744954007,
+            "div3": 0.3751352399865446
+          },
+          "sum_sq": 1.490776877330591,
+          "max_abs": 0.8435178836324858,
+          "min_abs": 0.06396250248015382,
+          "min_over_max": 0.07582827077086819,
+          "kirchhoff_rel_div": 0.8085951701031832
+        },
+        "reeb": {
+          "0.15": {
+            "n_raw_nodes": 26,
+            "n_edges": 27,
+            "betti_1": 3,
+            "profile": {
+              "v0": 1,
+              "v1": 1,
+              "v2": 19,
+              "v3": 5,
+              "total_vertices": 26,
+              "twice_edges": 54
+            },
+            "k4_info": {
+              "has_k4_minor": true,
+              "v_core": 4,
+              "e_core": 6,
+              "nonplanar": false,
+              "planarity_method": "euler_vcore"
+            },
+            "whittling_rung": 2,
+            "whittling_label": "PLANAR_WITH_K4"
+          },
+          "0.25": {
+            "n_raw_nodes": 29,
+            "n_edges": 25,
+            "betti_1": 1,
+            "profile": {
+              "v0": 2,
+              "v1": 7,
+              "v2": 18,
+              "v3": 3,
+              "total_vertices": 30,
+              "twice_edges": 52
+            },
+            "k4_info": {
+              "has_k4_minor": false,
+              "v_core": 0,
+              "e_core": 0,
+              "nonplanar": false,
+              "planarity_method": "euler_vcore"
+            },
+            "whittling_rung": 1,
+            "whittling_label": "SERIES_PARALLEL_K4_FREE"
+          },
+          "0.40": {
+            "n_raw_nodes": 20,
+            "n_edges": 16,
+            "betti_1": 0,
+            "profile": {
+              "v0": 1,
+              "v1": 9,
+              "v2": 9,
+              "v3": 3,
+              "total_vertices": 22,
+              "twice_edges": 36
+            },
+            "k4_info": {
+              "has_k4_minor": false,
+              "v_core": 0,
+              "e_core": 0,
+              "nonplanar": false,
+              "planarity_method": "euler_vcore"
+            },
+            "whittling_rung": 0,
+            "whittling_label": "TREE_FOREST"
+          }
+        }
+      },
+      {
+        "step_idx": 5,
+        "t": 0.11249999999999999,
+        "E": 0.266661462148693,
+        "Omega": 224.93449463520696,
+        "omega_inf": 282.89180704675704,
+        "core_halo_ratio": 18.862199725820957,
+        "phi_coh": 0.15955327746709627,
+        "hilbert_dim": {
+          "D_E": 48.99442635759387,
+          "D_Omega": 475.0453502157512,
+          "K_95": 14.352700094407323
+        },
+        "branches": {
+          "n_sparse_voxels": 1107,
+          "sparse_nnz_frac": 0.004222869873046875,
+          "hilbert_bijective_ok": true,
+          "mean_hilbert_gap": 218.20705244122965,
+          "n_branches": 3,
+          "gamma_max": 0.6926693065961332,
+          "gamma_sum": 1.7204545858719187,
+          "branch_gammas_top5": [
+            0.6926693065961332,
+            0.5186921284528254,
+            0.5090931508229599
+          ],
+          "branch_voxels_top5": [
+            654,
+            146,
+            300
+          ]
+        },
+        "edge_fluxes": {
+          "fluxes": {
+            "g01": -0.33635997609267915,
+            "g02": 0.14604755986962153,
+            "g03": 0.40594302941313565,
+            "g12": -0.5405152166443645,
+            "g13": -0.659275311463929,
+            "g23": -0.023487240849029735
+          },
+          "divs": {
+            "div0": 0.21563061319007804,
+            "div1": -0.8634305520156145,
+            "div2": 0.37098041592571324,
+            "div3": 0.27681952289982314
+          },
+          "sum_sq": 1.0266099526027175,
+          "max_abs": 0.659275311463929,
+          "min_abs": 0.023487240849029735,
+          "min_over_max": 0.03562584619902727,
+          "kirchhoff_rel_div": 1.3096661394741995
+        },
+        "reeb": {
+          "0.15": {
+            "n_raw_nodes": 26,
+            "n_edges": 27,
+            "betti_1": 3,
+            "profile": {
+              "v0": 1,
+              "v1": 1,
+              "v2": 19,
+              "v3": 5,
+              "total_vertices": 26,
+              "twice_edges": 54
+            },
+            "k4_info": {
+              "has_k4_minor": true,
+              "v_core": 4,
+              "e_core": 6,
+              "nonplanar": false,
+              "planarity_method": "euler_vcore"
+            },
+            "whittling_rung": 2,
+            "whittling_label": "PLANAR_WITH_K4"
+          },
+          "0.25": {
+            "n_raw_nodes": 34,
+            "n_edges": 27,
+            "betti_1": 1,
+            "profile": {
+              "v0": 5,
+              "v1": 6,
+              "v2": 21,
+              "v3": 2,
+              "total_vertices": 34,
+              "twice_edges": 54
+            },
+            "k4_info": {
+              "has_k4_minor": false,
+              "v_core": 0,
+              "e_core": 0,
+              "nonplanar": false,
+              "planarity_method": "euler_vcore"
+            },
+            "whittling_rung": 1,
+            "whittling_label": "SERIES_PARALLEL_K4_FREE"
+          },
+          "0.40": {
+            "n_raw_nodes": 24,
+            "n_edges": 19,
+            "betti_1": 0,
+            "profile": {
+              "v0": 1,
+              "v1": 9,
+              "v2": 13,
+              "v3": 1,
+              "total_vertices": 24,
+              "twice_edges": 38
+            },
+            "k4_info": {
+              "has_k4_minor": false,
+              "v_core": 0,
+              "e_core": 0,
+              "nonplanar": false,
+              "planarity_method": "euler_vcore"
+            },
+            "whittling_rung": 0,
+            "whittling_label": "TREE_FOREST"
+          }
+        }
+      },
+      {
+        "step_idx": 6,
+        "t": 0.135,
+        "E": 0.25677287415011857,
+        "Omega": 215.10369204947705,
+        "omega_inf": 260.3420260968981,
+        "core_halo_ratio": 17.750898800338664,
+        "phi_coh": 0.14987982309351514,
+        "hilbert_dim": {
+          "D_E": 47.26225424290724,
+          "D_Omega": 487.1663786934922,
+          "K_95": 14.212670403551895
+        },
+        "branches": {
+          "n_sparse_voxels": 1334,
+          "sparse_nnz_frac": 0.00508880615234375,
+          "hilbert_bijective_ok": true,
+          "mean_hilbert_gap": 180.97224306076518,
+          "n_branches": 4,
+          "gamma_max": 0.6749061440960662,
+          "gamma_sum": 1.7991515977482648,
+          "branch_gammas_top5": [
+            0.6749061440960662,
+            0.5416885702464186,
+            0.48316362718782635,
+            0.09939325621795375
+          ],
+          "branch_voxels_top5": [
+            771,
+            165,
+            376,
+            21
+          ]
+        },
+        "edge_fluxes": {
+          "fluxes": {
+            "g01": -0.15632172637292,
+            "g02": 0.17211600466835789,
+            "g03": 0.27711856623226033,
+            "g12": -0.5453066627953401,
+            "g13": -0.5292846255207135,
+            "g23": 0.005610999841292722
+          },
+          "divs": {
+            "div0": 0.2929128445276982,
+            "div1": -0.9182695619431337,
+            "div2": 0.378801657968275,
+            "div3": 0.24655505944716047
+          },
+          "sum_sq": 0.7083881555706436,
+          "max_abs": 0.5453066627953401,
+          "min_abs": 0.005610999841292722,
+          "min_over_max": 0.010289622746455594,
+          "kirchhoff_rel_div": 1.6839507466054395
+        },
+        "reeb": {
+          "0.15": {
+            "n_raw_nodes": 27,
+            "n_edges": 28,
+            "betti_1": 3,
+            "profile": {
+              "v0": 1,
+              "v1": 2,
+              "v2": 18,
+              "v3": 6,
+              "total_vertices": 27,
+              "twice_edges": 56
+            },
+            "k4_info": {
+              "has_k4_minor": true,
+              "v_core": 4,
+              "e_core": 6,
+              "nonplanar": false,
+              "planarity_method": "euler_vcore"
+            },
+            "whittling_rung": 2,
+            "whittling_label": "PLANAR_WITH_K4"
+          },
+          "0.25": {
+            "n_raw_nodes": 36,
+            "n_edges": 29,
+            "betti_1": 0,
+            "profile": {
+              "v0": 4,
+              "v1": 10,
+              "v2": 19,
+              "v3": 4,
+              "total_vertices": 37,
+              "twice_edges": 60
+            },
+            "k4_info": {
+              "has_k4_minor": false,
+              "v_core": 0,
+              "e_core": 0,
+              "nonplanar": false,
+              "planarity_method": "euler_vcore"
+            },
+            "whittling_rung": 0,
+            "whittling_label": "TREE_FOREST"
+          },
+          "0.40": {
+            "n_raw_nodes": 25,
+            "n_edges": 19,
+            "betti_1": 0,
+            "profile": {
+              "v0": 1,
+              "v1": 10,
+              "v2": 14,
+              "v3": 0,
+              "total_vertices": 25,
+              "twice_edges": 38
+            },
+            "k4_info": {
+              "has_k4_minor": false,
+              "v_core": 0,
+              "e_core": 0,
+              "nonplanar": false,
+              "planarity_method": "euler_vcore"
+            },
+            "whittling_rung": 0,
+            "whittling_label": "TREE_FOREST"
+          }
+        }
+      },
+      {
+        "step_idx": 7,
+        "t": 0.1575,
+        "E": 0.247269527339962,
+        "Omega": 207.361703831464,
+        "omega_inf": 243.04486678056927,
+        "core_halo_ratio": 16.878046407197502,
+        "phi_coh": 0.14061767636959194,
+        "hilbert_dim": {
+          "D_E": 46.103471806198684,
+          "D_Omega": 510.13577682142903,
+          "K_95": 14.798648586948742
+        },
+        "branches": {
+          "n_sparse_voxels": 1549,
+          "sparse_nnz_frac": 0.005908966064453125,
+          "hilbert_bijective_ok": true,
+          "mean_hilbert_gap": 155.75581395348837,
+          "n_branches": 3,
+          "gamma_max": 0.6901091229854959,
+          "gamma_sum": 1.3140267432932367,
+          "branch_gammas_top5": [
+            0.6901091229854959,
+            0.48310916155692185,
+            0.140808458750819
+          ],
+          "branch_voxels_top5": [
+            1340,
+            170,
+            31
+          ]
+        },
+        "edge_fluxes": {
+          "fluxes": {
+            "g01": -0.055187168191190746,
+            "g02": 0.19814422007330326,
+            "g03": 0.1623854822471681,
+            "g12": -0.4399307714436408,
+            "g13": -0.30331256639756726,
+            "g23": 0.010499548707586173
+          },
+          "divs": {
+            "div0": 0.3053425341292806,
+            "div1": -0.6880561696500174,
+            "div2": 0.2522861000779237,
+            "div3": 0.130427535442813
+          },
+          "sum_sq": 0.3543236374468043,
+          "max_abs": 0.4399307714436408,
+          "min_abs": 0.010499548707586173,
+          "min_over_max": 0.023866365776441856,
+          "kirchhoff_rel_div": 1.5640100995712316
+        },
+        "reeb": {
+          "0.15": {
+            "n_raw_nodes": 25,
+            "n_edges": 26,
+            "betti_1": 3,
+            "profile": {
+              "v0": 1,
+              "v1": 2,
+              "v2": 17,
+              "v3": 6,
+              "total_vertices": 26,
+              "twice_edges": 54
+            },
+            "k4_info": {
+              "has_k4_minor": false,
+              "v_core": 0,
+              "e_core": 0,
+              "nonplanar": false,
+              "planarity_method": "euler_vcore"
+            },
+            "whittling_rung": 1,
+            "whittling_label": "SERIES_PARALLEL_K4_FREE"
+          },
+          "0.25": {
+            "n_raw_nodes": 38,
+            "n_edges": 36,
+            "betti_1": 2,
+            "profile": {
+              "v0": 1,
+              "v1": 7,
+              "v2": 25,
+              "v3": 5,
+              "total_vertices": 38,
+              "twice_edges": 72
+            },
+            "k4_info": {
+              "has_k4_minor": false,
+              "v_core": 0,
+              "e_core": 0,
+              "nonplanar": false,
+              "planarity_method": "euler_vcore"
+            },
+            "whittling_rung": 1,
+            "whittling_label": "SERIES_PARALLEL_K4_FREE"
+          },
+          "0.40": {
+            "n_raw_nodes": 25,
+            "n_edges": 20,
+            "betti_1": 0,
+            "profile": {
+              "v0": 1,
+              "v1": 8,
+              "v2": 16,
+              "v3": 0,
+              "total_vertices": 25,
+              "twice_edges": 40
+            },
+            "k4_info": {
+              "has_k4_minor": false,
+              "v_core": 0,
+              "e_core": 0,
+              "nonplanar": false,
+              "planarity_method": "euler_vcore"
+            },
+            "whittling_rung": 0,
+            "whittling_label": "TREE_FOREST"
+          }
+        }
+      },
+      {
+        "step_idx": 8,
+        "t": 0.18,
+        "E": 0.23812859748224363,
+        "Omega": 198.53473305523164,
+        "omega_inf": 225.0165020283828,
+        "core_halo_ratio": 15.969676585576,
+        "phi_coh": 0.13161907967624076,
+        "hilbert_dim": {
+          "D_E": 45.26402804177047,
+          "D_Omega": 522.7672548083207,
+          "K_95": 15.264337522473747
+        },
+        "branches": {
+          "n_sparse_voxels": 1772,
+          "sparse_nnz_frac": 0.0067596435546875,
+          "hilbert_bijective_ok": true,
+          "mean_hilbert_gap": 136.67193675889328,
+          "n_branches": 3,
+          "gamma_max": 0.747990729551239,
+          "gamma_sum": 1.315282341670184,
+          "branch_gammas_top5": [
+            0.747990729551239,
+            0.45059298735882414,
+            0.11669862476012072
+          ],
+          "branch_voxels_top5": [
+            1515,
+            204,
+            36
+          ]
+        },
+        "edge_fluxes": {
+          "fluxes": {
+            "g01": -0.019434360276716717,
+            "g02": 0.20987416633966385,
+            "g03": 0.08208300123027233,
+            "g12": -0.19826000018637932,
+            "g13": -0.15144172686925242,
+            "g23": 0.009752088745421423
+          },
+          "divs": {
+            "div0": 0.2725228072932195,
+            "div1": -0.330267366778915,
+            "div2": -0.0018620774078631098,
+            "div3": 0.05960663689355866
+          },
+          "sum_sq": 0.11349920669304596,
+          "max_abs": 0.20987416633966385,
+          "min_abs": 0.009752088745421423,
+          "min_over_max": 0.04646636084613902,
+          "kirchhoff_rel_div": 1.5736446869044605
+        },
+        "reeb": {
+          "0.15": {
+            "n_raw_nodes": 25,
+            "n_edges": 26,
+            "betti_1": 3,
+            "profile": {
+              "v0": 1,
+              "v1": 2,
+              "v2": 17,
+              "v3": 6,
+              "total_vertices": 26,
+              "twice_edges": 54
+            },
+            "k4_info": {
+              "has_k4_minor": false,
+              "v_core": 0,
+              "e_core": 0,
+              "nonplanar": false,
+              "planarity_method": "euler_vcore"
+            },
+            "whittling_rung": 1,
+            "whittling_label": "SERIES_PARALLEL_K4_FREE"
+          },
+          "0.25": {
+            "n_raw_nodes": 36,
+            "n_edges": 33,
+            "betti_1": 1,
+            "profile": {
+              "v0": 2,
+              "v1": 7,
+              "v2": 24,
+              "v3": 5,
+              "total_vertices": 38,
+              "twice_edges": 70
+            },
+            "k4_info": {
+              "has_k4_minor": false,
+              "v_core": 0,
+              "e_core": 0,
+              "nonplanar": false,
+              "planarity_method": "euler_vcore"
+            },
+            "whittling_rung": 1,
+            "whittling_label": "SERIES_PARALLEL_K4_FREE"
+          },
+          "0.40": {
+            "n_raw_nodes": 27,
+            "n_edges": 23,
+            "betti_1": 0,
+            "profile": {
+              "v0": 1,
+              "v1": 6,
+              "v2": 20,
+              "v3": 0,
+              "total_vertices": 27,
+              "twice_edges": 46
+            },
+            "k4_info": {
+              "has_k4_minor": false,
+              "v_core": 0,
+              "e_core": 0,
+              "nonplanar": false,
+              "planarity_method": "euler_vcore"
+            },
+            "whittling_rung": 0,
+            "whittling_label": "TREE_FOREST"
+          }
+        }
+      }
+    ]
+  }
+}

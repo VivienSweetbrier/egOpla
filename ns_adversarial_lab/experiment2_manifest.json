@@ -1,0 +1,13 @@
+{
+  "experiment": "experiment2_qcrit_and_peak_hammer",
+  "all_identities_ok": true,
+  "sha256": {
+    "experiment2_qcrit_and_peak_hammer.py": "d8bf0bd4b8ed20cfb5a6976d1625aa3cbdc3a3c310cabbe2ad3e4f8f83a5b8b4",
+    "experiment2_report.json": "01018dac2397b2b5a1140dd18a6fc78a8c4f5833fc530573f3bec3b80f704603"
+  },
+  "scaling_slopes_vs_M": {
+    "Q_crit": -2.031860760617824,
+    "I_dir": -2.3873095370914976,
+    "I_mix": -2.369449704596739
+  }
+}

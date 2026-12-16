@@ -1,0 +1,26 @@
+{
+  "experiment": 14,
+  "attestation": "probabilistic_structural",
+  "all_ok": true,
+  "max_leray_hopf_rel_err": 5.4501450438393255e-06,
+  "bsar_rats_sha256": "4f8a881b2bb999839987b382c16c9cb0ccf251bec270279de37cf5554ffdebf0",
+  "bsar_k4_row_count": 0,
+  "files": {
+    "script": {
+      "path": "C:\\Users\\Vivian\\Desktop\\DreamLLM\\bsa-r\\ns_adversarial_lab\\experiment14_subcubic_minor_procrustes_holonomy_lab.py",
+      "sha256": "f6c8afa9998cd7e9ae3441393082551ffbd4692940c823fa3bcefc42d90f2be8"
+    },
+    "report": {
+      "path": "C:\\Users\\Vivian\\Desktop\\DreamLLM\\bsa-r\\ns_adversarial_lab\\experiment14_report.json",
+      "sha256": "6f24115d86f51c6a4fa62ba5e2e4afe56b17d0c21f211d461ab8eeb3b70f423e"
+    },
+    "png": {
+      "path": "C:\\Users\\Vivian\\Desktop\\DreamLLM\\bsa-r\\ns_adversarial_lab\\experiment14_subcubic_minor_procrustes_holonomy.png",
+      "sha256": "5dd040ac9496fb92c7bd7dba95cb65059004de2f76357c0a53a77c9442139d1f"
+    },
+    "artifact_png": {
+      "path": "C:\\Users\\Vivian\\.gemini\\antigravity\\brain\\e8ead93c-8128-4b1a-ae70-fa039e6dbda0\\experiment14_subcubic_minor_procrustes_holonomy.png",
+      "sha256": "5dd040ac9496fb92c7bd7dba95cb65059004de2f76357c0a53a77c9442139d1f"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "script": {
+    "path": "C:\\Users\\Vivian\\Desktop\\DreamLLM\\bsa-r\\ns_adversarial_lab\\experiment6_self_similar_hopf_lab.py",
+    "sha256": "a73033dee72629c8320a5ea0aa9e884b5941cca9a1c86e6eec2011782b8b3a1e"
+  },
+  "report_json": {
+    "path": "C:\\Users\\Vivian\\Desktop\\DreamLLM\\bsa-r\\ns_adversarial_lab\\experiment6_report.json",
+    "sha256": "eeb77aad10ba367a72078af3b91908ea9994167d7484d08782a50d117cfbfc5c"
+  },
+  "png_lab": {
+    "path": "C:\\Users\\Vivian\\Desktop\\DreamLLM\\bsa-r\\ns_adversarial_lab\\experiment6_self_similar_hopf.png",
+    "sha256": "e933e0bc83d494ca27c3864c65fd3250f99418619a11362e9ee1e5ee414f2dba"
+  },
+  "png_artifact": {
+    "path": "C:\\Users\\Vivian\\.gemini\\antigravity\\brain\\e8ead93c-8128-4b1a-ae70-fa039e6dbda0\\experiment6_self_similar_hopf.png",
+    "sha256": "e933e0bc83d494ca27c3864c65fd3250f99418619a11362e9ee1e5ee414f2dba"
+  },
+  "elapsed_sec": 221.2
+}

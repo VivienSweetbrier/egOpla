@@ -1,0 +1,282 @@
+{
+  "attestation": "probabilistic_structural",
+  "preflight": {
+    "a0_exact_residual_linf": 1.9914625504213745e-15,
+    "a05_raw_exact_pde_residual_linf": 6.661338147750939e-16,
+    "a05_newton_residual_linf": 4.551914400963142e-15,
+    "a05_newton_beta": 0.33333333333333987,
+    "a05_beta_error": 6.5503158452884236e-15
+  },
+  "gclm": {
+    "n_modes": 96,
+    "a_star_beta_050": 0.4255394837943307,
+    "curve_count": 165,
+    "curve_sample_head_tail": [
+      {
+        "a": -0.4,
+        "beta": 1.1296122577486016,
+        "residual_linf": 1.2212453270876722e-15,
+        "modal_tail_linf": 1.396364883444983e-05
+      },
+      {
+        "a": -0.3851923076923077,
+        "beta": 1.1277699437636304,
+        "residual_linf": 2.1094237467877974e-15,
+        "modal_tail_linf": 1.4531759716362475e-05
+      },
+      {
+        "a": -0.3703846153846154,
+        "beta": 1.1261216626268415,
+        "residual_linf": 1.5543122344752192e-15,
+        "modal_tail_linf": 1.5133675441222852e-05
+      },
+      {
+        "a": -0.3555769230769231,
+        "beta": 1.1245878522099395,
+        "residual_linf": 1.3322676295501878e-15,
+        "modal_tail_linf": 1.5755014997910453e-05
+      },
+      {
+        "a": 0.667065693430657,
+        "beta": 0.04578366597092587,
+        "residual_linf": 3.552713678800501e-15,
+        "modal_tail_linf": 2.8090562422533115e-07
+      },
+      {
+        "a": 0.672043795620438,
+        "beta": 0.035003851238763595,
+        "residual_linf": 2.6645352591003757e-15,
+        "modal_tail_linf": 1.5440881667507434e-07
+      },
+      {
+        "a": 0.677021897810219,
+        "beta": 0.022352942733224933,
+        "residual_linf": 5.329070518200751e-15,
+        "modal_tail_linf": 3.1006069821665684e-07
+      },
+      {
+        "a": 0.682,
+        "beta": 0.006019473942913576,
+        "residual_linf": 2.2999380178134743e-12,
+        "modal_tail_linf": 1.2418557367906014e-06
+      }
+    ],
+    "max_curve_residual": 8.336470402880991e-12,
+    "spectrum_samples": {
+      "0.00": {
+        "a": 0.0,
+        "beta": 1.0,
+        "residual_linf": 1.9914625504213745e-15,
+        "time_shift_gauge_dist_to_1": 3.1086244689504383e-15,
+        "genuine_unstable_count": 0,
+        "top_real_parts": [
+          1.000000000000003,
+          1.4210854715202004e-13,
+          1.4210854715202004e-13,
+          6.483702463810914e-14,
+          6.483702463810914e-14,
+          3.9412917427132616e-14,
+          3.9412917427132616e-14,
+          3.597122599785507e-14
+        ]
+      },
+      "0.35": {
+        "a": 0.35,
+        "beta": 0.6746735566479957,
+        "residual_linf": 1.4432899320127035e-15,
+        "time_shift_gauge_dist_to_1": 0.00572250950308717,
+        "genuine_unstable_count": 86,
+        "top_real_parts": [
+          0.9942774904969128,
+          0.555955481679355,
+          0.555955481679355,
+          0.5429683136729473,
+          0.5429683136729473,
+          0.5318043016186884,
+          0.5318043016186884,
+          0.521509049588069
+        ]
+      },
+      "0.50": {
+        "a": 0.5,
+        "beta": 0.3333333333333053,
+        "residual_linf": 2.4424906541753444e-15,
+        "time_shift_gauge_dist_to_1": 3.530509218307998e-14,
+        "genuine_unstable_count": 2,
+        "top_real_parts": [
+          1.0000000000000353,
+          0.057652260754661455,
+          0.057652260754661455,
+          0.0468852254528862,
+          0.0468852254528862,
+          0.037462069470134196,
+          0.037462069470134196,
+          0.028631105082641994
+        ]
+      }
+    },
+    "higher_odd_branches_found": []
+  },
+  "burgers": {
+    "burgers_families": [
+      {
+        "n": 0,
+        "exponent_p": 3,
+        "beta": 1.5,
+        "morse_instability_index_theory": 0,
+        "implicit_residual_linf": 2.220446049250313e-16,
+        "pde_residual_linf": 3.8614863340225014e-07,
+        "pde_residual_small_box": 3.940459070150837e-12,
+        "top_resolved_eigs": [
+          1.4999999999853537,
+          0.9999999949181235,
+          0.4999999925446063,
+          -1.0438546119953337e-06,
+          -0.5000014559046327,
+          -1.0000544654688992
+        ],
+        "positive_eigs_count": 3
+      },
+      {
+        "n": 1,
+        "exponent_p": 5,
+        "beta": 1.25,
+        "morse_instability_index_theory": 2,
+        "implicit_residual_linf": 2.220446049250313e-16,
+        "pde_residual_linf": 1.061522944822979e-07,
+        "pde_residual_small_box": 3.451128272047299e-13,
+        "top_resolved_eigs": [
+          1.2500000000020497,
+          1.0000000003386862,
+          0.7500000004263644,
+          0.49999983797503667,
+          0.24999979929523333,
+          -8.644658232033402e-06
+        ],
+        "positive_eigs_count": 5
+      },
+      {
+        "n": 2,
+        "exponent_p": 7,
+        "beta": 1.1666666666666667,
+        "morse_instability_index_theory": 4,
+        "implicit_residual_linf": 2.220446049250313e-16,
+        "pde_residual_linf": 2.6420783827696415e-06,
+        "pde_residual_small_box": 1.3495038420074934e-12,
+        "top_resolved_eigs": [
+          1.1666666666673076,
+          0.9999999984755531,
+          0.8333333315512841,
+          0.6666667632739142,
+          0.5000001190953601,
+          0.33337796732765157
+        ],
+        "positive_eigs_count": 7
+      },
+      {
+        "n": 3,
+        "exponent_p": 9,
+        "beta": 1.125,
+        "morse_instability_index_theory": 6,
+        "implicit_residual_linf": 4.440892098500626e-16,
+        "pde_residual_linf": 1.0429311329634983e-05,
+        "pde_residual_small_box": 7.718964356584479e-13,
+        "top_resolved_eigs": [
+          1.12500000000774,
+          0.9999999987267926,
+          0.8749999985860268,
+          0.7499994895997116,
+          0.6249994349197842,
+          0.5001329452827442
+        ],
+        "positive_eigs_count": 10
+      },
+      {
+        "n": 4,
+        "exponent_p": 11,
+        "beta": 1.1,
+        "morse_instability_index_theory": 8,
+        "implicit_residual_linf": 4.440892098500626e-16,
+        "pde_residual_linf": 9.669118454305736e-06,
+        "pde_residual_small_box": 3.2314290132617884e-12,
+        "top_resolved_eigs": [
+          1.100000000001248,
+          0.9999999961094135,
+          0.8999999957011494,
+          0.8000010291331255,
+          0.7000011400800649,
+          0.5999948819266712
+        ],
+        "positive_eigs_count": 11
+      },
+      {
+        "n": 5,
+        "exponent_p": 13,
+        "beta": 1.0833333333333333,
+        "morse_instability_index_theory": 10,
+        "implicit_residual_linf": 4.440892098500626e-16,
+        "pde_residual_linf": 7.075192360313232e-05,
+        "pde_residual_small_box": 4.800673747418216e-13,
+        "top_resolved_eigs": [
+          1.0833333333241013,
+          1.0000000010508117,
+          0.9166666677821154,
+          0.833333877927406,
+          0.7500005860578426,
+          0.6664942282777659
+        ],
+        "positive_eigs_count": 9
+      }
+    ]
+  },
+  "rollouts": [
+    {
+      "a": 0.5,
+      "alpha": 1.0,
+      "beta_threshold_1_over_2alpha": 0.5,
+      "nu": 0.045,
+      "boundary_jump": 3.514697610477916e-17,
+      "initial_peak": 4.546554937283204,
+      "final_peak": 358.79935570918343,
+      "max_peak": 358.79935570918343,
+      "final_t": 0.48019999999997975,
+      "stop_reason": "amplitude_ceiling_350_surged"
+    },
+    {
+      "a": 0.5,
+      "alpha": 1.25,
+      "beta_threshold_1_over_2alpha": 0.4,
+      "nu": 0.045,
+      "boundary_jump": 3.514697610477916e-17,
+      "initial_peak": 4.546554937283204,
+      "final_peak": 355.1910845943287,
+      "max_peak": 355.1910845943287,
+      "final_t": 0.6157999999999648,
+      "stop_reason": "amplitude_ceiling_350_surged"
+    },
+    {
+      "a": 0.5,
+      "alpha": 1.5,
+      "beta_threshold_1_over_2alpha": 0.3333333333333333,
+      "nu": 0.045,
+      "boundary_jump": 3.514697610477916e-17,
+      "initial_peak": 4.546554937283204,
+      "final_peak": 353.8570260865148,
+      "max_peak": 353.8570260865148,
+      "final_t": 0.8239999999999419,
+      "stop_reason": "amplitude_ceiling_350_surged"
+    },
+    {
+      "a": 0.5,
+      "alpha": 2.0,
+      "beta_threshold_1_over_2alpha": 0.25,
+      "nu": 0.045,
+      "boundary_jump": 3.514697610477916e-17,
+      "initial_peak": 4.546554937283204,
+      "final_peak": 5.821388560813061,
+      "max_peak": 5.821388560813061,
+      "final_t": 0.8975999999999338,
+      "stop_reason": "completed_t_max"
+    }
+  ]
+}

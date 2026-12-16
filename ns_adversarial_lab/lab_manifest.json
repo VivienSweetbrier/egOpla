@@ -1,0 +1,11 @@
+{
+  "lab": "3D Navier-Stokes Adversarial Blow-Up & Tao-Barrier Lab",
+  "sha256": {
+    "solver_3d.py": "8474479ac9aa7a832e715c85c701651baf8bea8676a079719673e7cf3c55390f",
+    "initial_conditions.py": "51f58ae38e0ac73affc94a079939bc9ce13f6d81ec94b5c5ec2121454b3a063e",
+    "adversarial_optimizer.py": "902526c334150c74e733fe317d0aca07c2176b90e4ba91500abffb260809df32",
+    "test_invariants.py": "a6dd61c0a29522b5730a85feb9f25944f99d4b14687cc823000b0964061d643e",
+    "run_autopsy.py": "e67241a2c46099df43f132821cbe3ca501384e09443c6871a58fdee17521f806",
+    "autopsy_report.json": "b3a5ed504298e767a4e109fddaadfeb5423156054223b74140936042cd85287f"
+  }
+}

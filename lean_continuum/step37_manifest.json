@@ -1,0 +1,97 @@
+{
+  "step": 37,
+  "package": "NavierStokesContinuum",
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "mathlib_rev": "v4.35.0",
+  "external_forcing_f_identically_zero": true,
+  "build_rc": 0,
+  "audit_rc": 0,
+  "warning_count": 0,
+  "sorry_hits": 0,
+  "audited_theorem_count": 10,
+  "bad_axioms": {},
+  "theorems": {
+    "NavierStokesContinuum.step37_phys_vort_lap_deriv_and_ibp_palinstrophy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NavierStokesContinuum.step37_phys_vort_mag_second_deriv_laplacian_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NavierStokesContinuum.step37_pointwise_vorticity_stretching_strain_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NavierStokesContinuum.step37_continuum_vorticity_magnitude_evolution_pde": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NavierStokesContinuum.step37_continuum_vorticity_direction_evolution_pde_and_orthogonality": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NavierStokesContinuum.step37_torus3_spatial_max_principle_and_peak_directional_hammer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NavierStokesContinuum.step37_exact_vorticity_L2_pythagorean_budget_from_pointwise_pde": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NavierStokesContinuum.step37_beale_kato_majda_strain_and_vorticity_L1_Linf_global_regularity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NavierStokesContinuum.step37_peak_hammer_and_directional_coherence_unified_exclusion_bridge": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NavierStokesContinuum.step37_explicit_peak_hammer_witness_with_strict_directional_damping": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lakefile.toml": "bfab99a76ecc5a82c9396438d6ab0163ec96f1369c1de28882d7076faf47c2ee",
+    "lake-manifest.json": "60e201ce336b515c052cf51a9236aed9d25f1af2b66d20714f5c14ca5c81e9eb",
+    "NavierStokesContinuum.lean": "92c07840709c73f502239ec59cce37a70d068f9130ce7eeb246a46d661c8db9a",
+    "NavierStokesContinuum/Torus3D.lean": "c7d808ed6d7d86615128ed75a07124f70b95da7086969846556bee20da8bb375",
+    "NavierStokesContinuum/RealTensorIdentities.lean": "9b8e87408f2ce51653b596b21f9a4abcd704778d87c10c4a974ecff3952c91d4",
+    "NavierStokesContinuum/FourierTorusL2.lean": "46a5a33c843ce89e5f70edf43ea812180c5552284bd388ebb2793e476a1be224",
+    "NavierStokesContinuum/FourierBasisTorus3.lean": "7ad381def21ec3307306e17cfcbb1d3a0646cb7f66ad4b875977ff630c4a3e14",
+    "NavierStokesContinuum/InfiniteRieszSobolevBiotSavart.lean": "3aae8a8e04a774ef7a5b826ee80b8fcb7a92ef900d48dd7ca57d6c10c0ba2610",
+    "NavierStokesContinuum/TimeDependentNavierStokesAndEnergy.lean": "cf9e638fdd66b01b0e20e87dd3136bd4489d0b424cfff68a9fdcbe1297a82650",
+    "NavierStokesContinuum/GalerkinEnstrophyAndSobolevEmbedding.lean": "e39239b610af2967cb8c4ddcbba85e4d679c607d2689b12eaa22b92cc6f9d040",
+    "NavierStokesContinuum/PhysicalSpaceTorus3AndBetchovIntegral.lean": "aabc65a3751ffbf56571feed9ca75ed911b518f58e78df6e4523081125cc012e",
+    "NavierStokesContinuum/LargeDataLocalRegularityAndBlowupCriteria.lean": "b45c115ed369e95a6da930894a7800ac8398416f7e6e02b6a05f0202c20049d3",
+    "NavierStokesContinuum/ScaleInvariantCriticalRegularityAndMiddleWindow.lean": "db8046f3aaad6473da857e7543b3a976dbbf7dcc4d3ad0f5870bb1a8b7c32d52",
+    "NavierStokesContinuum/LeiLinCriticalSpaceAndContinuumPressurePoisson.lean": "6bbc30538bda4668ed2aaf56bfe034fd498b2441c4df6a5f96463ca05290a2d8",
+    "NavierStokesContinuum/LargeCriticalDataAnd3DStabilityAround25D.lean": "201d784f02d9e42be3db1a489e7df06d7eec53cb80db2505b2874737b08cd1b8",
+    "NavierStokesContinuum/PythagoreanPalinstrophyAndDirectionalCoherence.lean": "5752f9602c9ba9a980509dfdb8e7877933abe6d96a1a9713124d0cadb5c2f919",
+    "NavierStokesContinuum/VorticityMagnitudeDirectionAndPeakHammer.lean": "15f7dfc725db92bb39a89a247be54680cb2e4bd9b6ff61cf6b7642789cf4b6a6",
+    "NavierStokesContinuum/AxiomAudit.lean": "a9b91bca4b26445e0dce2160a4343d03c884662a96505672caa471bc54ce5787",
+    "NavierStokesContinuum/AxiomAudit28.lean": "11f5bc550c3115faae6f39c71a3bd73ba7e6793afae8d680828c70d5cd87f14a",
+    "NavierStokesContinuum/AxiomAudit29.lean": "03b01802681a6b3d88e7981169c6daac5432486bbacfde283ccd694b1e2b155b",
+    "NavierStokesContinuum/AxiomAudit30.lean": "d28fab5032787b889d947bd34da7bef9aa5c3c27e964eac4f31f3e7f781f8349",
+    "NavierStokesContinuum/AxiomAudit31.lean": "abccd1bbcbb73797a2ae22855648aa89f10b85decc2a650c3fe3fd49c964f303",
+    "NavierStokesContinuum/AxiomAudit32.lean": "6325218f829146b65e49f211d81a6a15952a0edecd8560ce3888375fef4986da",
+    "NavierStokesContinuum/AxiomAudit33.lean": "a099a73fee3385af0677e8db8f4594d4e5afd19bd111262753a9d3d6aa988dae",
+    "NavierStokesContinuum/AxiomAudit34.lean": "4a02ff17f2b67691f5d17ce16e538689e59265dc8e9cbc7e2dcae434a42c3247",
+    "NavierStokesContinuum/AxiomAudit35.lean": "209a9ed8ceb145fd063d0aa28a2221874702ad21bce1fd6c108a6682f4489606",
+    "NavierStokesContinuum/AxiomAudit36.lean": "a7da80e68a061ee258c48e3c54cbd2b0e6501046f3a67a750a9796c7d14feff4",
+    "NavierStokesContinuum/AxiomAudit37.lean": "3da4dfde0305da8867ddcbb25e1e8566b47b2ee80792336d1c74601040294b39"
+  },
+  "all_ok": true
+}

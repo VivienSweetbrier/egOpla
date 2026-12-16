@@ -1,0 +1,19 @@
+module
+
+public import NavierStokesContinuum
+
+/-!
+# Step 33 Axiom Audit (`NavierStokesContinuum.AxiomAudit33`)
+Verifies zero `sorryAx` and zero custom axioms across all 10 `step33_*` theorems.
+-/
+
+#print axioms NavierStokesContinuum.step33_inv_enstrophy_palinstrophy_budget
+#print axioms NavierStokesContinuum.step33_scale_invariant_E0_Omega0_global_regularity
+#print axioms NavierStokesContinuum.step33_blowup_energy_burn_quota_and_critical_product_floor
+#print axioms NavierStokesContinuum.step33_scale_invariant_eventual_regularity_quadratic_exit
+#print axioms NavierStokesContinuum.step33_unconditional_large_data_global_L1_wiener_Linf_velocity
+#print axioms NavierStokesContinuum.step33_unconditional_large_data_global_L23_H2_palinstrophy
+#print axioms NavierStokesContinuum.step33_L2_enstrophy_regularity_criterion
+#print axioms NavierStokesContinuum.step33_high_enstrophy_set_lebesgue_measure_bound
+#print axioms NavierStokesContinuum.step33_dual_exit_compressed_middle_window
+#print axioms NavierStokesContinuum.step33_betchov_geometric_depletion_global_regularity

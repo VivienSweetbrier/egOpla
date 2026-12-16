@@ -1,0 +1,27 @@
+{
+  "experiment": 15,
+  "attestation": "probabilistic_structural",
+  "all_ok": true,
+  "max_leray_hopf_rel_err": 1.530744262444907e-06,
+  "bsar_rats_sha256": "7f568f051e113297a7130a53c0de22b5e0c66fea2fb53b43ade90e663b3033bc",
+  "bsar_k4_row_count": 16,
+  "bsar_k4_row_count_015": 13,
+  "files": {
+    "script": {
+      "path": "C:\\Users\\Vivian\\Desktop\\DreamLLM\\bsa-r\\ns_adversarial_lab\\experiment15_unbalanced_k4_tetrahedron_lab.py",
+      "sha256": "c3ee10b2854a23682fdf53c6564ba779a8f9497621ccd69de42a8555190346d4"
+    },
+    "report": {
+      "path": "C:\\Users\\Vivian\\Desktop\\DreamLLM\\bsa-r\\ns_adversarial_lab\\experiment15_report.json",
+      "sha256": "b38ac05af9bdde01c7d0870de8ffb29ba61a5ee3fdf15eb458b9358eeca97d5f"
+    },
+    "png": {
+      "path": "C:\\Users\\Vivian\\Desktop\\DreamLLM\\bsa-r\\ns_adversarial_lab\\experiment15_unbalanced_k4_tetrahedron.png",
+      "sha256": "efd2e127edb7e947b6694549ef2c0f0fd1508db9d4e7616a23c5f94a1018efa2"
+    },
+    "artifact_png": {
+      "path": "C:\\Users\\Vivian\\.gemini\\antigravity\\brain\\e8ead93c-8128-4b1a-ae70-fa039e6dbda0\\experiment15_unbalanced_k4_tetrahedron.png",
+      "sha256": "efd2e127edb7e947b6694549ef2c0f0fd1508db9d4e7616a23c5f94a1018efa2"
+    }
+  }
+}

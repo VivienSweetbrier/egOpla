@@ -1,0 +1,19 @@
+module
+
+public import NavierStokesContinuum
+
+/-!
+# Step 36 Axiom Audit (`NavierStokesContinuum.AxiomAudit36`)
+Verifies zero `sorryAx` and zero custom axioms across all 10 `step36_*` theorems.
+-/
+
+#print axioms NavierStokesContinuum.step36_pointwise_pythagorean_vorticity_gradient_split
+#print axioms NavierStokesContinuum.step36_phys_vort_grad_deriv_and_mag_dir_calculus
+#print axioms NavierStokesContinuum.step36_phys_palinstrophy_eq_galerkin_and_pythagorean_split
+#print axioms NavierStokesContinuum.step36_unforced_hf_band_viscous_tax_and_burnoff
+#print axioms NavierStokesContinuum.step36_directional_depletion_enstrophy_differential_inequality
+#print axioms NavierStokesContinuum.step36_directional_coherence_L2_CF_global_regularity
+#print axioms NavierStokesContinuum.step36_scale_critical_CF_leray_hopf_time_independent_regularity
+#print axioms NavierStokesContinuum.step36_directional_share_cubic_compression_and_parallel_vortex_decay
+#print axioms NavierStokesContinuum.step36_coupled_coherence_pressure_hessian_tao_barrier_bridge
+#print axioms NavierStokesContinuum.step36_explicit_3D_pythagorean_tao_separation_witness

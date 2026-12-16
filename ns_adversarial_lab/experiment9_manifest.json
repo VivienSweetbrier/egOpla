@@ -1,0 +1,19 @@
+{
+  "script": {
+    "path": "C:\\Users\\Vivian\\Desktop\\DreamLLM\\bsa-r\\ns_adversarial_lab\\experiment9_3d_route2_reconnection_lab.py",
+    "sha256": "4be2442e354d411ed718a6ecac6cee3e7da584a2248558cbc4701cb26041e341"
+  },
+  "report_json": {
+    "path": "C:\\Users\\Vivian\\Desktop\\DreamLLM\\bsa-r\\ns_adversarial_lab\\experiment9_report.json",
+    "sha256": "4c9d02fcbc34ecd4303c9c0959609e358e2a613b3b6bfc2b49a885a434fe5748"
+  },
+  "png_lab": {
+    "path": "C:\\Users\\Vivian\\Desktop\\DreamLLM\\bsa-r\\ns_adversarial_lab\\experiment9_3d_route2_reconnection.png",
+    "sha256": "99a0686b9fc0658220ef197b1ca48aa192f25118ab7ecf7dc6dac4451df65e5a"
+  },
+  "png_artifact": {
+    "path": "C:\\Users\\Vivian\\.gemini\\antigravity\\brain\\e8ead93c-8128-4b1a-ae70-fa039e6dbda0\\experiment9_3d_route2_reconnection.png",
+    "sha256": "99a0686b9fc0658220ef197b1ca48aa192f25118ab7ecf7dc6dac4451df65e5a"
+  },
+  "elapsed_sec": 694.08
+}

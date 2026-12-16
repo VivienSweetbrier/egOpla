@@ -1,0 +1,28 @@
+{
+  "experiment": 16,
+  "attestation": "probabilistic_structural",
+  "all_ok": true,
+  "max_leray_hopf_rel_err": 5.4501450438393255e-06,
+  "bsar_rats_sha256": "6347b30d977765d5e81d4a740568bfb7078dbd50e958bc224b9304f6c70fa86c",
+  "bsar_pinch_row_count": 11,
+  "bsar_e2_dom_row_count": 34,
+  "bsar_contract_row_count": 32,
+  "files": {
+    "script": {
+      "path": "C:\\Users\\Vivian\\Desktop\\DreamLLM\\bsa-r\\ns_adversarial_lab\\experiment16_lode_trit_alignment_cybernetic_lab.py",
+      "sha256": "a144f31a4e56503ed373041d762f1d49c63c0081d98c5ce868b2f359b2886ea8"
+    },
+    "report": {
+      "path": "C:\\Users\\Vivian\\Desktop\\DreamLLM\\bsa-r\\ns_adversarial_lab\\experiment16_report.json",
+      "sha256": "081a7b6c9b7fec27b88a3e8e410e52580c7954f013e0dc3fe5ca86601171e7e7"
+    },
+    "png": {
+      "path": "C:\\Users\\Vivian\\Desktop\\DreamLLM\\bsa-r\\ns_adversarial_lab\\experiment16_lode_trit_alignment_cybernetic.png",
+      "sha256": "afbfa7a687111ee7025e3777327817bdff3417555ce813d9a5f9bc5d0b5a20dd"
+    },
+    "artifact_png": {
+      "path": "C:\\Users\\Vivian\\.gemini\\antigravity\\brain\\e8ead93c-8128-4b1a-ae70-fa039e6dbda0\\experiment16_lode_trit_alignment_cybernetic.png",
+      "sha256": "afbfa7a687111ee7025e3777327817bdff3417555ce813d9a5f9bc5d0b5a20dd"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+module
+
+public import NavierStokesContinuum
+
+/-!
+# Step 29 Axiom Audit (`NavierStokesContinuum.AxiomAudit29`)
+Verifies zero `sorryAx` and zero custom axioms across all 13 `step29_*` theorems.
+-/
+
+#print axioms NavierStokesContinuum.step29_lerayProjMode_fix_div_free
+#print axioms NavierStokesContinuum.step29_lerayProjMode_hermitian
+#print axioms NavierStokesContinuum.step29_galerkin_advection_skew_symmetry
+#print axioms NavierStokesContinuum.step29_projected_advection_energy_cancellation
+#print axioms NavierStokesContinuum.step29_galerkin_ns_exact_energy_deriv
+#print axioms NavierStokesContinuum.step29_galerkin_ns_energy_deriv_strain
+#print axioms NavierStokesContinuum.step29_leray_hopf_energy_equality_and_bound
+#print axioms NavierStokesContinuum.step29_gronwall_antideriv
+#print axioms NavierStokesContinuum.step29_poincare_exponential_energy_decay
+#print axioms NavierStokesContinuum.step29_smooth_gronwall_bound
+#print axioms NavierStokesContinuum.step29_neustupa_penel_miller_global_enstrophy_bound
+#print axioms NavierStokesContinuum.step29_small_data_global_enstrophy_trapping_and_decay
+#print axioms NavierStokesContinuum.step29_blowup_requires_unbounded_stretching

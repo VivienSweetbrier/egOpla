@@ -1,0 +1,21 @@
+module
+
+public import NavierStokesContinuum
+
+/-!
+# Step 30 Axiom Audit (`NavierStokesContinuum.AxiomAudit30`)
+Verifies zero `sorryAx` and zero custom axioms across all 12 `step30_*` theorems.
+-/
+
+#print axioms NavierStokesContinuum.step30_torus3_lattice_finite_inv_quartic_le
+#print axioms NavierStokesContinuum.step30_torus3_lattice_inv_quartic_summable
+#print axioms NavierStokesContinuum.step30_infinite_H2_wiener_embedding
+#print axioms NavierStokesContinuum.step30_galerkin_wiener_le_palinstrophy
+#print axioms NavierStokesContinuum.step30_interpolation_enstrophy_sq_le_two_energy_palinstrophy
+#print axioms NavierStokesContinuum.step30_poincare_palinstrophy_ge
+#print axioms NavierStokesContinuum.step30_enstrophy_stretching_leray_drop
+#print axioms NavierStokesContinuum.step30_galerkin_enstrophy_exact_deriv
+#print axioms NavierStokesContinuum.step30_galerkin_enstrophy_stretching_wiener_bound
+#print axioms NavierStokesContinuum.step30_galerkin_enstrophy_deriv_explicit_upper_bound
+#print axioms NavierStokesContinuum.step30_uniform_small_data_global_H1_regularity_and_decay
+#print axioms NavierStokesContinuum.step30_fixed_cutoff_no_blowup_vs_millennium_wall

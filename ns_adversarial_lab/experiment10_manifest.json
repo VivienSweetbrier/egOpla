@@ -1,0 +1,19 @@
+{
+  "script": {
+    "path": "C:\\Users\\Vivian\\Desktop\\DreamLLM\\bsa-r\\ns_adversarial_lab\\experiment10_antiparallel_reconnection_lab.py",
+    "sha256": "4268efe72cfb5729d93c06cf14536073ad0df661da04699ee1ae65cbd5213eed"
+  },
+  "report_json": {
+    "path": "C:\\Users\\Vivian\\Desktop\\DreamLLM\\bsa-r\\ns_adversarial_lab\\experiment10_report.json",
+    "sha256": "8be9657e1a7b418eda020df00d81e2b37be3598f31d3b2100d71ea2320a22a0e"
+  },
+  "png_lab": {
+    "path": "C:\\Users\\Vivian\\Desktop\\DreamLLM\\bsa-r\\ns_adversarial_lab\\experiment10_antiparallel_reconnection.png",
+    "sha256": "acdd64fd77f22dcb016235cde18b8358ecb53b621b3f7ab04345f4bec049ccd5"
+  },
+  "png_artifact": {
+    "path": "C:\\Users\\Vivian\\.gemini\\antigravity\\brain\\e8ead93c-8128-4b1a-ae70-fa039e6dbda0\\experiment10_antiparallel_reconnection.png",
+    "sha256": "acdd64fd77f22dcb016235cde18b8358ecb53b621b3f7ab04345f4bec049ccd5"
+  },
+  "elapsed_sec": 513.4
+}

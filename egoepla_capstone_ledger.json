@@ -1,0 +1,1321 @@
+{
+  "project": "Project Egopla \u2014 Necessary-Condition Inverse of Alpoge-Buckmaster",
+  "generated_utc": "2026-12-16T12:42:47.972278+00:00",
+  "attestation": "probabilistic_structural",
+  "total_steps": 21,
+  "total_audited_theorems": 244,
+  "all_steps_ok": true,
+  "lean_hash_drift_count": 0,
+  "lean_hash_drift": [],
+  "total_experiments": 18,
+  "all_experiments_ok": true,
+  "lab_hash_drift_count": 0,
+  "lab_hash_drift": [],
+  "syllabus_summary": {
+    "audited_source_modules": 24,
+    "total_declarations": 623,
+    "total_sorry": 0,
+    "total_axioms": 0,
+    "total_classical_flags": 3,
+    "total_affine_residual": 26,
+    "tier_counts": {
+      "TIER_0_WINNING": 15,
+      "TIER_1_PARSIMONY_AFFINE": 8,
+      "TIER_2_UNIFORMITY": 1
+    },
+    "bestiary_counts": {
+      "FAX_EXACT": 15,
+      "AFFINE_RESIDUAL": 8,
+      "NON_UNIFORM": 1
+    }
+  },
+  "steps": [
+    {
+      "step": 27,
+      "manifest": "step27_manifest.json",
+      "audited_theorem_count": 23,
+      "warning_count": 0,
+      "sorry_hits_count": 0,
+      "bad_axioms_count": 0,
+      "all_ok": true,
+      "added_modules": [
+        {
+          "module_file": "FourierTorusL2.lean",
+          "sha256": "46a5a33c843ce89e5f70edf43ea812180c5552284bd388ebb2793e476a1be224",
+          "sha256_16": "46a5a33c843ce89e",
+          "syllabus": {
+            "module_file": "FourierTorusL2.lean",
+            "sha256": "46a5a33c843ce89e5f70edf43ea812180c5552284bd388ebb2793e476a1be224",
+            "decl_count": 8,
+            "betti_1": 0,
+            "max_tier": 0,
+            "tier_label": "TIER_0_WINNING",
+            "bestiary": "FAX_EXACT",
+            "total_sorry": 0,
+            "total_axioms": 0,
+            "total_classical_flags": 0,
+            "total_affine_residual": 0,
+            "cyclic_sccs_count": 0
+          }
+        },
+        {
+          "module_file": "RealTensorIdentities.lean",
+          "sha256": "9b8e87408f2ce51653b596b21f9a4abcd704778d87c10c4a974ecff3952c91d4",
+          "sha256_16": "9b8e87408f2ce516",
+          "syllabus": {
+            "module_file": "RealTensorIdentities.lean",
+            "sha256": "9b8e87408f2ce51653b596b21f9a4abcd704778d87c10c4a974ecff3952c91d4",
+            "decl_count": 9,
+            "betti_1": 0,
+            "max_tier": 0,
+            "tier_label": "TIER_0_WINNING",
+            "bestiary": "FAX_EXACT",
+            "total_sorry": 0,
+            "total_axioms": 0,
+            "total_classical_flags": 0,
+            "total_affine_residual": 0,
+            "cyclic_sccs_count": 0
+          }
+        },
+        {
+          "module_file": "Torus3D.lean",
+          "sha256": "c7d808ed6d7d86615128ed75a07124f70b95da7086969846556bee20da8bb375",
+          "sha256_16": "c7d808ed6d7d8661",
+          "syllabus": {
+            "module_file": "Torus3D.lean",
+            "sha256": "c7d808ed6d7d86615128ed75a07124f70b95da7086969846556bee20da8bb375",
+            "decl_count": 24,
+            "betti_1": 17,
+            "max_tier": 2,
+            "tier_label": "TIER_2_UNIFORMITY",
+            "bestiary": "NON_UNIFORM",
+            "total_sorry": 0,
+            "total_axioms": 0,
+            "total_classical_flags": 3,
+            "total_affine_residual": 0,
+            "cyclic_sccs_count": 0
+          }
+        }
+      ]
+    },
+    {
+      "step": 28,
+      "manifest": "step28_manifest.json",
+      "audited_theorem_count": 22,
+      "warning_count": 0,
+      "sorry_hits_count": 0,
+      "bad_axioms_count": 0,
+      "all_ok": true,
+      "added_modules": [
+        {
+          "module_file": "FourierBasisTorus3.lean",
+          "sha256": "7ad381def21ec3307306e17cfcbb1d3a0646cb7f66ad4b875977ff630c4a3e14",
+          "sha256_16": "7ad381def21ec330",
+          "syllabus": {
+            "module_file": "FourierBasisTorus3.lean",
+            "sha256": "7ad381def21ec3307306e17cfcbb1d3a0646cb7f66ad4b875977ff630c4a3e14",
+            "decl_count": 18,
+            "betti_1": 16,
+            "max_tier": 1,
+            "tier_label": "TIER_1_PARSIMONY_AFFINE",
+            "bestiary": "AFFINE_RESIDUAL",
+            "total_sorry": 0,
+            "total_axioms": 0,
+            "total_classical_flags": 0,
+            "total_affine_residual": 2,
+            "cyclic_sccs_count": 0
+          }
+        },
+        {
+          "module_file": "InfiniteRieszSobolevBiotSavart.lean",
+          "sha256": "3aae8a8e04a774ef7a5b826ee80b8fcb7a92ef900d48dd7ca57d6c10c0ba2610",
+          "sha256_16": "3aae8a8e04a774ef",
+          "syllabus": {
+            "module_file": "InfiniteRieszSobolevBiotSavart.lean",
+            "sha256": "3aae8a8e04a774ef7a5b826ee80b8fcb7a92ef900d48dd7ca57d6c10c0ba2610",
+            "decl_count": 30,
+            "betti_1": 42,
+            "max_tier": 1,
+            "tier_label": "TIER_1_PARSIMONY_AFFINE",
+            "bestiary": "AFFINE_RESIDUAL",
+            "total_sorry": 0,
+            "total_axioms": 0,
+            "total_classical_flags": 0,
+            "total_affine_residual": 2,
+            "cyclic_sccs_count": 0
+          }
+        }
+      ]
+    },
+    {
+      "step": 29,
+      "manifest": "step29_manifest.json",
+      "audited_theorem_count": 13,
+      "warning_count": 0,
+      "sorry_hits_count": 0,
+      "bad_axioms_count": 0,
+      "all_ok": true,
+      "added_modules": [
+        {
+          "module_file": "TimeDependentNavierStokesAndEnergy.lean",
+          "sha256": "cf9e638fdd66b01b0e20e87dd3136bd4489d0b424cfff68a9fdcbe1297a82650",
+          "sha256_16": "cf9e638fdd66b01b",
+          "syllabus": {
+            "module_file": "TimeDependentNavierStokesAndEnergy.lean",
+            "sha256": "cf9e638fdd66b01b0e20e87dd3136bd4489d0b424cfff68a9fdcbe1297a82650",
+            "decl_count": 23,
+            "betti_1": 19,
+            "max_tier": 1,
+            "tier_label": "TIER_1_PARSIMONY_AFFINE",
+            "bestiary": "AFFINE_RESIDUAL",
+            "total_sorry": 0,
+            "total_axioms": 0,
+            "total_classical_flags": 0,
+            "total_affine_residual": 2,
+            "cyclic_sccs_count": 0
+          }
+        }
+      ]
+    },
+    {
+      "step": 30,
+      "manifest": "step30_manifest.json",
+      "audited_theorem_count": 12,
+      "warning_count": 0,
+      "sorry_hits_count": 0,
+      "bad_axioms_count": 0,
+      "all_ok": true,
+      "added_modules": [
+        {
+          "module_file": "GalerkinEnstrophyAndSobolevEmbedding.lean",
+          "sha256": "e39239b610af2967cb8c4ddcbba85e4d679c607d2689b12eaa22b92cc6f9d040",
+          "sha256_16": "e39239b610af2967",
+          "syllabus": {
+            "module_file": "GalerkinEnstrophyAndSobolevEmbedding.lean",
+            "sha256": "e39239b610af2967cb8c4ddcbba85e4d679c607d2689b12eaa22b92cc6f9d040",
+            "decl_count": 36,
+            "betti_1": 37,
+            "max_tier": 0,
+            "tier_label": "TIER_0_WINNING",
+            "bestiary": "FAX_EXACT",
+            "total_sorry": 0,
+            "total_axioms": 0,
+            "total_classical_flags": 0,
+            "total_affine_residual": 0,
+            "cyclic_sccs_count": 0
+          }
+        }
+      ]
+    },
+    {
+      "step": 31,
+      "manifest": "step31_manifest.json",
+      "audited_theorem_count": 12,
+      "warning_count": 0,
+      "sorry_hits_count": 0,
+      "bad_axioms_count": 0,
+      "all_ok": true,
+      "added_modules": [
+        {
+          "module_file": "PhysicalSpaceTorus3AndBetchovIntegral.lean",
+          "sha256": "aabc65a3751ffbf56571feed9ca75ed911b518f58e78df6e4523081125cc012e",
+          "sha256_16": "aabc65a3751ffbf5",
+          "syllabus": {
+            "module_file": "PhysicalSpaceTorus3AndBetchovIntegral.lean",
+            "sha256": "aabc65a3751ffbf56571feed9ca75ed911b518f58e78df6e4523081125cc012e",
+            "decl_count": 33,
+            "betti_1": 30,
+            "max_tier": 1,
+            "tier_label": "TIER_1_PARSIMONY_AFFINE",
+            "bestiary": "AFFINE_RESIDUAL",
+            "total_sorry": 0,
+            "total_axioms": 0,
+            "total_classical_flags": 0,
+            "total_affine_residual": 4,
+            "cyclic_sccs_count": 0
+          }
+        }
+      ]
+    },
+    {
+      "step": 32,
+      "manifest": "step32_manifest.json",
+      "audited_theorem_count": 12,
+      "warning_count": 0,
+      "sorry_hits_count": 0,
+      "bad_axioms_count": 0,
+      "all_ok": true,
+      "added_modules": [
+        {
+          "module_file": "LargeDataLocalRegularityAndBlowupCriteria.lean",
+          "sha256": "b45c115ed369e95a6da930894a7800ac8398416f7e6e02b6a05f0202c20049d3",
+          "sha256_16": "b45c115ed369e95a",
+          "syllabus": {
+            "module_file": "LargeDataLocalRegularityAndBlowupCriteria.lean",
+            "sha256": "b45c115ed369e95a6da930894a7800ac8398416f7e6e02b6a05f0202c20049d3",
+            "decl_count": 49,
+            "betti_1": 35,
+            "max_tier": 1,
+            "tier_label": "TIER_1_PARSIMONY_AFFINE",
+            "bestiary": "AFFINE_RESIDUAL",
+            "total_sorry": 0,
+            "total_axioms": 0,
+            "total_classical_flags": 0,
+            "total_affine_residual": 8,
+            "cyclic_sccs_count": 0
+          }
+        }
+      ]
+    },
+    {
+      "step": 33,
+      "manifest": "step33_manifest.json",
+      "audited_theorem_count": 10,
+      "warning_count": 0,
+      "sorry_hits_count": 0,
+      "bad_axioms_count": 0,
+      "all_ok": true,
+      "added_modules": [
+        {
+          "module_file": "ScaleInvariantCriticalRegularityAndMiddleWindow.lean",
+          "sha256": "db8046f3aaad6473da857e7543b3a976dbbf7dcc4d3ad0f5870bb1a8b7c32d52",
+          "sha256_16": "db8046f3aaad6473",
+          "syllabus": {
+            "module_file": "ScaleInvariantCriticalRegularityAndMiddleWindow.lean",
+            "sha256": "db8046f3aaad6473da857e7543b3a976dbbf7dcc4d3ad0f5870bb1a8b7c32d52",
+            "decl_count": 26,
+            "betti_1": 51,
+            "max_tier": 0,
+            "tier_label": "TIER_0_WINNING",
+            "bestiary": "FAX_EXACT",
+            "total_sorry": 0,
+            "total_axioms": 0,
+            "total_classical_flags": 0,
+            "total_affine_residual": 0,
+            "cyclic_sccs_count": 0
+          }
+        }
+      ]
+    },
+    {
+      "step": 34,
+      "manifest": "step34_manifest.json",
+      "audited_theorem_count": 10,
+      "warning_count": 0,
+      "sorry_hits_count": 0,
+      "bad_axioms_count": 0,
+      "all_ok": true,
+      "added_modules": [
+        {
+          "module_file": "LeiLinCriticalSpaceAndContinuumPressurePoisson.lean",
+          "sha256": "6bbc30538bda4668ed2aaf56bfe034fd498b2441c4df6a5f96463ca05290a2d8",
+          "sha256_16": "6bbc30538bda4668",
+          "syllabus": {
+            "module_file": "LeiLinCriticalSpaceAndContinuumPressurePoisson.lean",
+            "sha256": "6bbc30538bda4668ed2aaf56bfe034fd498b2441c4df6a5f96463ca05290a2d8",
+            "decl_count": 40,
+            "betti_1": 76,
+            "max_tier": 0,
+            "tier_label": "TIER_0_WINNING",
+            "bestiary": "FAX_EXACT",
+            "total_sorry": 0,
+            "total_axioms": 0,
+            "total_classical_flags": 0,
+            "total_affine_residual": 0,
+            "cyclic_sccs_count": 0
+          }
+        }
+      ]
+    },
+    {
+      "step": 35,
+      "manifest": "step35_manifest.json",
+      "audited_theorem_count": 10,
+      "warning_count": 0,
+      "sorry_hits_count": 0,
+      "bad_axioms_count": 0,
+      "all_ok": true,
+      "added_modules": [
+        {
+          "module_file": "LargeCriticalDataAnd3DStabilityAround25D.lean",
+          "sha256": "201d784f02d9e42be3db1a489e7df06d7eec53cb80db2505b2874737b08cd1b8",
+          "sha256_16": "201d784f02d9e42b",
+          "syllabus": {
+            "module_file": "LargeCriticalDataAnd3DStabilityAround25D.lean",
+            "sha256": "201d784f02d9e42be3db1a489e7df06d7eec53cb80db2505b2874737b08cd1b8",
+            "decl_count": 60,
+            "betti_1": 103,
+            "max_tier": 0,
+            "tier_label": "TIER_0_WINNING",
+            "bestiary": "FAX_EXACT",
+            "total_sorry": 0,
+            "total_axioms": 0,
+            "total_classical_flags": 0,
+            "total_affine_residual": 0,
+            "cyclic_sccs_count": 0
+          }
+        }
+      ]
+    },
+    {
+      "step": 36,
+      "manifest": "step36_manifest.json",
+      "audited_theorem_count": 10,
+      "warning_count": 0,
+      "sorry_hits_count": 0,
+      "bad_axioms_count": 0,
+      "all_ok": true,
+      "added_modules": [
+        {
+          "module_file": "PythagoreanPalinstrophyAndDirectionalCoherence.lean",
+          "sha256": "5752f9602c9ba9a980509dfdb8e7877933abe6d96a1a9713124d0cadb5c2f919",
+          "sha256_16": "5752f9602c9ba9a9",
+          "syllabus": {
+            "module_file": "PythagoreanPalinstrophyAndDirectionalCoherence.lean",
+            "sha256": "5752f9602c9ba9a980509dfdb8e7877933abe6d96a1a9713124d0cadb5c2f919",
+            "decl_count": 41,
+            "betti_1": 55,
+            "max_tier": 1,
+            "tier_label": "TIER_1_PARSIMONY_AFFINE",
+            "bestiary": "AFFINE_RESIDUAL",
+            "total_sorry": 0,
+            "total_axioms": 0,
+            "total_classical_flags": 0,
+            "total_affine_residual": 1,
+            "cyclic_sccs_count": 0
+          }
+        }
+      ]
+    },
+    {
+      "step": 37,
+      "manifest": "step37_manifest.json",
+      "audited_theorem_count": 10,
+      "warning_count": 0,
+      "sorry_hits_count": 0,
+      "bad_axioms_count": 0,
+      "all_ok": true,
+      "added_modules": [
+        {
+          "module_file": "VorticityMagnitudeDirectionAndPeakHammer.lean",
+          "sha256": "15f7dfc725db92bb39a89a247be54680cb2e4bd9b6ff61cf6b7642789cf4b6a6",
+          "sha256_16": "15f7dfc725db92bb",
+          "syllabus": {
+            "module_file": "VorticityMagnitudeDirectionAndPeakHammer.lean",
+            "sha256": "15f7dfc725db92bb39a89a247be54680cb2e4bd9b6ff61cf6b7642789cf4b6a6",
+            "decl_count": 40,
+            "betti_1": 78,
+            "max_tier": 1,
+            "tier_label": "TIER_1_PARSIMONY_AFFINE",
+            "bestiary": "AFFINE_RESIDUAL",
+            "total_sorry": 0,
+            "total_axioms": 0,
+            "total_classical_flags": 0,
+            "total_affine_residual": 6,
+            "cyclic_sccs_count": 0
+          }
+        }
+      ]
+    },
+    {
+      "step": 38,
+      "manifest": "step38_manifest.json",
+      "audited_theorem_count": 10,
+      "warning_count": 0,
+      "sorry_hits_count": 0,
+      "bad_axioms_count": 0,
+      "all_ok": true,
+      "added_modules": [
+        {
+          "module_file": "AxisymmetricSwirlTornadoAndLiouvilleObstruction.lean",
+          "sha256": "ec2bdb6bd59334c9ebe020aa1e3d37ac55453fe9a6533719b54d28b40d53b49e",
+          "sha256_16": "ec2bdb6bd59334c9",
+          "syllabus": {
+            "module_file": "AxisymmetricSwirlTornadoAndLiouvilleObstruction.lean",
+            "sha256": "ec2bdb6bd59334c9ebe020aa1e3d37ac55453fe9a6533719b54d28b40d53b49e",
+            "decl_count": 20,
+            "betti_1": 2,
+            "max_tier": 0,
+            "tier_label": "TIER_0_WINNING",
+            "bestiary": "FAX_EXACT",
+            "total_sorry": 0,
+            "total_axioms": 0,
+            "total_classical_flags": 0,
+            "total_affine_residual": 0,
+            "cyclic_sccs_count": 0
+          }
+        }
+      ]
+    },
+    {
+      "step": 39,
+      "manifest": "step39_manifest.json",
+      "audited_theorem_count": 10,
+      "warning_count": 0,
+      "sorry_hits_count": 0,
+      "bad_axioms_count": 0,
+      "all_ok": true,
+      "added_modules": [
+        {
+          "module_file": "ReconnectionTwistBrakeAndIterativeCascadeObstruction.lean",
+          "sha256": "3c9681237e02883bf58d124ad4fadf32a4a1d3d5b2b9a2e9d45502f4e81b3a22",
+          "sha256_16": "3c9681237e02883b",
+          "syllabus": {
+            "module_file": "ReconnectionTwistBrakeAndIterativeCascadeObstruction.lean",
+            "sha256": "3c9681237e02883bf58d124ad4fadf32a4a1d3d5b2b9a2e9d45502f4e81b3a22",
+            "decl_count": 18,
+            "betti_1": 8,
+            "max_tier": 0,
+            "tier_label": "TIER_0_WINNING",
+            "bestiary": "FAX_EXACT",
+            "total_sorry": 0,
+            "total_axioms": 0,
+            "total_classical_flags": 0,
+            "total_affine_residual": 0,
+            "cyclic_sccs_count": 0
+          }
+        }
+      ]
+    },
+    {
+      "step": 40,
+      "manifest": "step40_manifest.json",
+      "audited_theorem_count": 10,
+      "warning_count": 0,
+      "sorry_hits_count": 0,
+      "bad_axioms_count": 0,
+      "all_ok": true,
+      "added_modules": [
+        {
+          "module_file": "KelvinCirculationHydraAndMultisetOrdinalObstruction.lean",
+          "sha256": "249c8a054d750aad67c5081b76a48b361c85e355539a0ad811167bdb6ea4e859",
+          "sha256_16": "249c8a054d750aad",
+          "syllabus": {
+            "module_file": "KelvinCirculationHydraAndMultisetOrdinalObstruction.lean",
+            "sha256": "249c8a054d750aad67c5081b76a48b361c85e355539a0ad811167bdb6ea4e859",
+            "decl_count": 15,
+            "betti_1": 5,
+            "max_tier": 0,
+            "tier_label": "TIER_0_WINNING",
+            "bestiary": "FAX_EXACT",
+            "total_sorry": 0,
+            "total_axioms": 0,
+            "total_classical_flags": 0,
+            "total_affine_residual": 0,
+            "cyclic_sccs_count": 0
+          }
+        }
+      ]
+    },
+    {
+      "step": 41,
+      "manifest": "step41_manifest.json",
+      "audited_theorem_count": 10,
+      "warning_count": 0,
+      "sorry_hits_count": 0,
+      "bad_axioms_count": 0,
+      "all_ok": true,
+      "added_modules": [
+        {
+          "module_file": "PhaseDispersionSplittingAndHilbertCoherenceObstruction.lean",
+          "sha256": "5759ce4779d1ea32bdf777469d5ebd435dadcdad39ae77c4d70796dc4bb84bc8",
+          "sha256_16": "5759ce4779d1ea32",
+          "syllabus": {
+            "module_file": "PhaseDispersionSplittingAndHilbertCoherenceObstruction.lean",
+            "sha256": "5759ce4779d1ea32bdf777469d5ebd435dadcdad39ae77c4d70796dc4bb84bc8",
+            "decl_count": 15,
+            "betti_1": 15,
+            "max_tier": 1,
+            "tier_label": "TIER_1_PARSIMONY_AFFINE",
+            "bestiary": "AFFINE_RESIDUAL",
+            "total_sorry": 0,
+            "total_axioms": 0,
+            "total_classical_flags": 0,
+            "total_affine_residual": 1,
+            "cyclic_sccs_count": 0
+          }
+        }
+      ]
+    },
+    {
+      "step": 42,
+      "manifest": "step42_manifest.json",
+      "audited_theorem_count": 10,
+      "warning_count": 0,
+      "sorry_hits_count": 0,
+      "bad_axioms_count": 0,
+      "all_ok": true,
+      "added_modules": [
+        {
+          "module_file": "WellQuasiOrderMinorRecurrenceAndAntiMutationObstruction.lean",
+          "sha256": "ac0f8048b00fe362bd5c0b60494a9cb050143c2d6b3c1a51ce725a824e4c6960",
+          "sha256_16": "ac0f8048b00fe362",
+          "syllabus": {
+            "module_file": "WellQuasiOrderMinorRecurrenceAndAntiMutationObstruction.lean",
+            "sha256": "ac0f8048b00fe362bd5c0b60494a9cb050143c2d6b3c1a51ce725a824e4c6960",
+            "decl_count": 17,
+            "betti_1": 5,
+            "max_tier": 0,
+            "tier_label": "TIER_0_WINNING",
+            "bestiary": "FAX_EXACT",
+            "total_sorry": 0,
+            "total_axioms": 0,
+            "total_classical_flags": 0,
+            "total_affine_residual": 0,
+            "cyclic_sccs_count": 0
+          }
+        }
+      ]
+    },
+    {
+      "step": 43,
+      "manifest": "step43_manifest.json",
+      "audited_theorem_count": 10,
+      "warning_count": 0,
+      "sorry_hits_count": 0,
+      "bad_axioms_count": 0,
+      "all_ok": true,
+      "added_modules": [
+        {
+          "module_file": "KirchhoffK4WheatstoneBridgeAndProcrustesHolonomyObstruction.lean",
+          "sha256": "ca51c97e36b5420b4e9c1ee68c22adc716729122c971eaef62c6eeaf59bd095e",
+          "sha256_16": "ca51c97e36b5420b",
+          "syllabus": {
+            "module_file": "KirchhoffK4WheatstoneBridgeAndProcrustesHolonomyObstruction.lean",
+            "sha256": "ca51c97e36b5420b4e9c1ee68c22adc716729122c971eaef62c6eeaf59bd095e",
+            "decl_count": 35,
+            "betti_1": 46,
+            "max_tier": 0,
+            "tier_label": "TIER_0_WINNING",
+            "bestiary": "FAX_EXACT",
+            "total_sorry": 0,
+            "total_axioms": 0,
+            "total_classical_flags": 0,
+            "total_affine_residual": 0,
+            "cyclic_sccs_count": 0
+          }
+        }
+      ]
+    },
+    {
+      "step": 44,
+      "manifest": "step44_manifest.json",
+      "audited_theorem_count": 10,
+      "warning_count": 0,
+      "sorry_hits_count": 0,
+      "bad_axioms_count": 0,
+      "all_ok": true,
+      "added_modules": [
+        {
+          "module_file": "DeviatoricVonMisesTrescaLodeAndSaddleFeedbackObstruction.lean",
+          "sha256": "0902a000dc072a9f8266e50c22f59e8f6122d3a96f73f69d2a352188daff8ddb",
+          "sha256_16": "0902a000dc072a9f",
+          "syllabus": {
+            "module_file": "DeviatoricVonMisesTrescaLodeAndSaddleFeedbackObstruction.lean",
+            "sha256": "0902a000dc072a9f8266e50c22f59e8f6122d3a96f73f69d2a352188daff8ddb",
+            "decl_count": 19,
+            "betti_1": 19,
+            "max_tier": 0,
+            "tier_label": "TIER_0_WINNING",
+            "bestiary": "FAX_EXACT",
+            "total_sorry": 0,
+            "total_axioms": 0,
+            "total_classical_flags": 0,
+            "total_affine_residual": 0,
+            "cyclic_sccs_count": 0
+          }
+        }
+      ]
+    },
+    {
+      "step": 45,
+      "manifest": "step45_manifest.json",
+      "audited_theorem_count": 10,
+      "warning_count": 0,
+      "sorry_hits_count": 0,
+      "bad_axioms_count": 0,
+      "all_ok": true,
+      "added_modules": [
+        {
+          "module_file": "TernaryLodeSheetTaxAndTwoRegionBetchovObstruction.lean",
+          "sha256": "a8ac50bc535104b075c7a11f4af0b6bd66427f688d51cd185cc82206ca3fa995",
+          "sha256_16": "a8ac50bc535104b0",
+          "syllabus": {
+            "module_file": "TernaryLodeSheetTaxAndTwoRegionBetchovObstruction.lean",
+            "sha256": "a8ac50bc535104b075c7a11f4af0b6bd66427f688d51cd185cc82206ca3fa995",
+            "decl_count": 14,
+            "betti_1": 6,
+            "max_tier": 0,
+            "tier_label": "TIER_0_WINNING",
+            "bestiary": "FAX_EXACT",
+            "total_sorry": 0,
+            "total_axioms": 0,
+            "total_classical_flags": 0,
+            "total_affine_residual": 0,
+            "cyclic_sccs_count": 0
+          }
+        }
+      ]
+    },
+    {
+      "step": 46,
+      "manifest": "step46_manifest.json",
+      "audited_theorem_count": 10,
+      "warning_count": 0,
+      "sorry_hits_count": 0,
+      "bad_axioms_count": 0,
+      "all_ok": true,
+      "added_modules": [
+        {
+          "module_file": "DiscretelySelfSimilarPeriodicIsometryAndOriginSheetAudit.lean",
+          "sha256": "ee76f9c9866b6f23a6e482baa598bfbf52297f075130074e847e24766cb40482",
+          "sha256_16": "ee76f9c9866b6f23",
+          "syllabus": {
+            "module_file": "DiscretelySelfSimilarPeriodicIsometryAndOriginSheetAudit.lean",
+            "sha256": "ee76f9c9866b6f23a6e482baa598bfbf52297f075130074e847e24766cb40482",
+            "decl_count": 17,
+            "betti_1": 7,
+            "max_tier": 0,
+            "tier_label": "TIER_0_WINNING",
+            "bestiary": "FAX_EXACT",
+            "total_sorry": 0,
+            "total_axioms": 0,
+            "total_classical_flags": 0,
+            "total_affine_residual": 0,
+            "cyclic_sccs_count": 0
+          }
+        }
+      ]
+    },
+    {
+      "step": 47,
+      "manifest": "step47_manifest.json",
+      "audited_theorem_count": 10,
+      "warning_count": 0,
+      "sorry_hits_count": 0,
+      "bad_axioms_count": 0,
+      "all_ok": true,
+      "added_modules": [
+        {
+          "module_file": "AzimuthalPalinstrophyWallAndCriticalThresholdScaling.lean",
+          "sha256": "047bb9d943368ff7daea2281d00b366513c1240ba04b8a2ae425b1ed4a621970",
+          "sha256_16": "047bb9d943368ff7",
+          "syllabus": {
+            "module_file": "AzimuthalPalinstrophyWallAndCriticalThresholdScaling.lean",
+            "sha256": "047bb9d943368ff7daea2281d00b366513c1240ba04b8a2ae425b1ed4a621970",
+            "decl_count": 16,
+            "betti_1": 11,
+            "max_tier": 0,
+            "tier_label": "TIER_0_WINNING",
+            "bestiary": "FAX_EXACT",
+            "total_sorry": 0,
+            "total_axioms": 0,
+            "total_classical_flags": 0,
+            "total_affine_residual": 0,
+            "cyclic_sccs_count": 0
+          }
+        }
+      ]
+    }
+  ],
+  "lean_modules": {
+    "AxisymmetricSwirlTornadoAndLiouvilleObstruction.lean": {
+      "module_file": "AxisymmetricSwirlTornadoAndLiouvilleObstruction.lean",
+      "sha256": "ec2bdb6bd59334c9ebe020aa1e3d37ac55453fe9a6533719b54d28b40d53b49e",
+      "decl_count": 20,
+      "betti_1": 2,
+      "max_tier": 0,
+      "tier_label": "TIER_0_WINNING",
+      "bestiary": "FAX_EXACT",
+      "total_sorry": 0,
+      "total_axioms": 0,
+      "total_classical_flags": 0,
+      "total_affine_residual": 0,
+      "cyclic_sccs_count": 0
+    },
+    "AzimuthalPalinstrophyWallAndCriticalThresholdScaling.lean": {
+      "module_file": "AzimuthalPalinstrophyWallAndCriticalThresholdScaling.lean",
+      "sha256": "047bb9d943368ff7daea2281d00b366513c1240ba04b8a2ae425b1ed4a621970",
+      "decl_count": 16,
+      "betti_1": 11,
+      "max_tier": 0,
+      "tier_label": "TIER_0_WINNING",
+      "bestiary": "FAX_EXACT",
+      "total_sorry": 0,
+      "total_axioms": 0,
+      "total_classical_flags": 0,
+      "total_affine_residual": 0,
+      "cyclic_sccs_count": 0
+    },
+    "DeviatoricVonMisesTrescaLodeAndSaddleFeedbackObstruction.lean": {
+      "module_file": "DeviatoricVonMisesTrescaLodeAndSaddleFeedbackObstruction.lean",
+      "sha256": "0902a000dc072a9f8266e50c22f59e8f6122d3a96f73f69d2a352188daff8ddb",
+      "decl_count": 19,
+      "betti_1": 19,
+      "max_tier": 0,
+      "tier_label": "TIER_0_WINNING",
+      "bestiary": "FAX_EXACT",
+      "total_sorry": 0,
+      "total_axioms": 0,
+      "total_classical_flags": 0,
+      "total_affine_residual": 0,
+      "cyclic_sccs_count": 0
+    },
+    "DiscretelySelfSimilarPeriodicIsometryAndOriginSheetAudit.lean": {
+      "module_file": "DiscretelySelfSimilarPeriodicIsometryAndOriginSheetAudit.lean",
+      "sha256": "ee76f9c9866b6f23a6e482baa598bfbf52297f075130074e847e24766cb40482",
+      "decl_count": 17,
+      "betti_1": 7,
+      "max_tier": 0,
+      "tier_label": "TIER_0_WINNING",
+      "bestiary": "FAX_EXACT",
+      "total_sorry": 0,
+      "total_axioms": 0,
+      "total_classical_flags": 0,
+      "total_affine_residual": 0,
+      "cyclic_sccs_count": 0
+    },
+    "FourierBasisTorus3.lean": {
+      "module_file": "FourierBasisTorus3.lean",
+      "sha256": "7ad381def21ec3307306e17cfcbb1d3a0646cb7f66ad4b875977ff630c4a3e14",
+      "decl_count": 18,
+      "betti_1": 16,
+      "max_tier": 1,
+      "tier_label": "TIER_1_PARSIMONY_AFFINE",
+      "bestiary": "AFFINE_RESIDUAL",
+      "total_sorry": 0,
+      "total_axioms": 0,
+      "total_classical_flags": 0,
+      "total_affine_residual": 2,
+      "cyclic_sccs_count": 0
+    },
+    "FourierTorusL2.lean": {
+      "module_file": "FourierTorusL2.lean",
+      "sha256": "46a5a33c843ce89e5f70edf43ea812180c5552284bd388ebb2793e476a1be224",
+      "decl_count": 8,
+      "betti_1": 0,
+      "max_tier": 0,
+      "tier_label": "TIER_0_WINNING",
+      "bestiary": "FAX_EXACT",
+      "total_sorry": 0,
+      "total_axioms": 0,
+      "total_classical_flags": 0,
+      "total_affine_residual": 0,
+      "cyclic_sccs_count": 0
+    },
+    "GalerkinEnstrophyAndSobolevEmbedding.lean": {
+      "module_file": "GalerkinEnstrophyAndSobolevEmbedding.lean",
+      "sha256": "e39239b610af2967cb8c4ddcbba85e4d679c607d2689b12eaa22b92cc6f9d040",
+      "decl_count": 36,
+      "betti_1": 37,
+      "max_tier": 0,
+      "tier_label": "TIER_0_WINNING",
+      "bestiary": "FAX_EXACT",
+      "total_sorry": 0,
+      "total_axioms": 0,
+      "total_classical_flags": 0,
+      "total_affine_residual": 0,
+      "cyclic_sccs_count": 0
+    },
+    "InfiniteRieszSobolevBiotSavart.lean": {
+      "module_file": "InfiniteRieszSobolevBiotSavart.lean",
+      "sha256": "3aae8a8e04a774ef7a5b826ee80b8fcb7a92ef900d48dd7ca57d6c10c0ba2610",
+      "decl_count": 30,
+      "betti_1": 42,
+      "max_tier": 1,
+      "tier_label": "TIER_1_PARSIMONY_AFFINE",
+      "bestiary": "AFFINE_RESIDUAL",
+      "total_sorry": 0,
+      "total_axioms": 0,
+      "total_classical_flags": 0,
+      "total_affine_residual": 2,
+      "cyclic_sccs_count": 0
+    },
+    "KelvinCirculationHydraAndMultisetOrdinalObstruction.lean": {
+      "module_file": "KelvinCirculationHydraAndMultisetOrdinalObstruction.lean",
+      "sha256": "249c8a054d750aad67c5081b76a48b361c85e355539a0ad811167bdb6ea4e859",
+      "decl_count": 15,
+      "betti_1": 5,
+      "max_tier": 0,
+      "tier_label": "TIER_0_WINNING",
+      "bestiary": "FAX_EXACT",
+      "total_sorry": 0,
+      "total_axioms": 0,
+      "total_classical_flags": 0,
+      "total_affine_residual": 0,
+      "cyclic_sccs_count": 0
+    },
+    "KirchhoffK4WheatstoneBridgeAndProcrustesHolonomyObstruction.lean": {
+      "module_file": "KirchhoffK4WheatstoneBridgeAndProcrustesHolonomyObstruction.lean",
+      "sha256": "ca51c97e36b5420b4e9c1ee68c22adc716729122c971eaef62c6eeaf59bd095e",
+      "decl_count": 35,
+      "betti_1": 46,
+      "max_tier": 0,
+      "tier_label": "TIER_0_WINNING",
+      "bestiary": "FAX_EXACT",
+      "total_sorry": 0,
+      "total_axioms": 0,
+      "total_classical_flags": 0,
+      "total_affine_residual": 0,
+      "cyclic_sccs_count": 0
+    },
+    "LargeCriticalDataAnd3DStabilityAround25D.lean": {
+      "module_file": "LargeCriticalDataAnd3DStabilityAround25D.lean",
+      "sha256": "201d784f02d9e42be3db1a489e7df06d7eec53cb80db2505b2874737b08cd1b8",
+      "decl_count": 60,
+      "betti_1": 103,
+      "max_tier": 0,
+      "tier_label": "TIER_0_WINNING",
+      "bestiary": "FAX_EXACT",
+      "total_sorry": 0,
+      "total_axioms": 0,
+      "total_classical_flags": 0,
+      "total_affine_residual": 0,
+      "cyclic_sccs_count": 0
+    },
+    "LargeDataLocalRegularityAndBlowupCriteria.lean": {
+      "module_file": "LargeDataLocalRegularityAndBlowupCriteria.lean",
+      "sha256": "b45c115ed369e95a6da930894a7800ac8398416f7e6e02b6a05f0202c20049d3",
+      "decl_count": 49,
+      "betti_1": 35,
+      "max_tier": 1,
+      "tier_label": "TIER_1_PARSIMONY_AFFINE",
+      "bestiary": "AFFINE_RESIDUAL",
+      "total_sorry": 0,
+      "total_axioms": 0,
+      "total_classical_flags": 0,
+      "total_affine_residual": 8,
+      "cyclic_sccs_count": 0
+    },
+    "LeiLinCriticalSpaceAndContinuumPressurePoisson.lean": {
+      "module_file": "LeiLinCriticalSpaceAndContinuumPressurePoisson.lean",
+      "sha256": "6bbc30538bda4668ed2aaf56bfe034fd498b2441c4df6a5f96463ca05290a2d8",
+      "decl_count": 40,
+      "betti_1": 76,
+      "max_tier": 0,
+      "tier_label": "TIER_0_WINNING",
+      "bestiary": "FAX_EXACT",
+      "total_sorry": 0,
+      "total_axioms": 0,
+      "total_classical_flags": 0,
+      "total_affine_residual": 0,
+      "cyclic_sccs_count": 0
+    },
+    "PhaseDispersionSplittingAndHilbertCoherenceObstruction.lean": {
+      "module_file": "PhaseDispersionSplittingAndHilbertCoherenceObstruction.lean",
+      "sha256": "5759ce4779d1ea32bdf777469d5ebd435dadcdad39ae77c4d70796dc4bb84bc8",
+      "decl_count": 15,
+      "betti_1": 15,
+      "max_tier": 1,
+      "tier_label": "TIER_1_PARSIMONY_AFFINE",
+      "bestiary": "AFFINE_RESIDUAL",
+      "total_sorry": 0,
+      "total_axioms": 0,
+      "total_classical_flags": 0,
+      "total_affine_residual": 1,
+      "cyclic_sccs_count": 0
+    },
+    "PhysicalSpaceTorus3AndBetchovIntegral.lean": {
+      "module_file": "PhysicalSpaceTorus3AndBetchovIntegral.lean",
+      "sha256": "aabc65a3751ffbf56571feed9ca75ed911b518f58e78df6e4523081125cc012e",
+      "decl_count": 33,
+      "betti_1": 30,
+      "max_tier": 1,
+      "tier_label": "TIER_1_PARSIMONY_AFFINE",
+      "bestiary": "AFFINE_RESIDUAL",
+      "total_sorry": 0,
+      "total_axioms": 0,
+      "total_classical_flags": 0,
+      "total_affine_residual": 4,
+      "cyclic_sccs_count": 0
+    },
+    "PythagoreanPalinstrophyAndDirectionalCoherence.lean": {
+      "module_file": "PythagoreanPalinstrophyAndDirectionalCoherence.lean",
+      "sha256": "5752f9602c9ba9a980509dfdb8e7877933abe6d96a1a9713124d0cadb5c2f919",
+      "decl_count": 41,
+      "betti_1": 55,
+      "max_tier": 1,
+      "tier_label": "TIER_1_PARSIMONY_AFFINE",
+      "bestiary": "AFFINE_RESIDUAL",
+      "total_sorry": 0,
+      "total_axioms": 0,
+      "total_classical_flags": 0,
+      "total_affine_residual": 1,
+      "cyclic_sccs_count": 0
+    },
+    "RealTensorIdentities.lean": {
+      "module_file": "RealTensorIdentities.lean",
+      "sha256": "9b8e87408f2ce51653b596b21f9a4abcd704778d87c10c4a974ecff3952c91d4",
+      "decl_count": 9,
+      "betti_1": 0,
+      "max_tier": 0,
+      "tier_label": "TIER_0_WINNING",
+      "bestiary": "FAX_EXACT",
+      "total_sorry": 0,
+      "total_axioms": 0,
+      "total_classical_flags": 0,
+      "total_affine_residual": 0,
+      "cyclic_sccs_count": 0
+    },
+    "ReconnectionTwistBrakeAndIterativeCascadeObstruction.lean": {
+      "module_file": "ReconnectionTwistBrakeAndIterativeCascadeObstruction.lean",
+      "sha256": "3c9681237e02883bf58d124ad4fadf32a4a1d3d5b2b9a2e9d45502f4e81b3a22",
+      "decl_count": 18,
+      "betti_1": 8,
+      "max_tier": 0,
+      "tier_label": "TIER_0_WINNING",
+      "bestiary": "FAX_EXACT",
+      "total_sorry": 0,
+      "total_axioms": 0,
+      "total_classical_flags": 0,
+      "total_affine_residual": 0,
+      "cyclic_sccs_count": 0
+    },
+    "ScaleInvariantCriticalRegularityAndMiddleWindow.lean": {
+      "module_file": "ScaleInvariantCriticalRegularityAndMiddleWindow.lean",
+      "sha256": "db8046f3aaad6473da857e7543b3a976dbbf7dcc4d3ad0f5870bb1a8b7c32d52",
+      "decl_count": 26,
+      "betti_1": 51,
+      "max_tier": 0,
+      "tier_label": "TIER_0_WINNING",
+      "bestiary": "FAX_EXACT",
+      "total_sorry": 0,
+      "total_axioms": 0,
+      "total_classical_flags": 0,
+      "total_affine_residual": 0,
+      "cyclic_sccs_count": 0
+    },
+    "TernaryLodeSheetTaxAndTwoRegionBetchovObstruction.lean": {
+      "module_file": "TernaryLodeSheetTaxAndTwoRegionBetchovObstruction.lean",
+      "sha256": "a8ac50bc535104b075c7a11f4af0b6bd66427f688d51cd185cc82206ca3fa995",
+      "decl_count": 14,
+      "betti_1": 6,
+      "max_tier": 0,
+      "tier_label": "TIER_0_WINNING",
+      "bestiary": "FAX_EXACT",
+      "total_sorry": 0,
+      "total_axioms": 0,
+      "total_classical_flags": 0,
+      "total_affine_residual": 0,
+      "cyclic_sccs_count": 0
+    },
+    "TimeDependentNavierStokesAndEnergy.lean": {
+      "module_file": "TimeDependentNavierStokesAndEnergy.lean",
+      "sha256": "cf9e638fdd66b01b0e20e87dd3136bd4489d0b424cfff68a9fdcbe1297a82650",
+      "decl_count": 23,
+      "betti_1": 19,
+      "max_tier": 1,
+      "tier_label": "TIER_1_PARSIMONY_AFFINE",
+      "bestiary": "AFFINE_RESIDUAL",
+      "total_sorry": 0,
+      "total_axioms": 0,
+      "total_classical_flags": 0,
+      "total_affine_residual": 2,
+      "cyclic_sccs_count": 0
+    },
+    "Torus3D.lean": {
+      "module_file": "Torus3D.lean",
+      "sha256": "c7d808ed6d7d86615128ed75a07124f70b95da7086969846556bee20da8bb375",
+      "decl_count": 24,
+      "betti_1": 17,
+      "max_tier": 2,
+      "tier_label": "TIER_2_UNIFORMITY",
+      "bestiary": "NON_UNIFORM",
+      "total_sorry": 0,
+      "total_axioms": 0,
+      "total_classical_flags": 3,
+      "total_affine_residual": 0,
+      "cyclic_sccs_count": 0
+    },
+    "VorticityMagnitudeDirectionAndPeakHammer.lean": {
+      "module_file": "VorticityMagnitudeDirectionAndPeakHammer.lean",
+      "sha256": "15f7dfc725db92bb39a89a247be54680cb2e4bd9b6ff61cf6b7642789cf4b6a6",
+      "decl_count": 40,
+      "betti_1": 78,
+      "max_tier": 1,
+      "tier_label": "TIER_1_PARSIMONY_AFFINE",
+      "bestiary": "AFFINE_RESIDUAL",
+      "total_sorry": 0,
+      "total_axioms": 0,
+      "total_classical_flags": 0,
+      "total_affine_residual": 6,
+      "cyclic_sccs_count": 0
+    },
+    "WellQuasiOrderMinorRecurrenceAndAntiMutationObstruction.lean": {
+      "module_file": "WellQuasiOrderMinorRecurrenceAndAntiMutationObstruction.lean",
+      "sha256": "ac0f8048b00fe362bd5c0b60494a9cb050143c2d6b3c1a51ce725a824e4c6960",
+      "decl_count": 17,
+      "betti_1": 5,
+      "max_tier": 0,
+      "tier_label": "TIER_0_WINNING",
+      "bestiary": "FAX_EXACT",
+      "total_sorry": 0,
+      "total_axioms": 0,
+      "total_classical_flags": 0,
+      "total_affine_residual": 0,
+      "cyclic_sccs_count": 0
+    }
+  },
+  "experiments": [
+    {
+      "experiment": 1,
+      "manifest": "lab_manifest.json",
+      "title": "3D Navier-Stokes Adversarial Blow-Up & Tao-Barrier Lab",
+      "script": "solver_3d.py (+ run_autopsy.py, test_invariants.py)",
+      "script_sha256": "8474479ac9aa7a832e715c85c701651baf8bea8676a079719673e7cf3c55390f",
+      "script_sha256_16": "8474479ac9aa7a83",
+      "status_ok": true,
+      "notes": {
+        "tracked_files": [
+          "adversarial_optimizer.py",
+          "autopsy_report.json",
+          "initial_conditions.py",
+          "run_autopsy.py",
+          "solver_3d.py",
+          "test_invariants.py"
+        ]
+      }
+    },
+    {
+      "experiment": 2,
+      "manifest": "experiment2_manifest.json",
+      "title": "experiment2_qcrit_and_peak_hammer",
+      "script": "experiment2_qcrit_and_peak_hammer.py",
+      "script_sha256": "d8bf0bd4b8ed20cfb5a6976d1625aa3cbdc3a3c310cabbe2ad3e4f8f83a5b8b4",
+      "script_sha256_16": "d8bf0bd4b8ed20cf",
+      "status_ok": true,
+      "notes": {
+        "scaling_slopes_vs_M": {
+          "Q_crit": -2.031860760617824,
+          "I_dir": -2.3873095370914976,
+          "I_mix": -2.369449704596739
+        }
+      }
+    },
+    {
+      "experiment": 3,
+      "manifest": "experiment3_manifest.json",
+      "title": 3,
+      "script": "experiment3_gclm_bifurcation_lab.py",
+      "script_sha256": "9a1b117694aaa004575ed60724e6bb405d6e38dfdf51a4b820a15befaceb1f20",
+      "script_sha256_16": "9a1b117694aaa004",
+      "status_ok": true,
+      "notes": {
+        "attestation": "probabilistic_structural"
+      }
+    },
+    {
+      "experiment": 4,
+      "manifest": "experiment4_manifest.json",
+      "title": 4,
+      "script": "experiment4_axisym_3d_euler_ns_lab.py",
+      "script_sha256": "e53fbb02608ed76f8e9997eff275e186c740eabf93d373e8831b6c58d32e428f",
+      "script_sha256_16": "e53fbb02608ed76f",
+      "status_ok": true,
+      "notes": {
+        "attestation": "probabilistic_structural"
+      }
+    },
+    {
+      "experiment": 5,
+      "manifest": "experiment5_manifest.json",
+      "title": 5,
+      "script": "experiment5_axis_tornado_hammer_lab.py",
+      "script_sha256": "0e5e65912fca4b0cec11a7aeb079e7471230df4053fc4cf1145c108cd2b74562",
+      "script_sha256_16": "0e5e65912fca4b0c",
+      "status_ok": true,
+      "notes": {
+        "attestation": "probabilistic_structural"
+      }
+    },
+    {
+      "experiment": 6,
+      "manifest": "experiment6_manifest.json",
+      "title": "experiment6_self_similar_hopf_lab.py",
+      "script": "experiment6_self_similar_hopf_lab.py",
+      "script_sha256": "a73033dee72629c8320a5ea0aa9e884b5941cca9a1c86e6eec2011782b8b3a1e",
+      "script_sha256_16": "a73033dee72629c8",
+      "status_ok": true,
+      "notes": {
+        "elapsed_sec": 221.2,
+        "report_json": "experiment6_report.json",
+        "report_json_sha256_16": "eeb77aad10ba367a"
+      }
+    },
+    {
+      "experiment": 7,
+      "manifest": "experiment7_manifest.json",
+      "title": "experiment7_supercritical_hopf_hunt_lab.py",
+      "script": "experiment7_supercritical_hopf_hunt_lab.py",
+      "script_sha256": "31b4c0630372418afac7bee041bce9dcdea2147012f6e8344057d289b0d26050",
+      "script_sha256_16": "31b4c0630372418a",
+      "status_ok": true,
+      "notes": {
+        "elapsed_sec": 162.66,
+        "report_json": "experiment7_report.json",
+        "report_json_sha256_16": "14b4f6e4b159f809"
+      }
+    },
+    {
+      "experiment": 8,
+      "manifest": "experiment8_manifest.json",
+      "title": "experiment8_dss_limit_cycle_lab.py",
+      "script": "experiment8_dss_limit_cycle_lab.py",
+      "script_sha256": "6b0bdee13c8b9556be706391bf2341abdd9a1b37f141ab8a0f91aaf827ddb994",
+      "script_sha256_16": "6b0bdee13c8b9556",
+      "status_ok": true,
+      "notes": {
+        "elapsed_sec": 113.2,
+        "report_json": "experiment8_report.json",
+        "report_json_sha256_16": "77826d46412fb60b"
+      }
+    },
+    {
+      "experiment": 9,
+      "manifest": "experiment9_manifest.json",
+      "title": "experiment9_3d_route2_reconnection_lab.py",
+      "script": "experiment9_3d_route2_reconnection_lab.py",
+      "script_sha256": "4be2442e354d411ed718a6ecac6cee3e7da584a2248558cbc4701cb26041e341",
+      "script_sha256_16": "4be2442e354d411e",
+      "status_ok": true,
+      "notes": {
+        "elapsed_sec": 694.08,
+        "report_json": "experiment9_report.json",
+        "report_json_sha256_16": "4c9d02fcbc34ecd4"
+      }
+    },
+    {
+      "experiment": 10,
+      "manifest": "experiment10_manifest.json",
+      "title": "experiment10_antiparallel_reconnection_lab.py",
+      "script": "experiment10_antiparallel_reconnection_lab.py",
+      "script_sha256": "4268efe72cfb5729d93c06cf14536073ad0df661da04699ee1ae65cbd5213eed",
+      "script_sha256_16": "4268efe72cfb5729",
+      "status_ok": true,
+      "notes": {
+        "elapsed_sec": 513.4,
+        "report_json": "experiment10_report.json",
+        "report_json_sha256_16": "8be9657e1a7b418e"
+      }
+    },
+    {
+      "experiment": 11,
+      "manifest": "experiment11_manifest.json",
+      "title": 11,
+      "script": "experiment11_eta_lambda_handoff_lab.py",
+      "script_sha256": "1096c740b8c5640d03bfcc77efd88272bf4d76c1b1d04ef33034c8b77f3418d8",
+      "script_sha256_16": "1096c740b8c5640d",
+      "status_ok": true,
+      "notes": {
+        "attestation": "probabilistic_structural",
+        "max_leray_hopf_rel_err": 1.3613481867675417e-05,
+        "winner_scenario": "axisym_m0_swirl",
+        "global_max_eta_over_lam_across_all_runs": 0.9500315282944798,
+        "step39_loophole_breached_anywhere": false
+      }
+    },
+    {
+      "experiment": 12,
+      "manifest": "experiment12_manifest.json",
+      "title": 12,
+      "script": "experiment12_stretch_twist_fold_hydra_lab.py",
+      "script_sha256": "8c2ef1bc3ac0ae50d4c0558ac228d98f069907ac9601aa3ff343f23d1c806499",
+      "script_sha256_16": "8c2ef1bc3ac0ae50",
+      "status_ok": true,
+      "notes": {
+        "attestation": "probabilistic_structural",
+        "max_leray_hopf_rel_err": 8.521648916085509e-06,
+        "winner_scenario": "kerr_antiparallel_control",
+        "global_max_eta_over_lam_across_all_runs": 1.0623268287233132,
+        "step40_threshold_breached_anywhere": true
+      }
+    },
+    {
+      "experiment": 13,
+      "manifest": "experiment13_manifest.json",
+      "title": 13,
+      "script": "experiment13_trefoil_cobordism_viz.py",
+      "script_sha256": "8a4aaa5f1eca5ab34a5c32945f21702503c025dcfc295f701fb90161232459db",
+      "script_sha256_16": "8a4aaa5f1eca5ab3",
+      "status_ok": true,
+      "notes": {
+        "attestation": "probabilistic_structural",
+        "leray_hopf_rel_err": 5.4129595211036486e-06
+      }
+    },
+    {
+      "experiment": 14,
+      "manifest": "experiment14_manifest.json",
+      "title": 14,
+      "script": "experiment14_subcubic_minor_procrustes_holonomy_lab.py",
+      "script_sha256": "f6c8afa9998cd7e9ae3441393082551ffbd4692940c823fa3bcefc42d90f2be8",
+      "script_sha256_16": "f6c8afa9998cd7e9",
+      "status_ok": true,
+      "notes": {
+        "attestation": "probabilistic_structural",
+        "bsar_rats_sha256": "4f8a881b2bb999839987b382c16c9cb0ccf251bec270279de37cf5554ffdebf0",
+        "max_leray_hopf_rel_err": 5.4501450438393255e-06
+      }
+    },
+    {
+      "experiment": 15,
+      "manifest": "experiment15_manifest.json",
+      "title": 15,
+      "script": "experiment15_unbalanced_k4_tetrahedron_lab.py",
+      "script_sha256": "c3ee10b2854a23682fdf53c6564ba779a8f9497621ccd69de42a8555190346d4",
+      "script_sha256_16": "c3ee10b2854a2368",
+      "status_ok": true,
+      "notes": {
+        "attestation": "probabilistic_structural",
+        "bsar_rats_sha256": "7f568f051e113297a7130a53c0de22b5e0c66fea2fb53b43ade90e663b3033bc",
+        "max_leray_hopf_rel_err": 1.530744262444907e-06
+      }
+    },
+    {
+      "experiment": 16,
+      "manifest": "experiment16_manifest.json",
+      "title": 16,
+      "script": "experiment16_lode_trit_alignment_cybernetic_lab.py",
+      "script_sha256": "a144f31a4e56503ed373041d762f1d49c63c0081d98c5ce868b2f359b2886ea8",
+      "script_sha256_16": "a144f31a4e56503e",
+      "status_ok": true,
+      "notes": {
+        "attestation": "probabilistic_structural",
+        "bsar_rats_sha256": "6347b30d977765d5e81d4a740568bfb7078dbd50e958bc224b9304f6c70fa86c",
+        "max_leray_hopf_rel_err": 5.4501450438393255e-06
+      }
+    },
+    {
+      "experiment": 17,
+      "manifest": "experiment17_manifest.json",
+      "title": 17,
+      "script": "experiment17_alpoge_buckmaster_19arm_origin_sheet_lab.py",
+      "script_sha256": "2da7d2ef4951158ec2f9eb0c17a4922a71c072dce85cf99ea8100183b54b973d",
+      "script_sha256_16": "2da7d2ef4951158e",
+      "status_ok": true,
+      "notes": {
+        "attestation": "probabilistic_structural",
+        "bsar_rats_sha256": "fce290751ac684e06a84d00b6a40251164eed85f1bec1a2d7cecb128e82d14b3",
+        "max_leray_hopf_rel_err": 0.0003288680558004772,
+        "max_rstar_sym_err": 1.429217451502405e-14
+      }
+    },
+    {
+      "experiment": 18,
+      "manifest": "experiment18_manifest.json",
+      "title": 18,
+      "script": "experiment18_m19_critical_threshold_log_spiral_lab.py",
+      "script_sha256": "aa37db43b9f67331251cc05da00b4c21128e739086e78dc2d4361b301bde4e9b",
+      "script_sha256_16": "aa37db43b9f67331",
+      "status_ok": true,
+      "notes": {
+        "attestation": "probabilistic_structural",
+        "bsar_rats_sha256": "773dbf1d866298c4de1552d69088164b4538ae8fb099eb1522582233b8364179",
+        "max_leray_hopf_rel_err": 1.2305546464462497e-06,
+        "max_rstar_sym_err": 1.6826860574994329e-15,
+        "max_betchov_rel_err": 1.9833728213422464e-15,
+        "nu_crit_19": 0.00011888691725029014
+      }
+    }
+  ]
+}

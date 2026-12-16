@@ -1,0 +1,19 @@
+module
+
+public import NavierStokesContinuum
+
+/-!
+# Step 35 Axiom Audit (`NavierStokesContinuum.AxiomAudit35`)
+Verifies zero `sorryAx` and zero custom axioms across all 10 `step35_*` theorems.
+-/
+
+#print axioms NavierStokesContinuum.step35_agmon_wiener_3d_sharp_bound
+#print axioms NavierStokesContinuum.step35_bilinear_enstrophy_stretching_wiener_bound
+#print axioms NavierStokesContinuum.step35_galerkin_advection_bilinear_skew_and_25D_invariance
+#print axioms NavierStokesContinuum.step35_25D_exact_horizontal_enstrophy_conservation_identity
+#print axioms NavierStokesContinuum.step35_25D_vertical_component_global_H1_L2H2
+#print axioms NavierStokesContinuum.step35_25D_arbitrarily_large_data_full_global_regularity_and_stability_budget
+#print axioms NavierStokesContinuum.step35_3D_perturbation_enstrophy_differential_inequality
+#print axioms NavierStokesContinuum.step35_3D_perturbation_global_stability_around_large_25D
+#print axioms NavierStokesContinuum.step35_3D_perturbation_exponential_decay_and_L2_convergence
+#print axioms NavierStokesContinuum.step35_genuinely_3D_large_critical_norm_witness_global_regularity

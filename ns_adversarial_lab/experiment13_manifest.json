@@ -1,0 +1,29 @@
+{
+  "experiment": 13,
+  "attestation": "probabilistic_structural",
+  "all_ok": true,
+  "leray_hopf_rel_err": 5.4129595211036486e-06,
+  "pds_gamma_fit": 0.3815630822083256,
+  "pds_loglog_r2": 0.9564992048971372,
+  "H_final_ratio": 0.6330401675130519,
+  "branches_0": 1,
+  "branches_final": 19,
+  "files": {
+    "script": {
+      "path": "C:\\Users\\Vivian\\Desktop\\DreamLLM\\bsa-r\\ns_adversarial_lab\\experiment13_trefoil_cobordism_viz.py",
+      "sha256": "8a4aaa5f1eca5ab34a5c32945f21702503c025dcfc295f701fb90161232459db"
+    },
+    "report": {
+      "path": "C:\\Users\\Vivian\\Desktop\\DreamLLM\\bsa-r\\ns_adversarial_lab\\experiment13_report.json",
+      "sha256": "b96b6a77a90785fcf40f18ad59c893dad84aedf37aa00bcf7e44b5e659bc71a8"
+    },
+    "png": {
+      "path": "C:\\Users\\Vivian\\Desktop\\DreamLLM\\bsa-r\\ns_adversarial_lab\\experiment13_trefoil_cobordism_viz.png",
+      "sha256": "920eaf2f622b7fb5fee6c274285ebabf23ba970bfcd5156483f4835a119b0bcc"
+    },
+    "artifact_png": {
+      "path": "C:\\Users\\Vivian\\.gemini\\antigravity\\brain\\e8ead93c-8128-4b1a-ae70-fa039e6dbda0\\experiment13_trefoil_cobordism_viz.png",
+      "sha256": "920eaf2f622b7fb5fee6c274285ebabf23ba970bfcd5156483f4835a119b0bcc"
+    }
+  }
+}

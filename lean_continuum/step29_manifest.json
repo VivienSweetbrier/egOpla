@@ -1,0 +1,96 @@
+{
+  "step": 29,
+  "package": "NavierStokesContinuum",
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "mathlib_rev": "v4.35.0",
+  "external_forcing_f_identically_zero": true,
+  "build_rc": 0,
+  "audit_rc": 0,
+  "warning_count": 0,
+  "sorry_hits": 0,
+  "audited_theorem_count": 13,
+  "bad_axioms": {},
+  "theorems": {
+    "NavierStokesContinuum.step29_lerayProjMode_fix_div_free": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NavierStokesContinuum.step29_lerayProjMode_hermitian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NavierStokesContinuum.step29_galerkin_advection_skew_symmetry": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NavierStokesContinuum.step29_projected_advection_energy_cancellation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NavierStokesContinuum.step29_galerkin_ns_exact_energy_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NavierStokesContinuum.step29_galerkin_ns_energy_deriv_strain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NavierStokesContinuum.step29_leray_hopf_energy_equality_and_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NavierStokesContinuum.step29_gronwall_antideriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NavierStokesContinuum.step29_poincare_exponential_energy_decay": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NavierStokesContinuum.step29_smooth_gronwall_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NavierStokesContinuum.step29_neustupa_penel_miller_global_enstrophy_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NavierStokesContinuum.step29_small_data_global_enstrophy_trapping_and_decay": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NavierStokesContinuum.step29_blowup_requires_unbounded_stretching": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lakefile.toml": "bfab99a76ecc5a82c9396438d6ab0163ec96f1369c1de28882d7076faf47c2ee",
+    "lake-manifest.json": "60e201ce336b515c052cf51a9236aed9d25f1af2b66d20714f5c14ca5c81e9eb",
+    "NavierStokesContinuum.lean": "92c07840709c73f502239ec59cce37a70d068f9130ce7eeb246a46d661c8db9a",
+    "NavierStokesContinuum/Torus3D.lean": "c7d808ed6d7d86615128ed75a07124f70b95da7086969846556bee20da8bb375",
+    "NavierStokesContinuum/RealTensorIdentities.lean": "9b8e87408f2ce51653b596b21f9a4abcd704778d87c10c4a974ecff3952c91d4",
+    "NavierStokesContinuum/FourierTorusL2.lean": "46a5a33c843ce89e5f70edf43ea812180c5552284bd388ebb2793e476a1be224",
+    "NavierStokesContinuum/FourierBasisTorus3.lean": "7ad381def21ec3307306e17cfcbb1d3a0646cb7f66ad4b875977ff630c4a3e14",
+    "NavierStokesContinuum/InfiniteRieszSobolevBiotSavart.lean": "3aae8a8e04a774ef7a5b826ee80b8fcb7a92ef900d48dd7ca57d6c10c0ba2610",
+    "NavierStokesContinuum/TimeDependentNavierStokesAndEnergy.lean": "cf9e638fdd66b01b0e20e87dd3136bd4489d0b424cfff68a9fdcbe1297a82650",
+    "NavierStokesContinuum/AxiomAudit.lean": "a9b91bca4b26445e0dce2160a4343d03c884662a96505672caa471bc54ce5787",
+    "NavierStokesContinuum/AxiomAudit28.lean": "11f5bc550c3115faae6f39c71a3bd73ba7e6793afae8d680828c70d5cd87f14a",
+    "NavierStokesContinuum/AxiomAudit29.lean": "03b01802681a6b3d88e7981169c6daac5432486bbacfde283ccd694b1e2b155b"
+  },
+  "all_ok": true
+}

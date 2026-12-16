@@ -1,0 +1,30 @@
+{
+  "experiment": 18,
+  "attestation": "probabilistic_structural",
+  "all_ok": true,
+  "nu_crit_19": 0.00011888691725029014,
+  "max_leray_hopf_rel_err": 1.2305546464462497e-06,
+  "max_rstar_sym_err": 1.6826860574994329e-15,
+  "max_betchov_rel_err": 1.9833728213422464e-15,
+  "bsar_rats_sha256": "773dbf1d866298c4de1552d69088164b4538ae8fb099eb1522582233b8364179",
+  "bsar_amplify_row_count": 11,
+  "bsar_contract_row_count": 16,
+  "files": {
+    "script": {
+      "path": "C:\\Users\\Vivian\\Desktop\\DreamLLM\\bsa-r\\ns_adversarial_lab\\experiment18_m19_critical_threshold_log_spiral_lab.py",
+      "sha256": "aa37db43b9f67331251cc05da00b4c21128e739086e78dc2d4361b301bde4e9b"
+    },
+    "report": {
+      "path": "C:\\Users\\Vivian\\Desktop\\DreamLLM\\bsa-r\\ns_adversarial_lab\\experiment18_report.json",
+      "sha256": "4071482779d2b00f35ce028456a1bc5f8b1c2223b27bd5f121a9c57baa830fe5"
+    },
+    "png": {
+      "path": "C:\\Users\\Vivian\\Desktop\\DreamLLM\\bsa-r\\ns_adversarial_lab\\experiment18_m19_critical_threshold_log_spiral.png",
+      "sha256": "3b11b6f6c5273e5a81fdfe8ac2d815a518b7bfc4e92e9fc27e8b247b5506fed0"
+    },
+    "artifact_png": {
+      "path": "C:\\Users\\Vivian\\.gemini\\antigravity\\brain\\e8ead93c-8128-4b1a-ae70-fa039e6dbda0\\experiment18_m19_critical_threshold_log_spiral.png",
+      "sha256": "3b11b6f6c5273e5a81fdfe8ac2d815a518b7bfc4e92e9fc27e8b247b5506fed0"
+    }
+  }
+}

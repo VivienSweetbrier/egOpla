@@ -1,0 +1,21 @@
+module
+
+public import NavierStokesContinuum
+
+/-!
+# Step 31 Axiom Audit (`NavierStokesContinuum.AxiomAudit31`)
+Verifies zero `sorryAx` and zero custom axioms across all 12 `step31_*` theorems.
+-/
+
+#print axioms NavierStokesContinuum.step31_weierstrass_continuous_and_sup_bound
+#print axioms NavierStokesContinuum.step31_H2_implies_physical_continuous_Linf
+#print axioms NavierStokesContinuum.step31_fourierChar3_hasDerivAt_coord
+#print axioms NavierStokesContinuum.step31_trigPoly_hasDerivAt_coord
+#print axioms NavierStokesContinuum.step31_real_field_phys_is_real
+#print axioms NavierStokesContinuum.step31_phys_periodic_divergence_and_ibp
+#print axioms NavierStokesContinuum.step31_phys_incompressible_and_sym_trace_free
+#print axioms NavierStokesContinuum.step31_phys_strain_vort_from_grad
+#print axioms NavierStokesContinuum.step31_phys_pointwise_betchov_cubic
+#print axioms NavierStokesContinuum.step31_phys_integral_det_grad_zero
+#print axioms NavierStokesContinuum.step31_phys_betchov_vortex_stretching_identity
+#print axioms NavierStokesContinuum.step31_phys_okubo_weiss_zero_mean

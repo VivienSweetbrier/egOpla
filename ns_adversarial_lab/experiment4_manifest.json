@@ -1,0 +1,9 @@
+{
+  "experiment": 4,
+  "attestation": "probabilistic_structural",
+  "sha256": {
+    "experiment4_axisym_3d_euler_ns_lab.py": "e53fbb02608ed76f8e9997eff275e186c740eabf93d373e8831b6c58d32e428f",
+    "experiment4_axisym_3d_euler_ns.png": "7b49d9953dd2671595b70395ffc8c2f43575f945f881e2823f476ec016ec7089",
+    "experiment4_report.json": "410b8716d8690defbd608a1bb1d13f711830f1d59b69152fd1ecb964e22990ce"
+  }
+}

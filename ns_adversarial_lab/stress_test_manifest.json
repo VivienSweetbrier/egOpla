@@ -1,0 +1,9 @@
+{
+  "experiment": "Experiment 1: Unforced OpenAI Stress Test & #2 <-> #1 Coupling",
+  "sha256": {
+    "solver_3d.py": "8474479ac9aa7a832e715c85c701651baf8bea8676a079719673e7cf3c55390f",
+    "adversarial_optimizer.py": "902526c334150c74e733fe317d0aca07c2176b90e4ba91500abffb260809df32",
+    "stress_test_openai_and_coupling.py": "882887f1542f39df82c151ad0bc81e096b90c9ac778457fb3840ac18e99ef96f",
+    "openai_coupling_report.json": "c7f2ea9905ebd665556600a38a1c95a30c373770b31f5fae989a0716af86b996"
+  }
+}

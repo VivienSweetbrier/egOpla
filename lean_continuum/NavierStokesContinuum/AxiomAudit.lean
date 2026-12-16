@@ -1,0 +1,34 @@
+module
+
+public import NavierStokesContinuum
+
+/-!
+# Step 27 Axiom Audit (`NavierStokesContinuum.AxiomAudit`)
+Verifies zero `sorryAx` and zero custom axioms across all 23 `step27_*` theorems.
+-/
+
+#print axioms NavierStokesContinuum.step27_torus3Haar_univ
+#print axioms NavierStokesContinuum.step27_normSq3R_nonneg
+#print axioms NavierStokesContinuum.step27_frobSq3R_nonneg
+#print axioms NavierStokesContinuum.step27_normSq3R_pos_of_ne_zero
+#print axioms NavierStokesContinuum.step27_fourierChar3_zero
+#print axioms NavierStokesContinuum.step27_fourierChar3_norm
+#print axioms NavierStokesContinuum.step27_fourierChar3_add
+#print axioms NavierStokesContinuum.step27_fourierChar3_star
+#print axioms NavierStokesContinuum.step27_fourierChar3_continuous
+
+#print axioms NavierStokesContinuum.step27_trace_cube_eq_three_det
+#print axioms NavierStokesContinuum.step27_evan_miller_eigenvalue_identity
+#print axioms NavierStokesContinuum.step27_riesz_symbol_sym_trace_free
+#print axioms NavierStokesContinuum.step27_riesz_symbol_frob_sq
+#print axioms NavierStokesContinuum.step27_riesz_symbol_det
+#print axioms NavierStokesContinuum.step27_riesz_symbol_two_to_one_asymmetry
+#print axioms NavierStokesContinuum.step27_axial_saddle_plancherel_decomposition
+#print axioms NavierStokesContinuum.step27_axial_saddle_plancherel_excess
+#print axioms NavierStokesContinuum.step27_real_fourier_triad_betchov_zero
+
+#print axioms NavierStokesContinuum.step27_integral_fourierChar3
+#print axioms NavierStokesContinuum.step27_fourierChar3_orthonormal_integral
+#print axioms NavierStokesContinuum.step27_parseval_finite_trig_poly
+#print axioms NavierStokesContinuum.step27_global_L2_riesz_plancherel_budget
+#print axioms NavierStokesContinuum.step27_global_L2_pressure_hessian_orthogonality

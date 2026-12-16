@@ -1,0 +1,19 @@
+module
+
+public import NavierStokesContinuum
+
+/-!
+# Step 34 Axiom Audit (`NavierStokesContinuum.AxiomAudit34`)
+Verifies zero `sorryAx` and zero custom axioms across all 10 `step34_*` theorems.
+-/
+
+#print axioms NavierStokesContinuum.step34_wiener_sq_le_chi_minus_one_mul_chi_one
+#print axioms NavierStokesContinuum.step34_galerkin_advection_chi_minus_one_bound
+#print axioms NavierStokesContinuum.step34_lei_lin_chi_minus_one_integral_inequality
+#print axioms NavierStokesContinuum.step34_lei_lin_critical_global_trapping_decay_and_H1_L2H2
+#print axioms NavierStokesContinuum.step34_supercritical_barrier_break_witness_in_lei_lin_basin
+#print axioms NavierStokesContinuum.step34_fourier_pressure_source_zero_mean_and_real
+#print axioms NavierStokesContinuum.step34_phys_pressure_poisson_and_advection_helmholtz
+#print axioms NavierStokesContinuum.step34_phys_calderon_zygmund_pressure_hessian_isometry
+#print axioms NavierStokesContinuum.step34_phys_pressure_poincare_and_orthogonality
+#print axioms NavierStokesContinuum.step34_phys_pressure_L2_hessian_galerkin_control

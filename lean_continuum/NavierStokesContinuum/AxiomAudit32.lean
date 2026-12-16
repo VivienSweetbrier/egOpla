@@ -1,0 +1,21 @@
+module
+
+public import NavierStokesContinuum
+
+/-!
+# Step 32 Axiom Audit (`NavierStokesContinuum.AxiomAudit32`)
+Verifies zero `sorryAx` and zero custom axioms across all 12 `step32_*` theorems.
+-/
+
+#print axioms NavierStokesContinuum.step32_galerkin_stretching_eq_phys_lap_adv
+#print axioms NavierStokesContinuum.step32_pointwise_neg_tr_A2AT_eq_betchov
+#print axioms NavierStokesContinuum.step32_galerkin_stretching_eq_phys_vortex_stretching_and_betchov
+#print axioms NavierStokesContinuum.step32_galerkin_enstrophy_exact_phys_betchov_ode
+#print axioms NavierStokesContinuum.step32_agmon_wiener_constant_one_bound
+#print axioms NavierStokesContinuum.step32_large_data_enstrophy_cubic_differential_inequality
+#print axioms NavierStokesContinuum.step32_leray_riccati_comparison_and_blowup_rate
+#print axioms NavierStokesContinuum.step32_uniform_large_data_local_H1_L2H2_regularity
+#print axioms NavierStokesContinuum.step32_phys_prodi_serrin_L2_Linf_regularity
+#print axioms NavierStokesContinuum.step32_phys_betchov_evan_miller_lambda2_regularity
+#print axioms NavierStokesContinuum.step32_phys_nonsheet_nonneg_detS_global_large_data_regularity
+#print axioms NavierStokesContinuum.step32_leray_large_data_eventual_global_regularity

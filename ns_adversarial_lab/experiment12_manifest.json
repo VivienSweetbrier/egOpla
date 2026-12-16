@@ -1,0 +1,27 @@
+{
+  "experiment": 12,
+  "attestation": "probabilistic_structural",
+  "all_ok": true,
+  "winner_scenario": "kerr_antiparallel_control",
+  "max_leray_hopf_rel_err": 8.521648916085509e-06,
+  "global_max_eta_over_lam_across_all_runs": 1.0623268287233132,
+  "step40_threshold_breached_anywhere": true,
+  "files": {
+    "script": {
+      "path": "C:\\Users\\Vivian\\Desktop\\DreamLLM\\bsa-r\\ns_adversarial_lab\\experiment12_stretch_twist_fold_hydra_lab.py",
+      "sha256": "8c2ef1bc3ac0ae50d4c0558ac228d98f069907ac9601aa3ff343f23d1c806499"
+    },
+    "report": {
+      "path": "C:\\Users\\Vivian\\Desktop\\DreamLLM\\bsa-r\\ns_adversarial_lab\\experiment12_report.json",
+      "sha256": "693a574066311fe4ad1da07d5e8114ce36980429084532444d54ed9e2de1ad56"
+    },
+    "png": {
+      "path": "C:\\Users\\Vivian\\Desktop\\DreamLLM\\bsa-r\\ns_adversarial_lab\\experiment12_stretch_twist_fold_hydra.png",
+      "sha256": "73dc22bdb49389051e7765096718d3a8c53d8aa65cd3d11d5ade85b8cfb20739"
+    },
+    "artifact_png": {
+      "path": "C:\\Users\\Vivian\\.gemini\\antigravity\\brain\\e8ead93c-8128-4b1a-ae70-fa039e6dbda0\\experiment12_stretch_twist_fold_hydra.png",
+      "sha256": "73dc22bdb49389051e7765096718d3a8c53d8aa65cd3d11d5ade85b8cfb20739"
+    }
+  }
+}
