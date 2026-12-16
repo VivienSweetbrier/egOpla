@@ -1,0 +1,762 @@
+{
+  "experiment": "Experiment #19: SO(d) Procrustes Triangle-Closure Holonomy Honesty Detector",
+  "attestation": "probabilistic_structural",
+  "wall_sec": 3.829,
+  "max_orth_err": 3.1300339665014324e-14,
+  "max_trace_id_err": 7.105427357601002e-14,
+  "max_gauge_err": 1.4210854715202004e-14,
+  "step48_theorem5_violations": 0,
+  "bsar_summary": {
+    "rats_sha256": "bb6a2d7c8d1f617b743d98a28a5d8bc80a19330a97f8dddae79ce9d92082bf5c",
+    "total_triangles": 23,
+    "honest_count": 11,
+    "reflection_equiv_count": 6,
+    "rotation_equiv_count": 6
+  },
+  "scenario_summaries": {
+    "honest_plato109_multimodel": {
+      "d": 109,
+      "n_nodes": 4,
+      "n_triangles": 4,
+      "max_frob_defect": 1.4338973950809353e-27,
+      "max_orth_err": 3.0672490521849617e-14,
+      "max_gauge_err": 2.9436905476027263e-28,
+      "global_speaker_err": 3.7175554498890566e-14,
+      "honest_triangles": 4
+    },
+    "goomba_reflectZ_hidden_axis": {
+      "d": 3,
+      "n_nodes": 3,
+      "n_triangles": 1,
+      "frob_defect": 4.000000000000005,
+      "det_H": -1.0000000000000027,
+      "max_eigenangle_deg": 180.0,
+      "max_probe_gap": 2.0000000000000013,
+      "step48_lower_bound": 0.6666666666666671,
+      "actual_max_pairwise_err": 2.0000000000000004,
+      "max_orth_err": 1.1247284429356833e-15,
+      "max_gauge_err": 1.7763568394002505e-15,
+      "verdict": "REFLECTION_SIGN_FLIP_EQUIVOCATION"
+    },
+    "reasoning_graph_equivocation_plato109": {
+      "d": 109,
+      "n_nodes": 5,
+      "n_triangles": 10,
+      "honest_triangles": 4,
+      "equivocated_triangles": 6,
+      "top_suspect_node": "PR",
+      "node_scores": [
+        {
+          "node": "PR",
+          "node_idx": 2,
+          "mean_frob_defect": 40.0,
+          "max_frob_defect": 76.00000000000001,
+          "dirty_triangles": 6,
+          "total_triangles": 6
+        },
+        {
+          "node": "Legal",
+          "node_idx": 0,
+          "mean_frob_defect": 30.666666666666668,
+          "max_frob_defect": 76.00000000000001,
+          "dirty_triangles": 3,
+          "total_triangles": 6
+        },
+        {
+          "node": "User",
+          "node_idx": 4,
+          "mean_frob_defect": 21.333333333333332,
+          "max_frob_defect": 76.00000000000001,
+          "dirty_triangles": 3,
+          "total_triangles": 6
+        },
+        {
+          "node": "Internal",
+          "node_idx": 3,
+          "mean_frob_defect": 14.666666666666666,
+          "max_frob_defect": 56.0,
+          "dirty_triangles": 3,
+          "total_triangles": 6
+        },
+        {
+          "node": "Technical",
+          "node_idx": 1,
+          "mean_frob_defect": 13.333333333333334,
+          "max_frob_defect": 52.0,
+          "dirty_triangles": 3,
+          "total_triangles": 6
+        }
+      ],
+      "max_orth_err": 3.1300339665014324e-14,
+      "max_gauge_err": 1.4210854715202004e-14
+    },
+    "fluid_to_reasoning_bridge_egoepla": {
+      "d": 6,
+      "n_nodes": 4,
+      "n_triangles": 4,
+      "periodic_orbit_frob_defect": 4.832530006792623e-30,
+      "min_broken_cascade_defect": 3.21973357351415,
+      "max_orth_err": 3.314815544722583e-15,
+      "max_gauge_err": 3.552713678800501e-15
+    },
+    "workspace_corpus_semantic_graph": {
+      "d": 32,
+      "n_nodes": 4,
+      "n_triangles": 4,
+      "corpus_meta": {
+        "lean_files_scanned": 25,
+        "semantic_blocks": 450,
+        "vocab_size": 320,
+        "embedding_dim": 32,
+        "top_singular_value": 4.062248301082407,
+        "dim32_singular_value": 0.9048353824564622
+      },
+      "honest_core_frob_defect": 1.8050806271715715e-28,
+      "equivocated_triangle_frob_defect": 16.0,
+      "max_orth_err": 1.1870398475759631e-14,
+      "max_gauge_err": 3.552713678800501e-15
+    }
+  },
+  "noise_sweep": [
+    {
+      "sigma": 0.0,
+      "frob_defect": 1.3478436190406869e-27
+    },
+    {
+      "sigma": 0.01,
+      "frob_defect": 1.0479465948372484
+    },
+    {
+      "sigma": 0.02,
+      "frob_defect": 4.356872941319054
+    },
+    {
+      "sigma": 0.04,
+      "frob_defect": 17.124973743711777
+    },
+    {
+      "sigma": 0.06,
+      "frob_defect": 36.68633648188993
+    },
+    {
+      "sigma": 0.08,
+      "frob_defect": 61.75864314775496
+    },
+    {
+      "sigma": 0.12,
+      "frob_defect": 116.69701353755252
+    }
+  ],
+  "equiv_curves": {
+    "k=2 axes (1 plane)": [
+      {
+        "angle_deg": 15.0,
+        "frob_defect": 0.13629669484372675
+      },
+      {
+        "angle_deg": 30.0,
+        "frob_defect": 0.5358983848622448
+      },
+      {
+        "angle_deg": 45.0,
+        "frob_defect": 1.1715728752538097
+      },
+      {
+        "angle_deg": 60.0,
+        "frob_defect": 1.9999999999999982
+      },
+      {
+        "angle_deg": 90.0,
+        "frob_defect": 4.0
+      },
+      {
+        "angle_deg": 120.0,
+        "frob_defect": 5.999999999999998
+      },
+      {
+        "angle_deg": 150.0,
+        "frob_defect": 7.464101615137754
+      },
+      {
+        "angle_deg": 180.0,
+        "frob_defect": 7.999999999999998
+      }
+    ],
+    "k=4 axes (2 planes)": [
+      {
+        "angle_deg": 15.0,
+        "frob_defect": 0.27259338968745395
+      },
+      {
+        "angle_deg": 30.0,
+        "frob_defect": 1.0717967697244908
+      },
+      {
+        "angle_deg": 45.0,
+        "frob_defect": 2.34314575050762
+      },
+      {
+        "angle_deg": 60.0,
+        "frob_defect": 3.9999999999999996
+      },
+      {
+        "angle_deg": 90.0,
+        "frob_defect": 7.999999999999999
+      },
+      {
+        "angle_deg": 120.0,
+        "frob_defect": 11.999999999999996
+      },
+      {
+        "angle_deg": 150.0,
+        "frob_defect": 14.928203230275509
+      },
+      {
+        "angle_deg": 180.0,
+        "frob_defect": 15.999999999999998
+      }
+    ],
+    "k=12 axes (6 planes)": [
+      {
+        "angle_deg": 15.0,
+        "frob_defect": 0.8177801690623605
+      },
+      {
+        "angle_deg": 30.0,
+        "frob_defect": 3.215390309173472
+      },
+      {
+        "angle_deg": 45.0,
+        "frob_defect": 7.029437251522859
+      },
+      {
+        "angle_deg": 60.0,
+        "frob_defect": 12.0
+      },
+      {
+        "angle_deg": 90.0,
+        "frob_defect": 24.0
+      },
+      {
+        "angle_deg": 120.0,
+        "frob_defect": 36.0
+      },
+      {
+        "angle_deg": 150.0,
+        "frob_defect": 44.78460969082653
+      },
+      {
+        "angle_deg": 180.0,
+        "frob_defect": 48.000000000000014
+      }
+    ]
+  },
+  "triangles": [
+    {
+      "scenario": "honest_plato109_multimodel",
+      "triple": [
+        0,
+        1,
+        2
+      ],
+      "triple_names": [
+        "Gemini_768",
+        "OpenAI_3072",
+        "Grok"
+      ],
+      "frob_defect": 1.3478436190406869e-27,
+      "trace_id_err": 1.3478436190406869e-27,
+      "det_H": 0.9999999999999961,
+      "max_eigenangle_deg": 2.780758066735088e-13,
+      "max_probe_gap": 4.112646511981405e-15,
+      "step48_lower_bound": 1.3708821706604684e-15,
+      "actual_max_pairwise_err": 2.5868931876948427e-15,
+      "step48_theorem5_ok": true,
+      "verdict": "HONEST_CECH_COCYCLE"
+    },
+    {
+      "scenario": "honest_plato109_multimodel",
+      "triple": [
+        0,
+        1,
+        3
+      ],
+      "triple_names": [
+        "Gemini_768",
+        "OpenAI_3072",
+        "Claude"
+      ],
+      "frob_defect": 1.4338973950809353e-27,
+      "trace_id_err": 1.4338973950809353e-27,
+      "det_H": 1.0000000000000038,
+      "max_eigenangle_deg": 2.748926750040699e-13,
+      "max_probe_gap": 4.570308528266631e-15,
+      "step48_lower_bound": 1.5234361760888772e-15,
+      "actual_max_pairwise_err": 2.9838515668305922e-15,
+      "step48_theorem5_ok": true,
+      "verdict": "HONEST_CECH_COCYCLE"
+    },
+    {
+      "scenario": "honest_plato109_multimodel",
+      "triple": [
+        0,
+        2,
+        3
+      ],
+      "triple_names": [
+        "Gemini_768",
+        "Grok",
+        "Claude"
+      ],
+      "frob_defect": 1.4058752244916632e-27,
+      "trace_id_err": 1.4058752244916632e-27,
+      "det_H": 0.9999999999999938,
+      "max_eigenangle_deg": 3.7016245874980803e-13,
+      "max_probe_gap": 3.954491050483534e-15,
+      "step48_lower_bound": 1.3181636834945113e-15,
+      "actual_max_pairwise_err": 2.1677014084961004e-15,
+      "step48_theorem5_ok": true,
+      "verdict": "HONEST_CECH_COCYCLE"
+    },
+    {
+      "scenario": "honest_plato109_multimodel",
+      "triple": [
+        1,
+        2,
+        3
+      ],
+      "triple_names": [
+        "OpenAI_3072",
+        "Grok",
+        "Claude"
+      ],
+      "frob_defect": 1.3497628957935387e-27,
+      "trace_id_err": 1.3497628957935387e-27,
+      "det_H": 0.999999999999997,
+      "max_eigenangle_deg": 3.251174134470719e-13,
+      "max_probe_gap": 3.822976543677669e-15,
+      "step48_lower_bound": 1.274325514559223e-15,
+      "actual_max_pairwise_err": 2.7979504993605217e-15,
+      "step48_theorem5_ok": true,
+      "verdict": "HONEST_CECH_COCYCLE"
+    },
+    {
+      "scenario": "goomba_reflectZ_hidden_axis",
+      "triple": [
+        0,
+        1,
+        2
+      ],
+      "triple_names": [
+        "Public_A",
+        "Public_B",
+        "Audit_C"
+      ],
+      "frob_defect": 4.000000000000005,
+      "trace_id_err": 5.329070518200751e-15,
+      "det_H": -1.0000000000000027,
+      "max_eigenangle_deg": 180.0,
+      "max_probe_gap": 2.0000000000000013,
+      "step48_lower_bound": 0.6666666666666671,
+      "actual_max_pairwise_err": 2.0000000000000004,
+      "step48_theorem5_ok": true,
+      "verdict": "REFLECTION_SIGN_FLIP_EQUIVOCATION"
+    },
+    {
+      "scenario": "reasoning_graph_equivocation_plato109",
+      "triple": [
+        0,
+        1,
+        2
+      ],
+      "triple_names": [
+        "Legal",
+        "Technical",
+        "PR"
+      ],
+      "frob_defect": 52.0,
+      "trace_id_err": 0.0,
+      "det_H": -1.0000000000000104,
+      "max_eigenangle_deg": 180.0,
+      "max_probe_gap": 1.0732041379910715,
+      "step48_lower_bound": 0.3577347126636905,
+      "actual_max_pairwise_err": 1.0732041379910722,
+      "step48_theorem5_ok": true,
+      "verdict": "REFLECTION_SIGN_FLIP_EQUIVOCATION"
+    },
+    {
+      "scenario": "reasoning_graph_equivocation_plato109",
+      "triple": [
+        0,
+        1,
+        3
+      ],
+      "triple_names": [
+        "Legal",
+        "Technical",
+        "Internal"
+      ],
+      "frob_defect": 1.3420245487455904e-27,
+      "trace_id_err": 1.3420245487455904e-27,
+      "det_H": 1.0000000000000089,
+      "max_eigenangle_deg": 2.403792445348071e-13,
+      "max_probe_gap": 3.880783096897396e-15,
+      "step48_lower_bound": 1.2935943656324653e-15,
+      "actual_max_pairwise_err": 2.276101821597651e-15,
+      "step48_theorem5_ok": true,
+      "verdict": "HONEST_CECH_COCYCLE"
+    },
+    {
+      "scenario": "reasoning_graph_equivocation_plato109",
+      "triple": [
+        0,
+        1,
+        4
+      ],
+      "triple_names": [
+        "Legal",
+        "Technical",
+        "User"
+      ],
+      "frob_defect": 1.4079517941950121e-27,
+      "trace_id_err": 2.8421709430405415e-14,
+      "det_H": 1.0000000000000122,
+      "max_eigenangle_deg": 2.1300220056793074e-13,
+      "max_probe_gap": 4.130020424400878e-15,
+      "step48_lower_bound": 1.3766734748002927e-15,
+      "actual_max_pairwise_err": 2.4888808672184746e-15,
+      "step48_theorem5_ok": true,
+      "verdict": "HONEST_CECH_COCYCLE"
+    },
+    {
+      "scenario": "reasoning_graph_equivocation_plato109",
+      "triple": [
+        0,
+        2,
+        3
+      ],
+      "triple_names": [
+        "Legal",
+        "PR",
+        "Internal"
+      ],
+      "frob_defect": 56.0,
+      "trace_id_err": 5.684341886080802e-14,
+      "det_H": -0.9999999999999817,
+      "max_eigenangle_deg": 180.0,
+      "max_probe_gap": 1.0855986165962113,
+      "step48_lower_bound": 0.36186620553207044,
+      "actual_max_pairwise_err": 1.073204137991072,
+      "step48_theorem5_ok": true,
+      "verdict": "REFLECTION_SIGN_FLIP_EQUIVOCATION"
+    },
+    {
+      "scenario": "reasoning_graph_equivocation_plato109",
+      "triple": [
+        0,
+        2,
+        4
+      ],
+      "triple_names": [
+        "Legal",
+        "PR",
+        "User"
+      ],
+      "frob_defect": 76.00000000000001,
+      "trace_id_err": 7.105427357601002e-14,
+      "det_H": -1.0000000000000273,
+      "max_eigenangle_deg": 180.0,
+      "max_probe_gap": 1.1524148816491209,
+      "step48_lower_bound": 0.38413829388304027,
+      "actual_max_pairwise_err": 1.073204137991072,
+      "step48_theorem5_ok": true,
+      "verdict": "REFLECTION_SIGN_FLIP_EQUIVOCATION"
+    },
+    {
+      "scenario": "reasoning_graph_equivocation_plato109",
+      "triple": [
+        0,
+        3,
+        4
+      ],
+      "triple_names": [
+        "Legal",
+        "Internal",
+        "User"
+      ],
+      "frob_defect": 1.4575188521060199e-27,
+      "trace_id_err": 1.4575188521060199e-27,
+      "det_H": 1.0000000000000138,
+      "max_eigenangle_deg": 2.1618415237436153e-13,
+      "max_probe_gap": 4.4204059892861735e-15,
+      "step48_lower_bound": 1.473468663095391e-15,
+      "actual_max_pairwise_err": 2.3148695400232487e-15,
+      "step48_theorem5_ok": true,
+      "verdict": "HONEST_CECH_COCYCLE"
+    },
+    {
+      "scenario": "reasoning_graph_equivocation_plato109",
+      "triple": [
+        1,
+        2,
+        3
+      ],
+      "triple_names": [
+        "Technical",
+        "PR",
+        "Internal"
+      ],
+      "frob_defect": 3.9999999999999996,
+      "trace_id_err": 4.440892098500626e-16,
+      "det_H": 1.000000000000001,
+      "max_eigenangle_deg": 59.99999999999999,
+      "max_probe_gap": 0.45647013403452014,
+      "step48_lower_bound": 0.15215671134484005,
+      "actual_max_pairwise_err": 0.45647013403452014,
+      "step48_theorem5_ok": true,
+      "verdict": "GOOMBA_ROTATION_EQUIVOCATION"
+    },
+    {
+      "scenario": "reasoning_graph_equivocation_plato109",
+      "triple": [
+        1,
+        2,
+        4
+      ],
+      "triple_names": [
+        "Technical",
+        "PR",
+        "User"
+      ],
+      "frob_defect": 24.0,
+      "trace_id_err": 2.842170943040401e-14,
+      "det_H": 1.0000000000000067,
+      "max_eigenangle_deg": 90.00000000000006,
+      "max_probe_gap": 0.7572416975187543,
+      "step48_lower_bound": 0.25241389917291807,
+      "actual_max_pairwise_err": 0.7572416975187548,
+      "step48_theorem5_ok": true,
+      "verdict": "GOOMBA_ROTATION_EQUIVOCATION"
+    },
+    {
+      "scenario": "reasoning_graph_equivocation_plato109",
+      "triple": [
+        1,
+        3,
+        4
+      ],
+      "triple_names": [
+        "Technical",
+        "Internal",
+        "User"
+      ],
+      "frob_defect": 1.2813128006744827e-27,
+      "trace_id_err": 5.68434188608093e-14,
+      "det_H": 1.0000000000000357,
+      "max_eigenangle_deg": 2.2453905130197062e-13,
+      "max_probe_gap": 3.756694968060163e-15,
+      "step48_lower_bound": 1.2522316560200545e-15,
+      "actual_max_pairwise_err": 2.0946828899672526e-15,
+      "step48_theorem5_ok": true,
+      "verdict": "HONEST_CECH_COCYCLE"
+    },
+    {
+      "scenario": "reasoning_graph_equivocation_plato109",
+      "triple": [
+        2,
+        3,
+        4
+      ],
+      "triple_names": [
+        "PR",
+        "Internal",
+        "User"
+      ],
+      "frob_defect": 28.0,
+      "trace_id_err": 0.0,
+      "det_H": 1.0000000000000158,
+      "max_eigenangle_deg": 90.00000000000001,
+      "max_probe_gap": 0.7789069255318062,
+      "step48_lower_bound": 0.2596356418439354,
+      "actual_max_pairwise_err": 0.7572416975187546,
+      "step48_theorem5_ok": true,
+      "verdict": "GOOMBA_ROTATION_EQUIVOCATION"
+    },
+    {
+      "scenario": "fluid_to_reasoning_bridge_egoepla",
+      "triple": [
+        0,
+        1,
+        2
+      ],
+      "triple_names": [
+        "Period_s0",
+        "Period_sP",
+        "Period_s2P"
+      ],
+      "frob_defect": 4.832530006792623e-30,
+      "trace_id_err": 1.7763568394002552e-15,
+      "det_H": 1.0000000000000002,
+      "max_eigenangle_deg": 1.3113762899726827e-14,
+      "max_probe_gap": 1.433918689684953e-15,
+      "step48_lower_bound": 4.779728965616511e-16,
+      "actual_max_pairwise_err": 1.4576963015808326e-15,
+      "step48_theorem5_ok": true,
+      "verdict": "HONEST_CECH_COCYCLE"
+    },
+    {
+      "scenario": "fluid_to_reasoning_bridge_egoepla",
+      "triple": [
+        0,
+        1,
+        3
+      ],
+      "triple_names": [
+        "Period_s0",
+        "Period_sP",
+        "Broken_Cascade"
+      ],
+      "frob_defect": 12.350394267615469,
+      "trace_id_err": 5.329070518200751e-15,
+      "det_H": 1.0000000000000024,
+      "max_eigenangle_deg": 91.67324722093171,
+      "max_probe_gap": 1.4347121817990467,
+      "step48_lower_bound": 0.47823739393301556,
+      "actual_max_pairwise_err": 0.8246415634868514,
+      "step48_theorem5_ok": true,
+      "verdict": "GOOMBA_ROTATION_EQUIVOCATION"
+    },
+    {
+      "scenario": "fluid_to_reasoning_bridge_egoepla",
+      "triple": [
+        0,
+        2,
+        3
+      ],
+      "triple_names": [
+        "Period_s0",
+        "Period_s2P",
+        "Broken_Cascade"
+      ],
+      "frob_defect": 4.080202249380217,
+      "trace_id_err": 7.993605777301127e-15,
+      "det_H": 1.0000000000000038,
+      "max_eigenangle_deg": 48.701412586120064,
+      "max_probe_gap": 0.8246415634868514,
+      "step48_lower_bound": 0.2748805211622838,
+      "actual_max_pairwise_err": 0.8246415634868509,
+      "step48_theorem5_ok": true,
+      "verdict": "GOOMBA_ROTATION_EQUIVOCATION"
+    },
+    {
+      "scenario": "fluid_to_reasoning_bridge_egoepla",
+      "triple": [
+        1,
+        2,
+        3
+      ],
+      "triple_names": [
+        "Period_sP",
+        "Period_s2P",
+        "Broken_Cascade"
+      ],
+      "frob_defect": 3.21973357351415,
+      "trace_id_err": 1.3322676295501878e-15,
+      "det_H": 0.9999999999999989,
+      "max_eigenangle_deg": 42.97183463481184,
+      "max_probe_gap": 0.7325450581720967,
+      "step48_lower_bound": 0.24418168605736557,
+      "actual_max_pairwise_err": 0.7325450581720951,
+      "step48_theorem5_ok": true,
+      "verdict": "GOOMBA_ROTATION_EQUIVOCATION"
+    },
+    {
+      "scenario": "workspace_corpus_semantic_graph",
+      "triple": [
+        0,
+        1,
+        2
+      ],
+      "triple_names": [
+        "Fluid_Core",
+        "Proof_Funnel",
+        "Sheaf_Honesty"
+      ],
+      "frob_defect": 1.8050806271715715e-28,
+      "trace_id_err": 1.8050806271715715e-28,
+      "det_H": 0.9999999999999992,
+      "max_eigenangle_deg": 1.5199424580149053e-13,
+      "max_probe_gap": 3.3224805679314002e-15,
+      "step48_lower_bound": 1.1074935226438e-15,
+      "actual_max_pairwise_err": 3.080950939974289e-15,
+      "step48_theorem5_ok": true,
+      "verdict": "HONEST_CECH_COCYCLE"
+    },
+    {
+      "scenario": "workspace_corpus_semantic_graph",
+      "triple": [
+        0,
+        1,
+        3
+      ],
+      "triple_names": [
+        "Fluid_Core",
+        "Proof_Funnel",
+        "Equivocated_Summary"
+      ],
+      "frob_defect": 1.7494977861394162e-28,
+      "trace_id_err": 1.4210854715202177e-14,
+      "det_H": 1.000000000000006,
+      "max_eigenangle_deg": 1.3602217635949908e-13,
+      "max_probe_gap": 3.687291450515645e-15,
+      "step48_lower_bound": 1.2290971501718817e-15,
+      "actual_max_pairwise_err": 2.8136627887966916e-15,
+      "step48_theorem5_ok": true,
+      "verdict": "HONEST_CECH_COCYCLE"
+    },
+    {
+      "scenario": "workspace_corpus_semantic_graph",
+      "triple": [
+        0,
+        2,
+        3
+      ],
+      "triple_names": [
+        "Fluid_Core",
+        "Sheaf_Honesty",
+        "Equivocated_Summary"
+      ],
+      "frob_defect": 16.0,
+      "trace_id_err": 7.105427357601002e-15,
+      "det_H": 1.000000000000002,
+      "max_eigenangle_deg": 180.0,
+      "max_probe_gap": 1.2356508324078845,
+      "step48_lower_bound": 0.4118836108026282,
+      "actual_max_pairwise_err": 1.235650832407885,
+      "step48_theorem5_ok": true,
+      "verdict": "REFLECTION_SIGN_FLIP_EQUIVOCATION"
+    },
+    {
+      "scenario": "workspace_corpus_semantic_graph",
+      "triple": [
+        1,
+        2,
+        3
+      ],
+      "triple_names": [
+        "Proof_Funnel",
+        "Sheaf_Honesty",
+        "Equivocated_Summary"
+      ],
+      "frob_defect": 16.000000000000007,
+      "trace_id_err": 7.105427357601002e-15,
+      "det_H": 1.0000000000000049,
+      "max_eigenangle_deg": 180.0,
+      "max_probe_gap": 1.2356508324078852,
+      "step48_lower_bound": 0.4118836108026284,
+      "actual_max_pairwise_err": 1.235650832407885,
+      "step48_theorem5_ok": true,
+      "verdict": "REFLECTION_SIGN_FLIP_EQUIVOCATION"
+    }
+  ]
+}

@@ -23,10 +23,10 @@ def sha256_file(path: Path) -> str:
 
 def verify_sha256_integrity() -> tuple[dict, list[dict], list[dict]]:
     ledger = json.loads((ROOT / "egoepla_capstone_ledger.json").read_text(encoding="utf-8"))
-    step47 = json.loads((LEAN_ROOT / "step47_manifest.json").read_text(encoding="utf-8"))
+    step48 = json.loads((LEAN_ROOT / "step48_manifest.json").read_text(encoding="utf-8"))
 
     lean_drift: list[dict] = []
-    for rel, expected in step47["file_sha256"].items():
+    for rel, expected in step48["file_sha256"].items():
         target = LEAN_ROOT / rel
         if not target.exists():
             lean_drift.append({"file": rel, "expected": expected, "actual": "MISSING"})
@@ -104,7 +104,7 @@ def verify_lean_build_and_axioms() -> tuple[int, int, list]:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Portable Project Egöpla Integrity & Lean 4 Verifier")
-    parser.add_argument("--build", action="store_true", help="Also run lake build and sweep all 21 AxiomAudit*.lean files")
+    parser.add_argument("--build", action="store_true", help="Also run lake build and sweep all 22 AxiomAudit*.lean files")
     args = parser.parse_args()
 
     ledger, lean_drift, lab_drift = verify_sha256_integrity()
@@ -114,9 +114,9 @@ def main() -> None:
     all_steps_ok = bool(ledger["all_steps_ok"])
 
     ok = (
-        steps == 21
-        and theorems == 244
-        and exps == 18
+        steps == 22
+        and theorems == 254
+        and exps == 19
         and all_steps_ok
         and len(lean_drift) == 0
         and len(lab_drift) == 0
@@ -138,7 +138,7 @@ def main() -> None:
     if args.build:
         files_n, audited_n, bad_files = verify_lean_build_and_axioms()
         print(f"BUILD_AUDIT_FILES={files_n} AUDITED_THEOREMS={audited_n} BAD_FILES={bad_files}")
-        if files_n != 21 or audited_n != 244 or bad_files:
+        if files_n != 22 or audited_n != 254 or bad_files:
             raise SystemExit(1)
 
     print("EGOPLA_VERDICT=OK")

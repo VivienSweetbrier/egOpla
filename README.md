@@ -1,9 +1,9 @@
 # Project Egöpla — The Necessary-Condition Inverse of Alpöge–Buckmaster & "The Goomba Fallacy Fallacy"
 
-**Status:** `probabilistic_structural` | **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Audited Continuum Theorems:** `244` (`Steps 27–47`, `0` `sorry`, `0` custom axioms) | **Verified Numerical Lab Experiments:** `18` (`Experiments #1–#18`, `0` SHA-256 drift)
+**Status:** `probabilistic_structural` | **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Audited Continuum Theorems:** `254` (`Steps 27–48`, `0` `sorry`, `0` custom axioms) | **Verified Numerical Lab Experiments:** `19` (`Experiments #1–#19`, `0` SHA-256 drift)
 
 > **Honest Clay Millennium Boundary (`Node 1`):**
-> **Project Egöpla** formalizes and numerically probes the *necessary conditions*, topological/variational obstructions, and threshold scaling laws that **any** unforced 3D Navier–Stokes finite-time blowup candidate must satisfy. Neither the Lean 4.35 continuum suite (`lean_continuum/`, `Steps 27–47`) nor the `BSA-R` pseudospectral lab (`ns_adversarial_lab/`, `Experiments #1–#18`) establishes an unconditional Clay Millennium proof for arbitrary smooth unforced 3D initial data as $\nu \to 0$, nor does it verify any unreleased external Arb/FLINT blowup certificate bundle.
+> **Project Egöpla** formalizes and numerically probes the *necessary conditions*, topological/variational obstructions, and threshold scaling laws that **any** unforced 3D Navier–Stokes finite-time blowup candidate must satisfy. Neither the Lean 4.35 continuum suite (`lean_continuum/`, `Steps 27–48`) nor the `BSA-R` pseudospectral/representation lab (`ns_adversarial_lab/`, `Experiments #1–#19`) establishes an unconditional Clay Millennium proof for arbitrary smooth unforced 3D initial data as $\nu \to 0$, nor does it verify any unreleased external Arb/FLINT blowup certificate bundle.
 
 ---
 
@@ -17,7 +17,8 @@ Forward computer-assisted blowup constructions (such as Alpöge–Buckmaster's N
 - **Balanced-ternary Lode `-1_SHEET` origin core & cubic pinch-to-sheet dissipation tax** (`Steps 44–45`, `Exp #16`),
 - **Robertson–Seymour Well-Quasi-Order (WQO) minor recurrence** (`Step 42`),
 - **Zero `SO(d)` Procrustes triangle-closure holonomy & opposite-swirl $R_*$ parity** (`Step 46`, `Exp #17`),
-- **Quartic $m^4$ azimuthal palinstrophy entry barrier & logarithmic-spiral twist gain** (`Step 47`, `Exp #18`).
+- **Quartic $m^4$ azimuthal palinstrophy entry barrier & logarithmic-spiral twist gain** (`Step 47`, `Exp #18`),
+- **Relational Čech 1-cocycle honesty vs. `SO(d)` triangle-closure holonomy obstructions** (`Step 48`, `Exp #19`).
 
 And because proving invariants by structural elimination exposes hidden dependencies, cyclic arguments, and equivocation across local regimes, it simultaneously serves as a working **proof-theory filter** and an **independent 7-gate audit harness** for external Arb/FLINT certificates.
 
@@ -32,7 +33,7 @@ Equivocation is not a vibe—it is **non-zero Čech 1-cocycle holonomy** ($\|H -
 
 ---
 
-## 2. Five-Era Architecture Map
+## 2. Six-Era Architecture Map
 
 ```mermaid
 flowchart TD
@@ -40,13 +41,17 @@ flowchart TD
     E2["Era II (Steps 34–38 | 50 Theorems)\nLei–Lin Critical Space, 2.5D Stability,\nPythagorean Palinstrophy, Axisymmetric Swirl Liouville"] --> E3
     E3["Era III (Steps 39–42 | 40 Theorems)\nReconnection Twist-Brake, Kelvin Hydra & Ordinals,\nPDS Hilbert Coherence, Robertson–Seymour WQO Dichotomy"] --> E4
     E4["Era IV (Steps 43–45 | 30 Theorems)\nKirchhoff K₄ Wheatstone Bridge, SO(d) Procrustes Holonomy,\nVon Mises/Tresca/Lode Trits (+1/0/-1), Cubic Betchov Sheet-Tax"] --> E5
-    E5["Era V (Steps 46–47 | 20 Theorems)\nPeriodic Self-Similar O(3) Isometry, Origin -1_SHEET ⟨c,c,-2c⟩,\nLions 1 < α < 5/4 Window, Quartic m⁴ Wall & Log-Spiral Lift"]
-    E5 --> G["7-Gate Independent External Arb/FLINT Certificate Harness"]
+    E5["Era V (Steps 46–47 | 20 Theorems)\nPeriodic Self-Similar O(3) Isometry, Origin -1_SHEET ⟨c,c,-2c⟩,\nLions 1 < α < 5/4 Window, Quartic m⁴ Wall & Log-Spiral Lift"] --> E6
+    E6["Era VI (Step 48 | 10 Theorems)\nHonesty as a Relation: Čech 1-Cocycle Gluing, Goomba Fallacy Fallacy,\nGauge Invariance, Sweetbrier □ Axiom K, Plato's Key 108 DOF"]
+    E6 --> G["7-Gate Independent External Arb/FLINT Certificate Harness + Exp #19 Detector"]
 ```
 
 ---
 
 ## 3. Highlight Visuals (`ns_adversarial_lab/`)
+
+### Experiment #19 — Live `SO(d)/O(d)` Procrustes Triangle-Closure Holonomy Honesty Detector
+![Experiment 19: SO(d) Procrustes Holonomy Honesty Detector](ns_adversarial_lab/experiment19_procrustes_holonomy_honesty_detector.png)
 
 ### Experiment #18 — Cracking the `m = 19` Quartic Palinstrophy Wall & Log-Spiral Reduction
 ![Experiment 18: m=19 Critical Threshold and Log-Spiral](ns_adversarial_lab/experiment18_m19_critical_threshold_log_spiral.png)
@@ -59,9 +64,9 @@ flowchart TD
 
 ---
 
-## 4. Lean 4.35 Continuum Verification Ledger (`Steps 27–47`, `244` Theorems)
+## 4. Lean 4.35 Continuum Verification Ledger (`Steps 27–48`, `254` Theorems)
 
-Every theorem in [`lean_continuum/`](lean_continuum) compiles with `0` warnings, `0` `sorry`, `0` custom axioms (`[propext, Classical.choice, Quot.sound]` only), and `0` SHA-256 drift against [`egoepla_capstone_ledger.json`](egoepla_capstone_ledger.json). All `24` Lean source modules (`623` total declarations) are statically audited by the 4-Tier Ludics *Syllabus of Errors* (`0` `sorry`, `0` custom axioms, `15/24 TIER_0_WINNING / FAX_EXACT`, and `0` affine residual across Steps 42–47).
+Every theorem in [`lean_continuum/`](lean_continuum) compiles with `0` warnings, `0` `sorry`, `0` custom axioms (`[propext, Classical.choice, Quot.sound]` only), and `0` SHA-256 drift against [`egoepla_capstone_ledger.json`](egoepla_capstone_ledger.json). All `25` Lean source modules (`653` total declarations) are statically audited by the 4-Tier Ludics *Syllabus of Errors* (`0` `sorry`, `0` custom axioms, `16/25 TIER_0_WINNING / FAX_EXACT`, and `0` affine residual across Steps 42–48).
 
 | Step | Era | Module(s) | Thms | SHA-256 (`16` hex) | Syllabus Tier / Bestiary (`affine_debt`) |
 | :---: | :---: | :--- | :---: | :--- | :--- |
@@ -86,10 +91,11 @@ Every theorem in [`lean_continuum/`](lean_continuum) compiles with `0` warnings,
 | **45** | IV | `TernaryLodeSheetTaxAndTwoRegionBetchovObstruction.lean` | 10 | `a8ac50bc535104b0` | `T0 FAX_EXACT (0)` |
 | **46** | V | `DiscretelySelfSimilarPeriodicIsometryAndOriginSheetAudit.lean` | 10 | `ee76f9c9866b6f23` | `T0 FAX_EXACT (0)` |
 | **47** | V | `AzimuthalPalinstrophyWallAndCriticalThresholdScaling.lean` | 10 | `047bb9d943368ff7` | `T0 FAX_EXACT (0)` |
+| **48** | VI | `HonestyAsRelationCechCocycleAndGoombaObstruction.lean` | 10 | `9a90a03079f21be8` | `T0 FAX_EXACT (0)` |
 
 ---
 
-## 5. `BSA-R` 3D Navier–Stokes Lab Ledger (`Experiments #1–#18`)
+## 5. `BSA-R` 3D Navier–Stokes & Honesty Lab Ledger (`Experiments #1–#19`)
 
 | Exp | Script | SHA-256 (`16` hex) | Verified Metrics / Role |
 | :---: | :--- | :--- | :--- |
@@ -111,6 +117,7 @@ Every theorem in [`lean_continuum/`](lean_continuum) compiles with `0` warnings,
 | **16** | `ns_adversarial_lab/experiment16_lode_trit_alignment_cybernetic_lab.py` | `a144f31a4e56503e` | `max_leray=5.45e-06`, RATS `6347b30d977765d5`; spontaneous `e₂` dominance & `-1_SHEET` core |
 | **17** | `ns_adversarial_lab/experiment17_alpoge_buckmaster_19arm_origin_sheet_lab.py` | `2da7d2ef4951158e` | `max_leray=3.29e-04`, `rstar=1.43e-14`, RATS `fce290751ac684e0`; $R_*$ locks `-1_SHEET` |
 | **18** | `ns_adversarial_lab/experiment18_m19_critical_threshold_log_spiral_lab.py` | `aa37db43b9f67331` | `max_leray=1.23e-06`, `rstar=1.68e-15`, `betchov=1.98e-15`, `ν_crit(19)=1.189e-4` |
+| **19** | `ns_adversarial_lab/experiment19_procrustes_holonomy_honesty_detector.py` | `ff798dc99bba4df9` | `max_orth=3.13e-14`, `max_gauge=1.42e-14`, `0` Step 48 Thm 5 violations, `PR` isolated `#1` in `D*=109`, live `25`-file Lean corpus `d=32`, RATS `bb6a2d7c8d1f617b` |
 
 ---
 
@@ -136,7 +143,7 @@ Verify complete SHA-256 zero-drift integrity (`0` dependencies beyond Python 3.1
 python verify_egoepla.py
 ```
 
-Run full Lean 4.35 `lake build` and sweep all `21` `AxiomAudit*.lean` files (`244` theorems):
+Run full Lean 4.35 `lake build` and sweep all `22` `AxiomAudit*.lean` files (`254` theorems):
 
 ```bash
 python verify_egoepla.py --build

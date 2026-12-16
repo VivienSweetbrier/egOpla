@@ -1,0 +1,19 @@
+{
+  "experiment": 19,
+  "attestation": "probabilistic_structural",
+  "all_ok": true,
+  "wall_sec": 3.829,
+  "max_orth_err": 3.1300339665014324e-14,
+  "max_trace_id_err": 7.105427357601002e-14,
+  "max_gauge_err": 1.4210854715202004e-14,
+  "step48_theorem5_violations": 0,
+  "bsar_rats_sha256": "bb6a2d7c8d1f617b743d98a28a5d8bc80a19330a97f8dddae79ce9d92082bf5c",
+  "bsar_honest_row_count": 11,
+  "bsar_reflection_equiv_row_count": 6,
+  "bsar_rotation_equiv_row_count": 6,
+  "files": {
+    "experiment19_procrustes_holonomy_honesty_detector.py": "ff798dc99bba4df9cdd20da4834177b2bec2997d0b099d3462f417be89771d24",
+    "experiment19_report.json": "77f5fa52edd699b29c0277839dc3d1068c1670afbf4464d81fd6de281232cbe0",
+    "experiment19_procrustes_holonomy_honesty_detector.png": "79e4575568f99c15cad93133d63d8160e111f1d8873d11076fd105d9e1314939"
+  }
+}
