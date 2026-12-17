@@ -1,0 +1,21 @@
+{
+  "experiment": 20,
+  "attestation": "probabilistic_structural",
+  "all_ok": true,
+  "wall_sec": 479.99,
+  "nu_crit_19_64": 0.00011888691725029014,
+  "nu_test": 2.9721729312572535e-05,
+  "max_leray_hopf_rel_err": 4.013277077511279e-07,
+  "max_rstar_sym_err": 2.734661118088666e-15,
+  "max_betchov_rel_err": 8.171830663714366e-15,
+  "tail_128_max": 0.04504125376713077,
+  "tail_96_max": 0.050505504669809693,
+  "tail_64_max": 0.39572946525396047,
+  "bsar_rats_sha256": "6dfe40449fec69307cf2cd15a744d85200e2feb013d51c9c62cc23f225d9b75f",
+  "files": {
+    "experiment20_m19_128_convergence_and_unproof_lab.py": "53953fd96227edf4f155956e3ea53b775efa950282e606a2f50391ab40ac30d0",
+    "audit_external_certificate.py": "0a43b8d62157f5887a5280a306911ea0950093cff675b6cfed0e560a06cc9af9",
+    "experiment20_report.json": "2ce1a9dabac2b65fbfa612341e28a2f62dd7626c4c83060edb8a1fa40cbfbbfb",
+    "experiment20_m19_128_convergence_and_unproofs.png": "f47a1883c7b0ee31befe97f5cbe3a3f5043dacc6be4763517fec85885bbb6b47"
+  }
+}

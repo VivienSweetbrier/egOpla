@@ -1,30 +1,30 @@
 {
   "project": "Project Egopla \u2014 Necessary-Condition Inverse of Alpoge-Buckmaster",
-  "generated_utc": "2026-12-16T20:03:05.043800+00:00",
+  "generated_utc": "2026-12-17T22:26:52.333674+00:00",
   "attestation": "probabilistic_structural",
-  "total_steps": 22,
-  "total_audited_theorems": 254,
+  "total_steps": 24,
+  "total_audited_theorems": 274,
   "all_steps_ok": true,
   "lean_hash_drift_count": 0,
   "lean_hash_drift": [],
-  "total_experiments": 19,
+  "total_experiments": 20,
   "all_experiments_ok": true,
   "lab_hash_drift_count": 0,
   "lab_hash_drift": [],
   "syllabus_summary": {
-    "audited_source_modules": 25,
-    "total_declarations": 653,
+    "audited_source_modules": 27,
+    "total_declarations": 694,
     "total_sorry": 0,
     "total_axioms": 0,
     "total_classical_flags": 3,
     "total_affine_residual": 26,
     "tier_counts": {
-      "TIER_0_WINNING": 16,
+      "TIER_0_WINNING": 18,
       "TIER_1_PARSIMONY_AFFINE": 8,
       "TIER_2_UNIFORMITY": 1
     },
     "bestiary_counts": {
-      "FAX_EXACT": 16,
+      "FAX_EXACT": 18,
       "AFFINE_RESIDUAL": 8,
       "NON_UNIFORM": 1
     }
@@ -746,6 +746,66 @@
           }
         }
       ]
+    },
+    {
+      "step": 49,
+      "manifest": "step49_manifest.json",
+      "audited_theorem_count": 10,
+      "warning_count": 0,
+      "sorry_hits_count": 0,
+      "bad_axioms_count": 0,
+      "all_ok": true,
+      "added_modules": [
+        {
+          "module_file": "NewtonKantorovichInverseCertificateAndRadiiPolynomialAudit.lean",
+          "sha256": "96f841c10bc291ba091d1a162b6832ce92955caec5cddc38f9533ae6ef43780b",
+          "sha256_16": "96f841c10bc291ba",
+          "syllabus": {
+            "module_file": "NewtonKantorovichInverseCertificateAndRadiiPolynomialAudit.lean",
+            "sha256": "96f841c10bc291ba091d1a162b6832ce92955caec5cddc38f9533ae6ef43780b",
+            "decl_count": 16,
+            "betti_1": 8,
+            "max_tier": 0,
+            "tier_label": "TIER_0_WINNING",
+            "bestiary": "FAX_EXACT",
+            "total_sorry": 0,
+            "total_axioms": 0,
+            "total_classical_flags": 0,
+            "total_affine_residual": 0,
+            "cyclic_sccs_count": 0
+          }
+        }
+      ]
+    },
+    {
+      "step": 50,
+      "manifest": "step50_manifest.json",
+      "audited_theorem_count": 10,
+      "warning_count": 0,
+      "sorry_hits_count": 0,
+      "bad_axioms_count": 0,
+      "all_ok": true,
+      "added_modules": [
+        {
+          "module_file": "InfrabayesianLudicsAndFairSkepticCasuistry.lean",
+          "sha256": "6530d4354e4b1fa3af29d0218769d1325cf71a3ed229ef82f61cd7794c0c3fe6",
+          "sha256_16": "6530d4354e4b1fa3",
+          "syllabus": {
+            "module_file": "InfrabayesianLudicsAndFairSkepticCasuistry.lean",
+            "sha256": "6530d4354e4b1fa3af29d0218769d1325cf71a3ed229ef82f61cd7794c0c3fe6",
+            "decl_count": 25,
+            "betti_1": 15,
+            "max_tier": 0,
+            "tier_label": "TIER_0_WINNING",
+            "bestiary": "FAX_EXACT",
+            "total_sorry": 0,
+            "total_axioms": 0,
+            "total_classical_flags": 0,
+            "total_affine_residual": 0,
+            "cyclic_sccs_count": 0
+          }
+        }
+      ]
     }
   ],
   "lean_modules": {
@@ -1098,6 +1158,34 @@
       "total_classical_flags": 0,
       "total_affine_residual": 0,
       "cyclic_sccs_count": 0
+    },
+    "NewtonKantorovichInverseCertificateAndRadiiPolynomialAudit.lean": {
+      "module_file": "NewtonKantorovichInverseCertificateAndRadiiPolynomialAudit.lean",
+      "sha256": "96f841c10bc291ba091d1a162b6832ce92955caec5cddc38f9533ae6ef43780b",
+      "decl_count": 16,
+      "betti_1": 8,
+      "max_tier": 0,
+      "tier_label": "TIER_0_WINNING",
+      "bestiary": "FAX_EXACT",
+      "total_sorry": 0,
+      "total_axioms": 0,
+      "total_classical_flags": 0,
+      "total_affine_residual": 0,
+      "cyclic_sccs_count": 0
+    },
+    "InfrabayesianLudicsAndFairSkepticCasuistry.lean": {
+      "module_file": "InfrabayesianLudicsAndFairSkepticCasuistry.lean",
+      "sha256": "6530d4354e4b1fa3af29d0218769d1325cf71a3ed229ef82f61cd7794c0c3fe6",
+      "decl_count": 25,
+      "betti_1": 15,
+      "max_tier": 0,
+      "tier_label": "TIER_0_WINNING",
+      "bestiary": "FAX_EXACT",
+      "total_sorry": 0,
+      "total_axioms": 0,
+      "total_classical_flags": 0,
+      "total_affine_residual": 0,
+      "cyclic_sccs_count": 0
     }
   },
   "experiments": [
@@ -1375,6 +1463,24 @@
         "max_orth_err": 3.1300339665014324e-14,
         "max_gauge_err": 1.4210854715202004e-14,
         "step48_theorem5_violations": 0
+      }
+    },
+    {
+      "experiment": 20,
+      "manifest": "experiment20_manifest.json",
+      "title": 20,
+      "script": "experiment20_m19_128_convergence_and_unproof_lab.py",
+      "script_sha256": "53953fd96227edf4f155956e3ea53b775efa950282e606a2f50391ab40ac30d0",
+      "script_sha256_16": "53953fd96227edf4",
+      "status_ok": true,
+      "notes": {
+        "attestation": "probabilistic_structural",
+        "bsar_rats_sha256": "6dfe40449fec69307cf2cd15a744d85200e2feb013d51c9c62cc23f225d9b75f",
+        "max_leray_hopf_rel_err": 4.013277077511279e-07,
+        "max_rstar_sym_err": 2.734661118088666e-15,
+        "max_betchov_rel_err": 8.171830663714366e-15,
+        "tail_128_max": 0.04504125376713077,
+        "tail_64_max": 0.39572946525396047
       }
     }
   ]
