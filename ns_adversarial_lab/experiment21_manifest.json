@@ -1,0 +1,14 @@
+{
+  "experiment": 21,
+  "attestation": "probabilistic_structural",
+  "all_ok": true,
+  "wall_sec": 3.311,
+  "bsar_rats_sha256": "facb42dcdd57f29784a5662bb9aed6c7017b93a8008d8bf09db90fd605ff77f2",
+  "step51_manifest_sha256": "56761b1c3ddaa92dec2f42b34e593a2eb8986a6d424c94ed3299191c0808ff0d",
+  "exp20_report_sha256": "2ce1a9dabac2b65fbfa612341e28a2f62dd7626c4c83060edb8a1fa40cbfbbfb",
+  "files": {
+    "experiment21_step51_dss_tail_forgiveness_lab.py": "2425d00b875fa31a01f7e0395f58b9bec962128f71a1cae77d44e039f67d1a49",
+    "experiment21_report.json": "7586c682b7b088479d34649c5f1746f10503671fe1a5499a3750cdcbf1422e19",
+    "experiment21_step51_dss_tail_forgiveness.png": "4f79295b2618d36bef5399bf66a0ce10ee25d18f2bd45f6a8923e2fd043acc33"
+  }
+}

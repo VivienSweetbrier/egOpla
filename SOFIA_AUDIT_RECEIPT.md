@@ -2,16 +2,19 @@
 
 - **Attestation:** `probabilistic_structural`
 - **Overall Belnap-Carroll Standing:** **CONFLICT**
-- **Seal SHA-256:** `bab5b08ef3ff414264d974d07710ddf3b18f0ae76166c3fcf9d0ec58780528ca`
+- **Seal SHA-256:** `12f42241df760486f0a2373e94aa49308df0b66cf719a3ed3b9760c5991735f5`
 
 - **Target Root:** `C:\Users\Vivian\Desktop\DreamLLM\egoepla`
-- **Total Audited Files:** `103` (truncated=`False`)
-- **Counts:** RED=`90` | EMPTY=`0` | GREY=`0` | CONFLICT=`13`
+- **Total Audited Files:** `107` (truncated=`False`)
+- **Counts:** RED=`91` | EMPTY=`3` | GREY=`0` | CONFLICT=`13`
 
 ### Non-RED Findings (Offending or Unmanifested Files)
 
 | File | Kind | Standing | Detail |
 |---|---|---|---|
+| `lean_continuum/NavierStokesContinuum.lean` | lean | **EMPTY** | Tier=TIER_0_WINNING (ONE) | kernel=static_lint_only_no_kernel_manifest | decls=0 | sorry=0 | classical=0 | SCCs=0 |
+| `lean_continuum/NavierStokesContinuum/AxiomAudit51.lean` | lean | **EMPTY** | Tier=TIER_0_WINNING (ONE) | kernel=static_lint_only_no_kernel_manifest | decls=0 | sorry=0 | classical=0 | SCCs=0 |
+| `lean_continuum/NavierStokesContinuum/DiscretelySelfSimilarCascadeAndDissipationValveObstruction.lean` | lean | **EMPTY** | Tier=TIER_0_WINNING (FAX_EXACT) | kernel=static_lint_only_no_kernel_manifest | decls=20 | sorry=0 | classical=0 | SCCs=0 |
 | `lean_continuum/NavierStokesContinuum/FourierBasisTorus3.lean` | lean | **CONFLICT** | Tier=TIER_1_PARSIMONY_AFFINE (AFFINE_RESIDUAL) | kernel=kernel_manifest_locked:step50_manifest.json | decls=18 | sorry=0 | classical=0 | SCCs=0 |
 | `lean_continuum/NavierStokesContinuum/InfiniteRieszSobolevBiotSavart.lean` | lean | **CONFLICT** | Tier=TIER_1_PARSIMONY_AFFINE (AFFINE_RESIDUAL) | kernel=kernel_manifest_locked:step50_manifest.json | decls=30 | sorry=0 | classical=0 | SCCs=0 |
 | `lean_continuum/NavierStokesContinuum/LargeDataLocalRegularityAndBlowupCriteria.lean` | lean | **CONFLICT** | Tier=TIER_1_PARSIMONY_AFFINE (AFFINE_RESIDUAL) | kernel=kernel_manifest_locked:step50_manifest.json | decls=49 | sorry=0 | classical=0 | SCCs=0 |

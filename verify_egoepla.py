@@ -1,4 +1,4 @@
-"""Portable Project Egöpla v1.2 Integrity & Lean 4 Verifier (K4-free)."""
+"""Portable Project Egöpla v1.3 Integrity & Lean 4 Verifier (K4-free)."""
 
 from __future__ import annotations
 
@@ -16,10 +16,10 @@ LEAN_ROOT = ROOT / "lean_continuum"
 LAB_ROOT = ROOT / "ns_adversarial_lab"
 ALLOWED_AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 
-EXPECTED_STEPS = 24
-EXPECTED_THEOREMS = 274
-EXPECTED_EXPS = 20
-EXPECTED_AUDIT_FILES = 24
+EXPECTED_STEPS = 25
+EXPECTED_THEOREMS = 284
+EXPECTED_EXPS = 21
+EXPECTED_AUDIT_FILES = 25
 
 
 def sha256_file(path: Path) -> str:
@@ -41,9 +41,9 @@ def _check_single_hash(base_dir: Path, rel: str, expected: str) -> dict[str, str
 
 
 def _check_lean_manifest_drift() -> list[dict[str, str]]:
-    step50 = json.loads((LEAN_ROOT / "step50_manifest.json").read_text(encoding="utf-8"))
+    step51 = json.loads((LEAN_ROOT / "step51_manifest.json").read_text(encoding="utf-8"))
     drift: list[dict[str, str]] = []
-    for rel, expected in step50["file_sha256"].items():
+    for rel, expected in step51["file_sha256"].items():
         hit = _check_single_hash(LEAN_ROOT, rel, str(expected))
         if hit is not None:
             drift.append(hit)
@@ -167,8 +167,8 @@ def _run_build_check() -> None:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Portable Project Egöpla v1.2 Integrity & Lean 4 Verifier")
-    parser.add_argument("--build", action="store_true", help="Run lake build and sweep all 24 AxiomAudit*.lean files")
+    parser = argparse.ArgumentParser(description="Portable Project Egöpla v1.3 Integrity & Lean 4 Verifier")
+    parser.add_argument("--build", action="store_true", help="Run lake build and sweep all 25 AxiomAudit*.lean files")
     args = parser.parse_args()
 
     ledger, lean_drift, lab_drift = verify_sha256_integrity()
